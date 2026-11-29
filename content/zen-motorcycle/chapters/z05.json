@@ -5,7 +5,10 @@
   "title": "技术与人文",
   "subtitle": "技术、价值与生活质量",
   "estimatedMinutes": 32,
-  "prerequisites": ["z01", "z03"],
+  "prerequisites": [
+    "z01",
+    "z03"
+  ],
   "learningObjectives": [
     "能说明技术能力与价值判断的关系",
     "能区分事实判断与价值判断",
@@ -17,7 +20,7 @@
   "sections": {
     "hook": {
       "eyebrow": "认知冲击",
-      "story": "一家公司引入 AI 客服，效率提升了 60%，成本大幅下降。老板很满意。但有老客户投诉：「我再也没法和真人说话了，感觉公司不在乎我。」效率和体验，哪个更重要？技术给了答案吗？",
+      "story": "教学情境模拟：一家公司引入 AI 客服，试运行数据表明平均响应时间明显缩短、人工成本下降。老板很满意。但有老客户投诉：「我再也没法和真人说话了，感觉公司不在乎我。」效率和体验，哪个更重要？技术给了答案吗？",
       "question": "「AI 客服提升效率」这个事实，能自动回答「该不该引入」吗？",
       "options": [
         "A. 能，效率提升就该引入",
@@ -160,9 +163,21 @@
           }
         ],
         "dimensions": [
-          { "id": "factvalue", "label": "哪段区分了事实与价值？", "answer": "b" },
-          { "id": "tradeoff", "label": "哪段显性化了取舍？", "answer": "b" },
-          { "id": "responsible", "label": "哪段更负责任？", "answer": "b" }
+          {
+            "id": "factvalue",
+            "label": "哪段区分了事实与价值？",
+            "answer": "b"
+          },
+          {
+            "id": "tradeoff",
+            "label": "哪段显性化了取舍？",
+            "answer": "b"
+          },
+          {
+            "id": "responsible",
+            "label": "哪段更负责任？",
+            "answer": "b"
+          }
         ],
         "reveal": "A 用「技术必然」跳过价值讨论，还把准确率当唯一标准。B 区分事实与价值、列出受影响的价值、提出试点和保留选项。三个维度都选 B。"
       },
@@ -207,7 +222,12 @@
       {
         "type": "basic",
         "prompt": "「效率提升 60%」属于？",
-        "options": ["价值判断", "事实判断", "道德结论", "审美判断"],
+        "options": [
+          "价值判断",
+          "事实判断",
+          "道德结论",
+          "审美判断"
+        ],
         "answer": 1,
         "feedback": "正确。这是可核查的数据陈述。"
       },
@@ -294,7 +314,11 @@
       "question": "如果价值判断这么重要，是不是技术决策就该完全由「人的感受」决定？",
       "answer": "不是。价值判断需要事实作为基础——不知道某技术的真实成本与风险，价值讨论就是空的。好的技术决策是「事实清楚 + 价值明示」：先用证据搞清能做什么、代价是什么，再公开讨论什么更重要。既不让数据伪装成价值，也不让感受脱离事实。"
     },
-    "modelIds": ["fact-vs-value", "tech-tradeoffs", "tech-and-life"]
+    "modelIds": [
+      "fact-vs-value",
+      "tech-tradeoffs",
+      "tech-and-life"
+    ]
   },
   "visuals": [
     {
@@ -313,10 +337,26 @@
     }
   ],
   "sources": [
-    { "label": "Stanford Encyclopedia of Philosophy: Technology", "note": "技术哲学背景，含技术与价值关系的讨论", "url": "https://plato.stanford.edu/entries/technology/" },
-    { "label": "Stanford Encyclopedia of Philosophy: Value Theory", "note": "价值理论基础", "url": "https://plato.stanford.edu/entries/value-theory/" },
-    { "label": "Wikipedia: Value (ethics)", "note": "价值概念与价值判断概述", "url": "https://en.wikipedia.org/wiki/Value_(ethics)" },
-    { "label": "Wikipedia: Zen and the Art of Motorcycle Maintenance", "note": "原作对技术与生活质量关系的讨论背景", "url": "https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance" }
+    {
+      "label": "Stanford Encyclopedia of Philosophy: Technology",
+      "note": "技术哲学背景，含技术与价值关系的讨论",
+      "url": "https://plato.stanford.edu/entries/technology/"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy: Value Theory",
+      "note": "价值理论基础",
+      "url": "https://plato.stanford.edu/entries/value-theory/"
+    },
+    {
+      "label": "Wikipedia: Value (ethics)",
+      "note": "价值概念与价值判断概述",
+      "url": "https://en.wikipedia.org/wiki/Value_(ethics)"
+    },
+    {
+      "label": "Wikipedia: Zen and the Art of Motorcycle Maintenance",
+      "note": "原作对技术与生活质量关系的讨论背景",
+      "url": "https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance"
+    }
   ],
   "drill": {
     "id": "z05-drill",
@@ -328,7 +368,13 @@
         "label": "描述技术方案",
         "hint": "写清楚技术是什么、用在什么场景。",
         "fields": [
-          { "key": "tech", "type": "textarea", "rows": 2, "label": "技术方案", "placeholder": "例：公司引入 AI 客服。" }
+          {
+            "key": "tech",
+            "type": "textarea",
+            "rows": 2,
+            "label": "技术方案",
+            "placeholder": "例：公司引入 AI 客服。"
+          }
         ]
       },
       {
@@ -336,7 +382,13 @@
         "label": "列出事实判断",
         "hint": "它能做什么？数据如何？哪些有可靠来源？",
         "fields": [
-          { "key": "facts", "type": "textarea", "rows": 3, "label": "可核查的事实", "placeholder": "效率数据、成本、准确率……来源是什么？" }
+          {
+            "key": "facts",
+            "type": "textarea",
+            "rows": 3,
+            "label": "可核查的事实",
+            "placeholder": "效率数据、成本、准确率……来源是什么？"
+          }
         ]
       },
       {
@@ -344,8 +396,18 @@
         "label": "识别受影响的价值",
         "hint": "效率、成本、体验、公平、隐私、关系——哪些被影响？",
         "fields": [
-          { "key": "values", "type": "textarea", "rows": 3, "label": "受影响的价值维度" },
-          { "key": "who", "type": "textarea", "rows": 2, "label": "谁受益、谁承担成本" }
+          {
+            "key": "values",
+            "type": "textarea",
+            "rows": 3,
+            "label": "受影响的价值维度"
+          },
+          {
+            "key": "who",
+            "type": "textarea",
+            "rows": 2,
+            "label": "谁受益、谁承担成本"
+          }
         ]
       },
       {
@@ -353,7 +415,13 @@
         "label": "显性化你的取舍",
         "hint": "你怎么排序这些价值？为什么？",
         "fields": [
-          { "key": "ranking", "type": "textarea", "rows": 3, "label": "价值排序与理由", "placeholder": "我认为____比____更重要，因为____。" }
+          {
+            "key": "ranking",
+            "type": "textarea",
+            "rows": 3,
+            "label": "价值排序与理由",
+            "placeholder": "我认为____比____更重要，因为____。"
+          }
         ]
       },
       {
@@ -361,7 +429,12 @@
         "label": "考虑其他视角",
         "hint": "受影响的人会怎么排序？与你有何不同？",
         "fields": [
-          { "key": "voices", "type": "textarea", "rows": 2, "label": "其他相关者的视角" }
+          {
+            "key": "voices",
+            "type": "textarea",
+            "rows": 2,
+            "label": "其他相关者的视角"
+          }
         ]
       },
       {
@@ -369,16 +442,35 @@
         "label": "给出决策与复盘点",
         "hint": "综合事实与价值，你的结论是什么？什么情况下会改变？",
         "fields": [
-          { "key": "decision", "type": "textarea", "rows": 3, "label": "结论（含依据）" },
-          { "key": "review", "type": "textarea", "rows": 2, "label": "什么情况下会重新评估" }
+          {
+            "key": "decision",
+            "type": "textarea",
+            "rows": 3,
+            "label": "结论（含依据）"
+          },
+          {
+            "key": "review",
+            "type": "textarea",
+            "rows": 2,
+            "label": "什么情况下会重新评估"
+          }
         ]
       }
     ],
     "reminder": "这个实战的目标不是找到唯一正确答案，而是让事实清楚、价值明示。若没有合适的真实技术，可用明确标注的教学模拟练习。",
     "profileMap": {
-      "oldView": { "step": "facts", "field": "facts" },
-      "newView": { "step": "decision", "field": "decision" },
-      "why": { "step": "ranking", "field": "ranking" }
+      "oldView": {
+        "step": "facts",
+        "field": "facts"
+      },
+      "newView": {
+        "step": "decision",
+        "field": "decision"
+      },
+      "why": {
+        "step": "ranking",
+        "field": "ranking"
+      }
     }
   }
 }
