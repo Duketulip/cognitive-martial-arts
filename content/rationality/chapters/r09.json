@@ -5,7 +5,9 @@
   "title": "概率与不确定性",
   "subtitle": "你有多确定，真的吗",
   "estimatedMinutes": 32,
-  "prerequisites": ["r03"],
+  "prerequisites": [
+    "r03"
+  ],
   "learningObjectives": [
     "能把模糊的信心表述转成有明确时间与判定标准的概率预测",
     "能区分概率、信心、频率语境，避免伪精确",
@@ -111,7 +113,7 @@
       {
         "kind": "rare",
         "label": "容易忽略的特殊案例",
-        "title": " calibrating 的例外",
+        "title": "校准的例外",
         "body": "一位气象预报员说「明天降水概率 70%」，第二天没下雨。有人嘲笑他错了。",
         "analysis": "单次无雨不能说明 70% 错了。看的是他所有报 70% 的日子里，是否约七成真的下雨。概率判断的质量只能在一批上看——这正是校准的核心。"
       }
@@ -160,9 +162,21 @@
           }
         ],
         "dimensions": [
-          { "id": "precision", "label": "哪段避免了伪精确？", "answer": "b" },
-          { "id": "basis", "label": "哪段给出了依据？", "answer": "b" },
-          { "id": "calib", "label": "哪段留下了可校准的记录？", "answer": "b" }
+          {
+            "id": "precision",
+            "label": "哪段避免了伪精确？",
+            "answer": "b"
+          },
+          {
+            "id": "basis",
+            "label": "哪段给出了依据？",
+            "answer": "b"
+          },
+          {
+            "id": "calib",
+            "label": "哪段留下了可校准的记录？",
+            "answer": "b"
+          }
         ],
         "reveal": "A 的两位小数是伪精确——「模型算出」不等于有依据。B 给了区间、依据和历史校准率，既诚实又可检验。三个维度都选 B。"
       },
@@ -219,14 +233,24 @@
       {
         "type": "basic",
         "prompt": "评估校准应该看什么？",
-        "options": ["单次预测结果", "同一置信度的一批预测", "最自信的那次", "别人的评价"],
+        "options": [
+          "单次预测结果",
+          "同一置信度的一批预测",
+          "最自信的那次",
+          "别人的评价"
+        ],
         "answer": 1,
         "feedback": "正确。只有一批预测才能看出信心与正确率是否匹配。"
       },
       {
         "type": "scenario",
         "prompt": "你报「70% 把握」的判断，长期十次只对四次。说明什么？",
-        "options": ["运气不好", "你在这个领域过度自信", "概率没意义", "应该改报 40%"],
+        "options": [
+          "运气不好",
+          "你在这个领域过度自信",
+          "概率没意义",
+          "应该改报 40%"
+        ],
         "answer": 1,
         "feedback": "正确。这说明你的信心系统性高于正确率，需要下调类似判断。"
       },
@@ -289,7 +313,11 @@
       "question": "是不是把概率说得保守一点（比如总说 50%）就更安全？",
       "answer": "不是。总说 50% 虽然「不容易错得离谱」，但它没有传递任何区分信息，等于放弃判断。好的校准是让概率真实反映你的信心——该高就高、该低就低——并通过记录不断让信心贴近正确率。校准追求的是「匹配」，不是「保守」。"
     },
-    "modelIds": ["calibration", "probability-context", "extreme-confidence"]
+    "modelIds": [
+      "calibration",
+      "probability-context",
+      "extreme-confidence"
+    ]
   },
   "visuals": [
     {
@@ -308,10 +336,26 @@
     }
   ],
   "sources": [
-    { "label": "Wikipedia: Calibration (statistics)", "note": "校准与概率预测评估", "url": "https://en.wikipedia.org/wiki/Calibration_(statistics)" },
-    { "label": "Wikipedia: Brier score", "note": "概率预测准确性的评分方法（教学性介绍）", "url": "https://en.wikipedia.org/wiki/Brier_score" },
-    { "label": "Wikipedia: Optimism bias", "note": "过度自信与乐观偏差", "url": "https://en.wikipedia.org/wiki/Optimism_bias" },
-    { "label": "RAZ 官方目录（概率/预测相关序列）", "note": "原作序列锚点，课程按教学重组", "url": "https://www.readthesequences.com/Contents" }
+    {
+      "label": "Wikipedia: Calibration (statistics)",
+      "note": "校准与概率预测评估",
+      "url": "https://en.wikipedia.org/wiki/Calibration_(statistics)"
+    },
+    {
+      "label": "Wikipedia: Brier score",
+      "note": "概率预测准确性的评分方法（教学性介绍）",
+      "url": "https://en.wikipedia.org/wiki/Brier_score"
+    },
+    {
+      "label": "Wikipedia: Optimism bias",
+      "note": "过度自信与乐观偏差",
+      "url": "https://en.wikipedia.org/wiki/Optimism_bias"
+    },
+    {
+      "label": "RAZ 官方目录（概率/预测相关序列）",
+      "note": "原作序列锚点，课程按教学重组",
+      "url": "https://www.readthesequences.com/Contents"
+    }
   ],
   "drill": {
     "id": "r09-drill",
@@ -323,7 +367,13 @@
         "label": "定义可判定的预测",
         "hint": "必须明确时间、结果、判定标准。避免「会变好」这类模糊词。",
         "fields": [
-          { "key": "prediction", "type": "textarea", "rows": 3, "label": "我的预测（含时间与判定标准）", "placeholder": "例：在 12 月 31 日前，我会完成至少 20 次运动。以运动 App 记录为准。" }
+          {
+            "key": "prediction",
+            "type": "textarea",
+            "rows": 3,
+            "label": "我的预测（含时间与判定标准）",
+            "placeholder": "例：在 12 月 31 日前，我会完成至少 20 次运动。以运动 App 记录为准。"
+          }
         ]
       },
       {
@@ -331,8 +381,22 @@
         "label": "给出概率与区间",
         "hint": "用 0-100 的数字表达把握，也可写一个可接受区间。",
         "fields": [
-          { "key": "prob", "type": "range", "min": 0, "max": 100, "step": 5, "default": 70, "label": "我给这条预测的把握" },
-          { "key": "interval", "type": "textarea", "rows": 1, "label": "可接受的区间（可选）", "placeholder": "例：60%-80%" }
+          {
+            "key": "prob",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "default": 70,
+            "label": "我给这条预测的把握"
+          },
+          {
+            "key": "interval",
+            "type": "textarea",
+            "rows": 1,
+            "label": "可接受的区间（可选）",
+            "placeholder": "例：60%-80%"
+          }
         ]
       },
       {
@@ -340,7 +404,13 @@
         "label": "写下依据",
         "hint": "基于什么给出这个概率？历史频率、类似经验，还是只是感觉？诚实标注。",
         "fields": [
-          { "key": "basis", "type": "textarea", "rows": 3, "label": "依据", "placeholder": "例：过去三个月我每月平均运动 12 次，这次目标更高但有假期。" }
+          {
+            "key": "basis",
+            "type": "textarea",
+            "rows": 3,
+            "label": "依据",
+            "placeholder": "例：过去三个月我每月平均运动 12 次，这次目标更高但有假期。"
+          }
         ]
       },
       {
@@ -348,7 +418,13 @@
         "label": "标注概率语境",
         "hint": "这是客观频率还是主观置信度？避免把感觉当事实。",
         "fields": [
-          { "key": "context", "type": "textarea", "rows": 2, "label": "概率语境说明", "placeholder": "这是我的主观把握，不是可精确统计的频率。" }
+          {
+            "key": "context",
+            "type": "textarea",
+            "rows": 2,
+            "label": "概率语境说明",
+            "placeholder": "这是我的主观把握，不是可精确统计的频率。"
+          }
         ]
       },
       {
@@ -356,7 +432,13 @@
         "label": "设计判定方式",
         "hint": "到时候用什么证据判定对错？现在就想清楚，避免事后找借口。",
         "fields": [
-          { "key": "criterion", "type": "textarea", "rows": 2, "label": "判定标准", "placeholder": "到 12 月 31 日，打开 App 统计次数，≥20 为对。" }
+          {
+            "key": "criterion",
+            "type": "textarea",
+            "rows": 2,
+            "label": "判定标准",
+            "placeholder": "到 12 月 31 日，打开 App 统计次数，≥20 为对。"
+          }
         ]
       },
       {
@@ -364,15 +446,30 @@
         "label": "极端信心检查",
         "hint": "如果给了 90% 以上或 10% 以下，问自己：证据真的够强吗？",
         "fields": [
-          { "key": "extreme", "type": "textarea", "rows": 2, "label": "极端信心检查", "placeholder": "我的概率是否过于极端？如果错了，会是什么原因？" }
+          {
+            "key": "extreme",
+            "type": "textarea",
+            "rows": 2,
+            "label": "极端信心检查",
+            "placeholder": "我的概率是否过于极端？如果错了，会是什么原因？"
+          }
         ]
       }
     ],
     "reminder": "单次结果不说明预测质量。这条记录的价值在于：到期后诚实对照，并在同类预测上长期看你的校准。若没有合适的真实事件，可用明确标注的教学模拟练习。",
     "profileMap": {
-      "oldView": { "step": "prediction", "field": "prediction" },
-      "newView": { "step": "basis", "field": "basis" },
-      "why": { "step": "check", "field": "criterion" }
+      "oldView": {
+        "step": "prediction",
+        "field": "prediction"
+      },
+      "newView": {
+        "step": "basis",
+        "field": "basis"
+      },
+      "why": {
+        "step": "check",
+        "field": "criterion"
+      }
     }
   }
 }
