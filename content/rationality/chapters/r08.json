@@ -5,7 +5,9 @@
   "title": "逆向思考",
   "subtitle": "反过来想，总是反过来想",
   "estimatedMinutes": 30,
-  "prerequisites": ["r07"],
+  "prerequisites": [
+    "r07"
+  ],
   "learningObjectives": [
     "能把正向目标反转成「怎样必然失败」的问题",
     "能枚举系统性失败路径并排定优先级",
@@ -160,9 +162,21 @@
           }
         ],
         "dimensions": [
-          { "id": "specific", "label": "哪份清单更具体可查？", "answer": "b" },
-          { "id": "action", "label": "哪份给出了预防与应对动作？", "answer": "b" },
-          { "id": "usable", "label": "哪份真正能指导执行？", "answer": "b" }
+          {
+            "id": "specific",
+            "label": "哪份清单更具体可查？",
+            "answer": "b"
+          },
+          {
+            "id": "action",
+            "label": "哪份给出了预防与应对动作？",
+            "answer": "b"
+          },
+          {
+            "id": "usable",
+            "label": "哪份真正能指导执行？",
+            "answer": "b"
+          }
         ],
         "reveal": "A 只是「要小心」的口号，无法执行。B 把每条失败路径配上具体预防和应对，还指定了负责人——这才是逆向思考的产物。三个维度都选 B。"
       },
@@ -207,7 +221,12 @@
       {
         "type": "basic",
         "prompt": "预分析（pre-mortem）发生在什么时候？",
-        "options": ["项目失败之后", "项目进行中", "项目开始之前", "项目验收时"],
+        "options": [
+          "项目失败之后",
+          "项目进行中",
+          "项目开始之前",
+          "项目验收时"
+        ],
         "answer": 2,
         "feedback": "正确。预分析是在行动前假设已失败，趁早暴露风险。"
       },
@@ -294,7 +313,11 @@
       "question": "逆向思考是不是万能的？什么情况下它会失效？",
       "answer": "不是万能。它擅长发现已知类型的风险，对完全未知的「未知的未知」无能为力；它也只会防错，不会告诉你怎样创造独特价值。而且如果团队陷入「只想风险、不敢行动」，反而会错失机会。最好的用法是：用它兜底，用正向思考进攻，两者配合。"
     },
-    "modelIds": ["inversion", "systemic-failure", "pre-mortem"]
+    "modelIds": [
+      "inversion",
+      "systemic-failure",
+      "pre-mortem"
+    ]
   },
   "visuals": [
     {
@@ -310,13 +333,36 @@
       "file": "assets/illustrations/r08-premortem-loop.svg",
       "caption": "预分析四步：假设已失败→写原因→找共性→现在预防。",
       "purpose": "展示预分析如何把未来风险拉回现在处理"
+    },
+    {
+      "id": "r08-premortem-warroom-scene",
+      "type": "svg",
+      "file": "assets/illustrations/r08-premortem-warroom-scene.svg",
+      "caption": "促销上线前的预分析会议：先假设失败，再反推预防措施。",
+      "purpose": "把预分析流程转化为团队协作场景，展示逆向思考如何把未来失败拉回现在处理。"
     }
   ],
   "sources": [
-    { "label": "Wikipedia: Pre-mortem", "note": "预分析方法与逆向风险识别", "url": "https://en.wikipedia.org/wiki/Pre-mortem" },
-    { "label": "Wikipedia: Optimism bias", "note": "过度乐观偏差，逆向思考要对抗的对象", "url": "https://en.wikipedia.org/wiki/Optimism_bias" },
-    { "label": "Wikipedia: Counterfactual thinking", "note": "反事实思维，反转提问的认知基础", "url": "https://en.wikipedia.org/wiki/Counterfactual_thinking" },
-    { "label": "RAZ 官方目录（教学化重组说明）", "note": "原作序列锚点；本章为能力重组，非原作同名章节", "url": "https://www.readthesequences.com/Contents" }
+    {
+      "label": "Wikipedia: Pre-mortem",
+      "note": "预分析方法与逆向风险识别",
+      "url": "https://en.wikipedia.org/wiki/Pre-mortem"
+    },
+    {
+      "label": "Wikipedia: Optimism bias",
+      "note": "过度乐观偏差，逆向思考要对抗的对象",
+      "url": "https://en.wikipedia.org/wiki/Optimism_bias"
+    },
+    {
+      "label": "Wikipedia: Counterfactual thinking",
+      "note": "反事实思维，反转提问的认知基础",
+      "url": "https://en.wikipedia.org/wiki/Counterfactual_thinking"
+    },
+    {
+      "label": "RAZ 官方目录（教学化重组说明）",
+      "note": "原作序列锚点；本章为能力重组，非原作同名章节",
+      "url": "https://www.readthesequences.com/Contents"
+    }
   ],
   "drill": {
     "id": "r08-drill",
@@ -328,7 +374,13 @@
         "label": "写下正向目标",
         "hint": "目标要具体、可判定。不要用「做好」这种模糊词。",
         "fields": [
-          { "key": "goal", "type": "textarea", "rows": 2, "label": "我要达成的目标", "placeholder": "例：下个月的考试达到 85 分以上。" }
+          {
+            "key": "goal",
+            "type": "textarea",
+            "rows": 2,
+            "label": "我要达成的目标",
+            "placeholder": "例：下个月的考试达到 85 分以上。"
+          }
         ]
       },
       {
@@ -336,7 +388,13 @@
         "label": "假设已经彻底失败",
         "hint": "把这件事当成已经发生的结果，用过去时描述失败。",
         "fields": [
-          { "key": "failed_scenario", "type": "textarea", "rows": 2, "label": "失败后的景象", "placeholder": "结果出来了，彻底砸了，具体是这样……" }
+          {
+            "key": "failed_scenario",
+            "type": "textarea",
+            "rows": 2,
+            "label": "失败后的景象",
+            "placeholder": "结果出来了，彻底砸了，具体是这样……"
+          }
         ]
       },
       {
@@ -344,9 +402,24 @@
         "label": "写出至少三条失败原因",
         "hint": "各自独立写，先求全。覆盖不同方面：准备、执行、外部条件、意外。",
         "fields": [
-          { "key": "reason1", "type": "textarea", "rows": 2, "label": "失败原因 1" },
-          { "key": "reason2", "type": "textarea", "rows": 2, "label": "失败原因 2" },
-          { "key": "reason3", "type": "textarea", "rows": 2, "label": "失败原因 3" }
+          {
+            "key": "reason1",
+            "type": "textarea",
+            "rows": 2,
+            "label": "失败原因 1"
+          },
+          {
+            "key": "reason2",
+            "type": "textarea",
+            "rows": 2,
+            "label": "失败原因 2"
+          },
+          {
+            "key": "reason3",
+            "type": "textarea",
+            "rows": 2,
+            "label": "失败原因 3"
+          }
         ]
       },
       {
@@ -354,7 +427,13 @@
         "label": "排序：概率 × 损失",
         "hint": "哪条最可能发生、发生后损失最大？找出「一票否决」项。",
         "fields": [
-          { "key": "top_risk", "type": "textarea", "rows": 2, "label": "最关键的 1-2 条风险", "placeholder": "最可能且最严重的是____，因为____。" }
+          {
+            "key": "top_risk",
+            "type": "textarea",
+            "rows": 2,
+            "label": "最关键的 1-2 条风险",
+            "placeholder": "最可能且最严重的是____，因为____。"
+          }
         ]
       },
       {
@@ -362,8 +441,20 @@
         "label": "反推预防与检测",
         "hint": "对关键风险：怎么预防？万一发生，怎么尽早发现？",
         "fields": [
-          { "key": "prevention", "type": "textarea", "rows": 3, "label": "预防措施", "placeholder": "为了避免____，我现在可以____。" },
-          { "key": "detection", "type": "textarea", "rows": 2, "label": "检测信号", "placeholder": "如果出现____，说明风险正在发生。" }
+          {
+            "key": "prevention",
+            "type": "textarea",
+            "rows": 3,
+            "label": "预防措施",
+            "placeholder": "为了避免____，我现在可以____。"
+          },
+          {
+            "key": "detection",
+            "type": "textarea",
+            "rows": 2,
+            "label": "检测信号",
+            "placeholder": "如果出现____，说明风险正在发生。"
+          }
         ]
       },
       {
@@ -371,15 +462,30 @@
         "label": "落成一个具体行动",
         "hint": "选一个现在就能做的动作，写清楚什么时候做。",
         "fields": [
-          { "key": "next_action", "type": "textarea", "rows": 2, "label": "我现在就做的一件事", "placeholder": "今天/明天，我要____。" }
+          {
+            "key": "next_action",
+            "type": "textarea",
+            "rows": 2,
+            "label": "我现在就做的一件事",
+            "placeholder": "今天/明天，我要____。"
+          }
         ]
       }
     ],
     "reminder": "逆向思考的价值在于把「模糊的担心」变成「具体的、可处理的风险」。想到问题不算完成，落到行动才算。若没有合适的真实事件，可用明确标注的教学模拟练习。",
     "profileMap": {
-      "oldView": { "step": "goal", "field": "goal" },
-      "newView": { "step": "prevent", "field": "prevention" },
-      "why": { "step": "reasons", "field": "reason1" }
+      "oldView": {
+        "step": "goal",
+        "field": "goal"
+      },
+      "newView": {
+        "step": "prevent",
+        "field": "prevention"
+      },
+      "why": {
+        "step": "reasons",
+        "field": "reason1"
+      }
     }
   }
 }
