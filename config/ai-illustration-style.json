@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "project": "认知武学典籍",
+  "purpose": "为课程章节生成统一风格的非矢量 AI 场景插画。图片用于提升情境代入感与阅读趣味，不替代流程图、结构图和文字解释。",
+  "style_name": "认知武学·电影感概念插画",
+  "style_lock": {
+    "visual_medium": "高品质数字绘画与电影概念艺术融合；半写实、轻风格化，具有细腻材质和真实空间光照。明确是精美绘制的插画，不是扁平矢量图、信息图、漫画分格或普通素材拼贴。",
+    "mood": "理性、好奇、沉浸、有一点奇思妙想；严肃主题也保持亲和力，避免压抑、恐怖或过度严肃。",
+    "palette": {
+      "primary": ["深海军蓝", "午夜蓝", "蓝灰"],
+      "accent": ["暖金", "琥珀橙", "柔和象牙白"],
+      "rules": "整体偏暗但主体清晰；暖金/琥珀色用于关键对象、认知线索和视觉焦点。控制饱和度，不使用大面积刺眼霓虹色。"
+    },
+    "lighting": "电影级柔和体积光、明确的主光方向、自然环境反射光；高光克制，暗部保留细节。",
+    "composition": "优先 16:9 横构图；单一明确视觉主体，前景/中景/背景有层次；主体集中在画面中部安全区域，边缘留呼吸空间，适配网页卡片与章节正文。",
+    "detail": "高细节但低噪点；材质可信，轮廓干净，景深适度；背景有信息但不喧宾夺主。",
+    "human_figures": "人物自然、比例可信、表情和动作易读；不同图片不强行复用同一人物，除非任务明确要求角色连续性。",
+    "metaphor": "允许用具象、轻微超现实的视觉隐喻表现抽象认知概念，但隐喻必须一眼可理解，不堆砌装饰性符号。",
+    "text_policy": "画面内不生成标题、标签、字母、数字、标识、签名或水印；章节标题和说明由网页排版呈现。"
+  },
+  "prompt_template": {
+    "prefix": "Create a premium cinematic editorial concept illustration for the Chinese learning project “认知武学典籍”. Consistent visual identity: semi-realistic, subtly stylized digital painting, deep midnight navy and blue-gray environment, restrained warm amber and antique-gold focal accents, refined cinematic soft volumetric lighting, rich but controlled material detail, clean silhouettes, layered depth, low visual noise, thoughtful and engaging atmosphere.",
+    "scene_slot": "[描述本章具体场景、人物动作、环境与核心视觉隐喻]",
+    "composition_slot": "Wide 16:9 landscape composition, one immediately readable focal point, balanced foreground/midground/background, generous breathing room, subject kept within central safe area.",
+    "ending": "No text, no typography, no letters, no numbers, no logos, no watermark, no UI, no infographic layout, no vector art, no collage, no comic panels."
+  },
+  "negative_prompt": [
+    "flat vector illustration",
+    "generic stock-photo look",
+    "low-poly graphics",
+    "overly cartoonish proportions",
+    "anime style",
+    "comic panels",
+    "infographic elements",
+    "busy composition",
+    "excessive neon",
+    "oversaturated colors",
+    "crushed shadows",
+    "harsh highlights",
+    "grain",
+    "noise",
+    "blur",
+    "deformed hands",
+    "extra fingers",
+    "unintended text",
+    "watermark",
+    "logo"
+  ],
+  "asset_rules": {
+    "format": "优先 PNG 或 WebP；不使用 SVG 承载 AI 场景插画。",
+    "filename": "assets/illustrations/{chapter-id}-{short-scene-name}.webp",
+    "dimensions": "建议 1536×864 或更高，保持 16:9。",
+    "one_image_one_idea": true,
+    "avoid_duplicate_diagrams": "场景插画负责建立情境和情绪；机制解释仍使用现有流程图、结构图，不把文字密集内容塞进图片。",
+    "web_integration": "图片必须进入章节 visuals 配置，并同步 js/content-data.js；alt 文本用中文准确描述场景，不把视觉隐喻写成事实结论。"
+  },
+  "quality_checklist": [
+    "缩小到网页正文宽度后，主体仍能一眼识别",
+    "与深色网页背景协调，但画面主体不会沉入背景",
+    "暖金/琥珀色只突出关键视觉信息",
+    "没有乱码、文字、水印或多余标识",
+    "构图不是模板化重复；每章场景有独立识别点",
+    "没有把复杂概念误画成错误的因果关系"
+  ]
+}
