@@ -124,24 +124,24 @@
       "id": "r11",
       "index": 11,
       "title": "理性与情绪",
-      "subtitle": "",
+      "subtitle": "情绪是信号，不是结论",
       "minutes": 28,
       "prerequisites": [
         "r04"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "r12",
       "index": 12,
       "title": "建立个人认知纠错系统",
-      "subtitle": "",
+      "subtitle": "把纠错变成一套系统",
       "minutes": 40,
       "prerequisites": [
         "r05",
         "r10"
       ],
-      "status": "planned"
+      "status": "ready"
     }
   ]
 }

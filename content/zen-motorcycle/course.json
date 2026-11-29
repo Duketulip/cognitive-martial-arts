@@ -11,15 +11,117 @@
   "description": "通过一场父亲与儿子的摩托车旅行，探究质量、价值、主客分裂与技术与人文的关系。学习区分作者的哲学论证、叙事体验与可验证事实，建立自己的判断标准。",
   "sourceNote": "原作是哲学小说，副标题即「对价值的探究」。作者本人说明本书不应与正统禅宗佛教的事实信息关联，也不是摩托车维修手册。良质（Quality）是作者的哲学探究，不是科学已证明的实体；动态/静态良质的体系化表述主要来自续作《莱拉》(1991)，本课程不把它回填为本书论证。",
   "chapters": [
-    { "id": "z01", "index": 1, "title": "摩托车为何成为哲学问题", "subtitle": "当摩托车变成一个问题", "minutes": 30, "prerequisites": [], "status": "planned" },
-    { "id": "z02", "index": 2, "title": "什么是质量", "subtitle": "良质，还是难以言说之物", "minutes": 34, "prerequisites": ["z01"], "status": "planned" },
-    { "id": "z03", "index": 3, "title": "主观与客观的分裂", "subtitle": "世界被劈成两半之后", "minutes": 32, "prerequisites": ["z02"], "status": "planned" },
-    { "id": "z04", "index": 4, "title": "理性与直觉", "subtitle": "直觉什么时候值得信", "minutes": 30, "prerequisites": ["z02"], "status": "planned" },
-    { "id": "z05", "index": 5, "title": "技术与人文", "subtitle": "技术、价值与生活质量", "minutes": 32, "prerequisites": ["z01", "z03"], "status": "planned" },
-    { "id": "z06", "index": 6, "title": "维修是认识世界的方式", "subtitle": "在拧螺丝中认识世界", "minutes": 36, "prerequisites": ["z01"], "status": "planned" },
-    { "id": "z07", "index": 7, "title": "注意力与观察", "subtitle": "看见，不只是睁着眼", "minutes": 30, "prerequisites": ["z03", "z06"], "status": "planned" },
-    { "id": "z08", "index": 8, "title": "知识与智慧", "subtitle": "从知道到判断", "minutes": 30, "prerequisites": ["z07"], "status": "planned" },
-    { "id": "z09", "index": 9, "title": "身份、价值与自我认知", "subtitle": "是谁在坚持那个观点", "minutes": 32, "prerequisites": ["z03", "z05"], "status": "planned" },
-    { "id": "z10", "index": 10, "title": "建立自己的世界观", "subtitle": "写下你的世界观草案", "minutes": 40, "prerequisites": ["z08", "z09"], "status": "planned" }
+    {
+      "id": "z01",
+      "index": 1,
+      "title": "摩托车为何成为哲学问题",
+      "subtitle": "当摩托车变成一个问题",
+      "minutes": 30,
+      "prerequisites": [],
+      "status": "ready"
+    },
+    {
+      "id": "z02",
+      "index": 2,
+      "title": "什么是质量",
+      "subtitle": "良质，还是难以言说之物",
+      "minutes": 34,
+      "prerequisites": [
+        "z01"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "z03",
+      "index": 3,
+      "title": "主观与客观的分裂",
+      "subtitle": "世界被劈成两半之后",
+      "minutes": 32,
+      "prerequisites": [
+        "z02"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "z04",
+      "index": 4,
+      "title": "理性与直觉",
+      "subtitle": "直觉什么时候值得信",
+      "minutes": 30,
+      "prerequisites": [
+        "z02"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "z05",
+      "index": 5,
+      "title": "技术与人文",
+      "subtitle": "技术、价值与生活质量",
+      "minutes": 32,
+      "prerequisites": [
+        "z01",
+        "z03"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "z06",
+      "index": 6,
+      "title": "维修是认识世界的方式",
+      "subtitle": "在拧螺丝中认识世界",
+      "minutes": 36,
+      "prerequisites": [
+        "z01"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "z07",
+      "index": 7,
+      "title": "注意力与观察",
+      "subtitle": "看见，不只是睁着眼",
+      "minutes": 30,
+      "prerequisites": [
+        "z03",
+        "z06"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "z08",
+      "index": 8,
+      "title": "知识与智慧",
+      "subtitle": "从知道到判断",
+      "minutes": 30,
+      "prerequisites": [
+        "z07"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "z09",
+      "index": 9,
+      "title": "身份、价值与自我认知",
+      "subtitle": "是谁在坚持那个观点",
+      "minutes": 32,
+      "prerequisites": [
+        "z03",
+        "z05"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "z10",
+      "index": 10,
+      "title": "建立自己的世界观",
+      "subtitle": "写下你的世界观草案",
+      "minutes": 40,
+      "prerequisites": [
+        "z08",
+        "z09"
+      ],
+      "status": "planned"
+    }
   ]
 }
