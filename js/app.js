@@ -70,6 +70,7 @@
         const done = chs.filter(c => S().isDone(c.id)).length;
         const pct = chs.length ? Math.round(done / chs.length * 100) : 0;
         return `<div class="stage-card" onclick="location.hash='book/${bid}'">
+          ${b.cover ? `<div class="stage-cover"><img src="${esc(b.cover)}" alt="${esc(b.title)}主题插画" loading="lazy"></div>` : ''}
           <div class="stage-num">第 ${b.stage || i + 1} 阶段 · ${esc(b.stageName || '')}</div>
           <h3>${esc(b.title)}</h3>
           <div class="orig">${esc(b.subtitle)} · ${esc(b.author)}</div>
@@ -139,7 +140,8 @@
           <div class="panel"><h3>课程目录</h3><ul class="chapter-list">${rows}</ul></div>
         </aside>
         <main class="main"><article class="article">
-          <div class="article-hero">
+          <div class="article-hero book-hero">
+            ${b.cover ? `<img class="book-hero-art" src="${esc(b.cover)}" alt="${esc(b.title)}主题插画">` : ''}
             <span class="eyebrow">第 ${b.stage} 阶段 · ${esc(b.stageName)}</span>
             <h1>${esc(b.title)}</h1>
             <p class="sub">${esc(b.description)}</p>
