@@ -5,7 +5,9 @@
   "title": "制度为何形成",
   "subtitle": "路径依赖与非预期后果",
   "estimatedMinutes": 34,
-  "prerequisites": ["c02"],
+  "prerequisites": [
+    "c02"
+  ],
   "learningObjectives": [
     "能用路径依赖解释早期选择如何收窄后来的选项，而不把制度归因于单一人物或单一事件",
     "能区分一项规则的初始成因与维持机制，说明历史约束如何被日常流程继续再生产",
@@ -106,7 +108,7 @@
       {
         "kind": "daily",
         "label": "日常生活",
-        "title": "QWERTY 键盘布局（常被引用的案例）",
+        "title": "QWERTY 键盘布局（常被引用但机制解释存在争议）",
         "body": "QWERTY 布局常见于英文键盘。它常被用作路径依赖的例子：早期设计被机械打字机采用，随后培训、习惯与设备生态围绕它建立，即便有其他布局被提出，转换仍需付出成本。关于它当初的设计动机与今天的锁定程度，公开资料中存在不同看法。",
         "analysis": "事实层面：该布局至今被广泛使用，这一点可查。研究结论层面：它常被列为路径依赖案例，但锁定程度仍有争论。教学用途：说明历史约束如何起作用，而不是证明旧方案一定劣于新方案。"
       },
@@ -317,7 +319,12 @@
       "question": "既然制度受历史约束，改革是不是注定无效？",
       "answer": "不是。历史约束改变的是改革的成本与路径，不是可能性。先区分哪些约束来自协调收益、哪些来自利益结构，才可能设计降低切换成本、分层试点的方案。把「难以改变」升级成「无法改变」，既不符合案例证据，也会让自己放弃可做的观察与试验。"
     },
-    "modelIds": ["path-dependence", "institutional-evolution", "unintended-consequences", "historical-constraint"]
+    "modelIds": [
+      "path-dependence",
+      "institutional-evolution",
+      "unintended-consequences",
+      "historical-constraint"
+    ]
   },
   "visuals": [
     {
@@ -367,7 +374,13 @@
         "label": "选定一条旧规则",
         "hint": "选一条你确实遇到过的规则；若涉及他人隐私，可使用匿名或虚构案例。",
         "fields": [
-          { "key": "rule", "type": "textarea", "rows": 2, "label": "规则描述", "placeholder": "例：采购需五层签字。" }
+          {
+            "key": "rule",
+            "type": "textarea",
+            "rows": 2,
+            "label": "规则描述",
+            "placeholder": "例：采购需五层签字。"
+          }
         ]
       },
       {
@@ -375,7 +388,12 @@
         "label": "推测初始问题",
         "hint": "写「可能」，并标注你是否有证据。不知道就写不知道。",
         "fields": [
-          { "key": "origin", "type": "textarea", "rows": 3, "label": "它最初可能解决什么" }
+          {
+            "key": "origin",
+            "type": "textarea",
+            "rows": 3,
+            "label": "它最初可能解决什么"
+          }
         ]
       },
       {
@@ -383,8 +401,18 @@
         "label": "画一条最小时间线",
         "hint": "标出三到五个节点：设立、扩展、固化、环境变化、当前状态。",
         "fields": [
-          { "key": "timeline", "type": "textarea", "rows": 4, "label": "时间线节点" },
-          { "key": "uncertain", "type": "textarea", "rows": 2, "label": "我没有证据的环节" }
+          {
+            "key": "timeline",
+            "type": "textarea",
+            "rows": 4,
+            "label": "时间线节点"
+          },
+          {
+            "key": "uncertain",
+            "type": "textarea",
+            "rows": 2,
+            "label": "我没有证据的环节"
+          }
         ]
       },
       {
@@ -392,8 +420,23 @@
         "label": "识别当前维持机制",
         "hint": "从工具接口、岗位责任、共同预期和利益结构中找，不要只写「习惯」。",
         "fields": [
-          { "key": "maintain", "type": "textarea", "rows": 3, "label": "今天是什么在维持它" },
-          { "key": "mechanisms", "type": "checkboxes", "label": "涉及的维持机制", "options": ["工具或系统接口", "岗位与责任划分", "共同预期与培训", "利益结构"] }
+          {
+            "key": "maintain",
+            "type": "textarea",
+            "rows": 3,
+            "label": "今天是什么在维持它"
+          },
+          {
+            "key": "mechanisms",
+            "type": "checkboxes",
+            "label": "涉及的维持机制",
+            "options": [
+              "工具或系统接口",
+              "岗位与责任划分",
+              "共同预期与培训",
+              "利益结构"
+            ]
+          }
         ]
       },
       {
@@ -401,7 +444,12 @@
         "label": "列出非预期后果",
         "hint": "写出至少两种「规则目标之外」的反应，以及它们是否可能反馈到规则本身。",
         "fields": [
-          { "key": "effects", "type": "textarea", "rows": 3, "label": "目标之外的反应与反馈" }
+          {
+            "key": "effects",
+            "type": "textarea",
+            "rows": 3,
+            "label": "目标之外的反应与反馈"
+          }
         ]
       },
       {
@@ -409,8 +457,20 @@
         "label": "设计一处最小改动",
         "hint": "写成可观察的动作：改哪一处、看什么指标、什么结果会让你停止或扩大。",
         "fields": [
-          { "key": "test", "type": "textarea", "rows": 3, "label": "最小改动与观察指标" },
-          { "key": "confidence", "type": "range", "min": 0, "max": 100, "step": 5, "label": "对「值得调整」的确信度（%）" }
+          {
+            "key": "test",
+            "type": "textarea",
+            "rows": 3,
+            "label": "最小改动与观察指标"
+          },
+          {
+            "key": "confidence",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "label": "对「值得调整」的确信度（%）"
+          }
         ]
       },
       {
@@ -418,15 +478,29 @@
         "label": "标注下一步要查的证据",
         "hint": "写清你打算查哪份文件、问哪个人、看哪组数据。",
         "fields": [
-          { "key": "gap", "type": "textarea", "rows": 2, "label": "证据缺口与查证计划" }
+          {
+            "key": "gap",
+            "type": "textarea",
+            "rows": 2,
+            "label": "证据缺口与查证计划"
+          }
         ]
       }
     ],
     "reminder": "这个实战的目标不是证明旧规则一定糟糕，而是把「一直如此」拆成可检查的形成与维持机制。若证据显示切换成本确实很高，这也是一个有价值的结果。",
     "profileMap": {
-      "oldView": { "step": "rule", "field": "rule" },
-      "newView": { "step": "maintain", "field": "maintain" },
-      "why": { "step": "origin", "field": "origin" }
+      "oldView": {
+        "step": "rule",
+        "field": "rule"
+      },
+      "newView": {
+        "step": "maintain",
+        "field": "maintain"
+      },
+      "why": {
+        "step": "origin",
+        "field": "origin"
+      }
     }
   }
 }
