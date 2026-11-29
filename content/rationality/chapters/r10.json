@@ -5,7 +5,10 @@
   "title": "因果推理",
   "subtitle": "相关不等于因果，然后呢",
   "estimatedMinutes": 36,
-  "prerequisites": ["r07", "r09"],
+  "prerequisites": [
+    "r07",
+    "r09"
+  ],
   "learningObjectives": [
     "能说明相关、共同原因与因果指向的区别",
     "能用反事实思路表述一个因果问题",
@@ -17,7 +20,7 @@
   "sections": {
     "hook": {
       "eyebrow": "认知冲击",
-      "story": "夏天到了，统计发现：冰淇淋销量越高，溺水人数也越多，两者高度相关。有人据此呼吁「禁止卖冰淇淋以减少溺水」。这个建议显然荒唐——但错在哪？谁 simultaneous 导致了两者？",
+      "story": "夏天到了，统计发现：冰淇淋销量越高，溺水人数也越多，两者高度相关。有人据此呼吁「禁止卖冰淇淋以减少溺水」。这个建议显然可疑——但问题究竟出在哪？有没有一个同时影响两者的第三因素？",
       "question": "冰淇淋销量与溺水人数高度相关，最合理的解释是？",
       "options": [
         "A. 吃冰淇淋导致溺水",
@@ -36,10 +39,10 @@
       {
         "name": "相关与因果",
         "tag": "核心概念",
-        "definition": "相关指两个变量一起变化；因果指一个变量的改变会导致另一个变量改变。相关是因果的必要线索，但不是充分证据。",
+        "definition": "相关指两个变量在数据中共同变化；因果指对其中一个变量进行干预会改变另一个变量。观察到的相关是寻找因果关系的重要线索，但不是充分证据；在特定测量或数据结构下，真实因果效应也可能被其他作用掩盖。",
         "solves": "避免把「一起出现」误当成「一个导致另一个」。",
         "why": "除了因果，相关还可能来自共同原因、反向因果或巧合。只看数据无法区分这几种情况。",
-        "limit": "相关仍是重要信号——因果若存在，通常会产生相关。它是筛选线索的第一步，不是终点。",
+        "limit": "相关仍是重要信号。若存在因果作用，通常会在适当的测量和设计下留下统计关联；但混杂、测量误差、选择机制或相反方向的作用可能让关联被扭曲甚至掩盖。",
         "misunderstanding": "以为「相关不等于因果」就等于「相关毫无意义」。它有意义，只是需要更多证据来确定方向。"
       },
       {
@@ -160,9 +163,21 @@
           }
         ],
         "dimensions": [
-          { "id": "confound", "label": "哪种做法更好地控制了混杂？", "answer": "b" },
-          { "id": "direction", "label": "哪种更能排除「活跃用户才用新功能」的解释？", "answer": "b" },
-          { "id": "causal", "label": "哪种更接近因果结论？", "answer": "b" }
+          {
+            "id": "confound",
+            "label": "哪种做法更好地控制了混杂？",
+            "answer": "b"
+          },
+          {
+            "id": "direction",
+            "label": "哪种更能排除「活跃用户才用新功能」的解释？",
+            "answer": "b"
+          },
+          {
+            "id": "causal",
+            "label": "哪种更接近因果结论？",
+            "answer": "b"
+          }
         ],
         "reveal": "A 是比较观察数据：用新功能的人本来可能就更活跃，留存高未必是功能所致。B 通过随机分组，让两组在平均意义上可比，差异更可能来自功能本身。三个维度都选 B。"
       },
@@ -207,7 +222,12 @@
       {
         "type": "basic",
         "prompt": "冰淇淋与溺水共同上升的共同原因是？",
-        "options": ["冰淇淋导致溺水", "溺水导致买冰淇淋", "炎热天气", "统计数据造假"],
+        "options": [
+          "冰淇淋导致溺水",
+          "溺水导致买冰淇淋",
+          "炎热天气",
+          "统计数据造假"
+        ],
         "answer": 2,
         "feedback": "正确。炎热天气同时导致两者，是典型的混杂变量。"
       },
@@ -294,7 +314,11 @@
       "question": "既然相关不等于因果，是不是只有随机对照试验才可信？",
       "answer": "不是。随机对照是识别因果的有力工具，但很多问题无法干预（不能随机分配吸烟、贫困）。这时依靠观察研究、自然实验与因果推断方法，也能得出有条件的因果结论——只是不确定性更大、更依赖假设。关键是标注证据等级和假设，而不是一刀切地否定或接受。"
     },
-    "modelIds": ["correlation-vs-causation", "confounding", "counterfactual-intervention"]
+    "modelIds": [
+      "correlation-vs-causation",
+      "confounding",
+      "counterfactual-intervention"
+    ]
   },
   "visuals": [
     {
@@ -313,11 +337,31 @@
     }
   ],
   "sources": [
-    { "label": "Stanford Encyclopedia of Philosophy: Causation and Counterfactuals", "note": "反事实因果理论", "url": "https://plato.stanford.edu/entries/causation-counterfactual/" },
-    { "label": "Wikipedia: Causal inference", "note": "因果推断方法概述", "url": "https://en.wikipedia.org/wiki/Causal_inference" },
-    { "label": "Wikipedia: Confounding", "note": "混杂变量与虚假相关", "url": "https://en.wikipedia.org/wiki/Confounding" },
-    { "label": "Wikipedia: Directed acyclic graph", "note": "因果图所用的有向无环图基础", "url": "https://en.wikipedia.org/wiki/Directed_acyclic_graph" },
-    { "label": "RAZ 官方目录（因果相关序列）", "note": "原作序列锚点，课程按教学重组", "url": "https://www.readthesequences.com/Contents" }
+    {
+      "label": "Stanford Encyclopedia of Philosophy: Causation and Counterfactuals",
+      "note": "反事实因果理论",
+      "url": "https://plato.stanford.edu/entries/causation-counterfactual/"
+    },
+    {
+      "label": "Wikipedia: Causal inference",
+      "note": "因果推断方法概述",
+      "url": "https://en.wikipedia.org/wiki/Causal_inference"
+    },
+    {
+      "label": "Wikipedia: Confounding",
+      "note": "混杂变量与虚假相关",
+      "url": "https://en.wikipedia.org/wiki/Confounding"
+    },
+    {
+      "label": "Wikipedia: Directed acyclic graph",
+      "note": "因果图所用的有向无环图基础",
+      "url": "https://en.wikipedia.org/wiki/Directed_acyclic_graph"
+    },
+    {
+      "label": "RAZ 官方目录（因果相关序列）",
+      "note": "原作序列锚点，课程按教学重组",
+      "url": "https://www.readthesequences.com/Contents"
+    }
   ],
   "drill": {
     "id": "r10-drill",
@@ -329,8 +373,20 @@
         "label": "写下相关说法",
         "hint": "明确写出 A 和 B，以及它们如何一起变化。",
         "fields": [
-          { "key": "claim", "type": "textarea", "rows": 2, "label": "「A 与 B 相关」的说法", "placeholder": "例：用 AI 工具的团队效率更高。" },
-          { "key": "assumed", "type": "textarea", "rows": 2, "label": "人们通常以为的因果方向", "placeholder": "例：AI 工具提升了效率。" }
+          {
+            "key": "claim",
+            "type": "textarea",
+            "rows": 2,
+            "label": "「A 与 B 相关」的说法",
+            "placeholder": "例：用 AI 工具的团队效率更高。"
+          },
+          {
+            "key": "assumed",
+            "type": "textarea",
+            "rows": 2,
+            "label": "人们通常以为的因果方向",
+            "placeholder": "例：AI 工具提升了效率。"
+          }
         ]
       },
       {
@@ -338,9 +394,25 @@
         "label": "列出三种可能",
         "hint": "A 导致 B？B 导致 A？第三变量 C 同时导致两者？",
         "fields": [
-          { "key": "ab", "type": "textarea", "rows": 2, "label": "A 导致 B 的合理性" },
-          { "key": "ba", "type": "textarea", "rows": 2, "label": "B 导致 A 的可能性" },
-          { "key": "common", "type": "textarea", "rows": 2, "label": "可能的共同原因 C", "placeholder": "有没有一个因素同时导致 A 和 B？" }
+          {
+            "key": "ab",
+            "type": "textarea",
+            "rows": 2,
+            "label": "A 导致 B 的合理性"
+          },
+          {
+            "key": "ba",
+            "type": "textarea",
+            "rows": 2,
+            "label": "B 导致 A 的可能性"
+          },
+          {
+            "key": "common",
+            "type": "textarea",
+            "rows": 2,
+            "label": "可能的共同原因 C",
+            "placeholder": "有没有一个因素同时导致 A 和 B？"
+          }
         ]
       },
       {
@@ -348,7 +420,13 @@
         "label": "做反事实思考",
         "hint": "如果 A 不发生（其他条件不变），B 还会一样吗？",
         "fields": [
-          { "key": "counterfactual", "type": "textarea", "rows": 3, "label": "反事实问题与回答", "placeholder": "如果 A 没发生，B 应该____，因为____。" }
+          {
+            "key": "counterfactual",
+            "type": "textarea",
+            "rows": 3,
+            "label": "反事实问题与回答",
+            "placeholder": "如果 A 没发生，B 应该____，因为____。"
+          }
         ]
       },
       {
@@ -356,8 +434,20 @@
         "label": "能否干预验证",
         "hint": "能不能人为改变 A 并控制其他因素？怎样设计对照？",
         "fields": [
-          { "key": "can_intervene", "type": "textarea", "rows": 2, "label": "可否干预/对照", "placeholder": "可以做 A/B 测试/随机分组，或无法干预因为____。" },
-          { "key": "design", "type": "textarea", "rows": 3, "label": "验证设计或不确定性说明", "placeholder": "若能：比较____与____。若不能：结论受____限制。" }
+          {
+            "key": "can_intervene",
+            "type": "textarea",
+            "rows": 2,
+            "label": "可否干预/对照",
+            "placeholder": "可以做 A/B 测试/随机分组，或无法干预因为____。"
+          },
+          {
+            "key": "design",
+            "type": "textarea",
+            "rows": 3,
+            "label": "验证设计或不确定性说明",
+            "placeholder": "若能：比较____与____。若不能：结论受____限制。"
+          }
         ]
       },
       {
@@ -365,7 +455,13 @@
         "label": "画出因果图假设",
         "hint": "用文字描述你画的箭头：谁导致谁，依据是什么。检验你对假设的自觉。",
         "fields": [
-          { "key": "graph", "type": "textarea", "rows": 3, "label": "因果图与假设依据", "placeholder": "C → A（因为____）；C → B（因为____）；A → B 是否成立取决于____。" }
+          {
+            "key": "graph",
+            "type": "textarea",
+            "rows": 3,
+            "label": "因果图与假设依据",
+            "placeholder": "C → A（因为____）；C → B（因为____）；A → B 是否成立取决于____。"
+          }
         ]
       },
       {
@@ -373,16 +469,39 @@
         "label": "写下暂时结论",
         "hint": "综合以上，你现在认为因果成立吗？确信度多少？还有哪些不确定性？",
         "fields": [
-          { "key": "confidence", "type": "range", "min": 0, "max": 100, "step": 5, "default": 50, "label": "对因果成立的把握" },
-          { "key": "conclusion", "type": "textarea", "rows": 3, "label": "暂时结论与剩余疑问", "placeholder": "目前认为____，把握____%；不确定的是____。" }
+          {
+            "key": "confidence",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "default": 50,
+            "label": "对因果成立的把握"
+          },
+          {
+            "key": "conclusion",
+            "type": "textarea",
+            "rows": 3,
+            "label": "暂时结论与剩余疑问",
+            "placeholder": "目前认为____，把握____%；不确定的是____。"
+          }
         ]
       }
     ],
     "reminder": "因果图是你假设的编码，不是已证明的真相。这个实战的目标是让假设显式化、让不确定性被看见。若没有合适的真实说法，可用明确标注的教学模拟练习。",
     "profileMap": {
-      "oldView": { "step": "claim", "field": "assumed" },
-      "newView": { "step": "conclusion", "field": "conclusion" },
-      "why": { "step": "alternatives", "field": "common" }
+      "oldView": {
+        "step": "claim",
+        "field": "assumed"
+      },
+      "newView": {
+        "step": "conclusion",
+        "field": "conclusion"
+      },
+      "why": {
+        "step": "alternatives",
+        "field": "common"
+      }
     }
   }
 }
