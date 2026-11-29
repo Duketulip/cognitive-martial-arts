@@ -5,7 +5,9 @@
   "title": "贝叶斯思维",
   "subtitle": "新证据如何改变旧判断",
   "estimatedMinutes": 35,
-  "prerequisites": ["r01"],
+  "prerequisites": [
+    "r01"
+  ],
   "learningObjectives": [
     "能区分先验、似然、后验三个量，并说明它们在证据更新中的角色",
     "能用自然频数算出「阳性后患病概率」，解释为什么 99% 准确率不等于 99% 患病概率",
@@ -17,8 +19,8 @@
   "sections": {
     "hook": {
       "eyebrow": "认知冲击",
-      "story": "体检报告显示：某病检测「准确率 99%」，你的结果是阳性。医生脸色凝重。你心里咯噔一下——99% 准确，那我几乎肯定患病了？但真正懂统计的朋友说：先别慌，你真正患病的概率可能只有一半。你愣住了：99% 怎么会变成 50%？",
-      "question": "检测准确率 99%、结果阳性，患病概率应该是多少？",
+      "story": "体检报告写着某项检测「准确率 99%」，你的结果是阳性。报告却没有说明这个 99% 指敏感度、特异度，还是阳性预测值。朋友提醒你：如果患病率只有 1%，而检测的敏感度和特异度都恰好是 99%，阳性后真正患病的概率也只有约 50%。你愣住了：99% 的检测，为什么不是 99% 的患病概率？",
+      "question": "只知道「检测准确率 99%」和结果阳性，能否直接算出患病概率？",
       "options": [
         "A. 99%——准确率就是患病的概率",
         "B. 大约 90%——打个折",
@@ -27,8 +29,8 @@
       ],
       "answer": 3,
       "feedback": {
-        "correct": "对，而且这是最关键的一点：「准确率」是个含混词。它至少可能指敏感度、特异度、阳性预测值中的某一个。不先拆清楚这个病有多罕见、检测的假阳性率是多少，任何数字都是无根的。",
-        "wrong": "再想想：这道题故意用了一个含混词「准确率」。如果患病率是 1%，即使检测很准，健康人也远比病人多——假阳性会淹没真阳性。正确答案是 D：先问清「准确率」指什么，再算。"
+        "correct": "对。不能。先要澄清 99% 指哪一种指标，再知道目标人群的基准率。若敏感度和特异度各为 99%、患病率为 1%，自然频数计算得到的阳性预测值约为 50%。",
+        "wrong": "「准确率」不是足够明确的统计指标。先问清它指敏感度、特异度还是阳性预测值，并确认目标人群的基准率。不能把检测指标直接当成阳性后的患病概率。"
       },
       "reveal": "这一章要训练的能力，是把「一个检测数字」拆成基准率、敏感度、特异度三个量，再老老实实算后验。贝叶斯思维不是一条公式，而是一种习惯：先有判断（先验），看到证据后按证据的强弱调整（后验），而不是把证据直接当成结论。"
     },
@@ -161,9 +163,21 @@
           }
         ],
         "dimensions": [
-          { "id": "term", "label": "哪段区分了敏感度与阳性预测值？", "answer": "b" },
-          { "id": "base", "label": "哪段考虑了基准率？", "answer": "b" },
-          { "id": "honest", "label": "哪段对结论的边界更诚实？", "answer": "b" }
+          {
+            "id": "term",
+            "label": "哪段区分了敏感度与阳性预测值？",
+            "answer": "b"
+          },
+          {
+            "id": "base",
+            "label": "哪段考虑了基准率？",
+            "answer": "b"
+          },
+          {
+            "id": "honest",
+            "label": "哪段对结论的边界更诚实？",
+            "answer": "b"
+          }
         ],
         "reveal": "「准确率」是个陷阱词。说法 A 把敏感度偷换成阳性预测值；说法 B 明确说「对真病人 99% 检出」，并单独给出 50% 的阳性后验。三个维度都要选 B：区分概念、纳入基准率、诚实标注结论适用条件。"
       },
@@ -173,6 +187,23 @@
         "title": "写下你自己的一次先验更新",
         "instruction": "回想一件事：你原本有一个判断，看到某条证据后改了主意（或没改）。写下当时的先验、那条证据、以及你现在给自己的后验（用百分比或高低描述均可）。",
         "placeholder": "我原本认为……（先验）；后来看到……（证据）；现在我认为……（后验，约 __%）"
+      },
+      {
+        "id": "r03-i4",
+        "type": "choice",
+        "title": "概率实验室：换一组基准率",
+        "instruction": "现在把患病率从 1% 改为 10%，敏感度与特异度仍都是 99%。一万人中检测阳性后，真正患病的比例最接近多少？",
+        "options": [
+          "A. 50%",
+          "B. 92%",
+          "C. 99%",
+          "D. 10%"
+        ],
+        "answer": 1,
+        "feedback": {
+          "correct": "约 91.7%。一万人中约 1000 人患病，真阳性约 990 人；9000 名健康者中假阳性约 90 人。阳性者共 1080 人，990/1080≈91.7%。同一检测，换了基准率，后验就明显改变。",
+          "wrong": "用自然频数算：1000 名患者中约 990 人阳性；9000 名健康者中约 90 人假阳性。阳性者 1080 人，其中 990 人患病，约 91.7%。"
+        }
       }
     ],
     "transfer": [
@@ -208,14 +239,24 @@
       {
         "type": "basic",
         "prompt": "患病率 1%、敏感度特异度均 99%，一次阳性的后验约为多少？",
-        "options": ["99%", "90%", "50%", "1%"],
+        "options": [
+          "99%",
+          "90%",
+          "50%",
+          "1%"
+        ],
         "answer": 2,
         "feedback": "正确。真阳 99、假阳 99，阳性者一半真患病，后验约 50%。"
       },
       {
         "type": "basic",
         "prompt": "连续两次独立检测阳性后，后验约为多少？",
-        "options": ["50%", "75%", "99%", "100%"],
+        "options": [
+          "50%",
+          "75%",
+          "99%",
+          "100%"
+        ],
         "answer": 2,
         "feedback": "正确。第一次后验 50% 成为第二次的先验，再更新后约 99%。注意前提是两次检测独立。"
       },
@@ -290,7 +331,11 @@
       "question": "如果一种病极其罕见（患病率万分之一），检测再准，阳性结果也可能不可信。这是不是说明检测没用？",
       "answer": "不是。检测把后验从万分之一提到了一个高得多的数（相对提升巨大），只是绝对数值仍可能不高。更合理的做法是提高阈值、复查、或结合症状提高基准率。贝叶斯思维不是否定检测，而是正确使用检测。"
     },
-    "modelIds": ["prior-likelihood-posterior", "base-rate", "conditional-independence"]
+    "modelIds": [
+      "prior-likelihood-posterior",
+      "base-rate",
+      "conditional-independence"
+    ]
   },
   "visuals": [
     {
@@ -309,10 +354,26 @@
     }
   ],
   "sources": [
-    { "label": "Stanford Encyclopedia of Philosophy: Bayes' Theorem", "note": "贝叶斯定理的权威哲学与概率论综述", "url": "https://plato.stanford.edu/entries/bayes-theorem/" },
-    { "label": "RAZ 官方目录（Bayesian Reasoning 相关序列）", "note": "原作序列锚点，课程按教学重组", "url": "https://www.readthesequences.com/Contents" },
-    { "label": "Wikipedia: Base rate fallacy", "note": "基准率谬误与假阳性悖论的通俗说明", "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy" },
-    { "label": "Wikipedia: Bayes' theorem", "note": "公式、自然频数表述与独立性假设", "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem" }
+    {
+      "label": "Stanford Encyclopedia of Philosophy: Bayes' Theorem",
+      "note": "贝叶斯定理的权威哲学与概率论综述",
+      "url": "https://plato.stanford.edu/entries/bayes-theorem/"
+    },
+    {
+      "label": "RAZ 官方目录（Bayesian Reasoning 相关序列）",
+      "note": "原作序列锚点，课程按教学重组",
+      "url": "https://www.readthesequences.com/Contents"
+    },
+    {
+      "label": "Wikipedia: Base rate fallacy",
+      "note": "基准率谬误与假阳性悖论的通俗说明",
+      "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy"
+    },
+    {
+      "label": "Wikipedia: Bayes' theorem",
+      "note": "公式、自然频数表述与独立性假设",
+      "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem"
+    }
   ],
   "drill": {
     "id": "r03-drill",
@@ -324,8 +385,22 @@
         "label": "写下情境与先验",
         "hint": "明确你判断的对象，并用百分比或高低描述看到证据前的确信度。",
         "fields": [
-          { "key": "situation", "type": "textarea", "rows": 3, "label": "情境（真实或明确标注的虚构）", "placeholder": "例：我想判断某同事是否真的忙到没空回消息。" },
-          { "key": "prior", "type": "range", "min": 0, "max": 100, "step": 5, "default": 50, "label": "看到证据前的确信度（先验）" }
+          {
+            "key": "situation",
+            "type": "textarea",
+            "rows": 3,
+            "label": "情境（真实或明确标注的虚构）",
+            "placeholder": "例：我想判断某同事是否真的忙到没空回消息。"
+          },
+          {
+            "key": "prior",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "default": 50,
+            "label": "看到证据前的确信度（先验）"
+          }
         ]
       },
       {
@@ -333,8 +408,20 @@
         "label": "记录证据与它的区分力",
         "hint": "写清证据是什么，并想：如果这个判断是对的/错的，看到这条证据的可能性分别有多大？",
         "fields": [
-          { "key": "evidence", "type": "textarea", "rows": 3, "label": "我看到的证据", "placeholder": "例：他一整天没回消息。" },
-          { "key": "likelihood", "type": "textarea", "rows": 2, "label": "这条证据在判断为真 vs 为假时的可能性差异", "placeholder": "如果他真的很忙，不回消息很常见；如果不忙，也可能只是忘了……" }
+          {
+            "key": "evidence",
+            "type": "textarea",
+            "rows": 3,
+            "label": "我看到的证据",
+            "placeholder": "例：他一整天没回消息。"
+          },
+          {
+            "key": "likelihood",
+            "type": "textarea",
+            "rows": 2,
+            "label": "这条证据在判断为真 vs 为假时的可能性差异",
+            "placeholder": "如果他真的很忙，不回消息很常见；如果不忙，也可能只是忘了……"
+          }
         ]
       },
       {
@@ -342,7 +429,13 @@
         "label": "检查基准率与假阳性",
         "hint": "这件事在类似情境里原本有多常见？有没有「健康人基数太大导致假阳性淹没真阳性」的同类问题？",
         "fields": [
-          { "key": "base_rate", "type": "textarea", "rows": 3, "label": "基准率与假阳性检查", "placeholder": "类似情况里，这种情况本来有多常见？有没有其他原因也会造成同样现象？" }
+          {
+            "key": "base_rate",
+            "type": "textarea",
+            "rows": 3,
+            "label": "基准率与假阳性检查",
+            "placeholder": "类似情况里，这种情况本来有多常见？有没有其他原因也会造成同样现象？"
+          }
         ]
       },
       {
@@ -350,7 +443,13 @@
         "label": "检查证据是否独立",
         "hint": "你依据的多条信息，会不会因为同一个原因而一起出现？",
         "fields": [
-          { "key": "independence", "type": "textarea", "rows": 2, "label": "证据独立性检查", "placeholder": "这几条信息是独立来源，还是都来自同一个源头？" }
+          {
+            "key": "independence",
+            "type": "textarea",
+            "rows": 2,
+            "label": "证据独立性检查",
+            "placeholder": "这几条信息是独立来源，还是都来自同一个源头？"
+          }
         ]
       },
       {
@@ -358,8 +457,22 @@
         "label": "记录后验与修改幅度",
         "hint": "证据该让你多改、少改，还是几乎不改？写下理由。",
         "fields": [
-          { "key": "posterior", "type": "range", "min": 0, "max": 100, "step": 5, "default": 50, "label": "现在确信度（后验）" },
-          { "key": "why_update", "type": "textarea", "rows": 3, "label": "为什么这样调整（或坚持）", "placeholder": "证据的区分力有多大？基准率怎么影响结论？" }
+          {
+            "key": "posterior",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "default": 50,
+            "label": "现在确信度（后验）"
+          },
+          {
+            "key": "why_update",
+            "type": "textarea",
+            "rows": 3,
+            "label": "为什么这样调整（或坚持）",
+            "placeholder": "证据的区分力有多大？基准率怎么影响结论？"
+          }
         ]
       },
       {
@@ -367,15 +480,30 @@
         "label": "留出可回顾的检验点",
         "hint": "未来看到什么，会让你再次更新？写下可判定的条件。",
         "fields": [
-          { "key": "next_check", "type": "textarea", "rows": 2, "label": "什么证据出现时，我会重新评估", "placeholder": "例：如果他今晚主动说明，我会下调「他在生气」的确信度。" }
+          {
+            "key": "next_check",
+            "type": "textarea",
+            "rows": 2,
+            "label": "什么证据出现时，我会重新评估",
+            "placeholder": "例：如果他今晚主动说明，我会下调「他在生气」的确信度。"
+          }
         ]
       }
     ],
     "reminder": "后验不是事实本身，只是「给定先验与似然时自洽的置信度」。数字不需要精确到小数——你的目的是让调整幅度有依据，而非追求伪精确。",
     "profileMap": {
-      "oldView": { "step": "context", "field": "situation" },
-      "newView": { "step": "update", "field": "why_update" },
-      "why": { "step": "evidence", "field": "evidence" }
+      "oldView": {
+        "step": "context",
+        "field": "situation"
+      },
+      "newView": {
+        "step": "update",
+        "field": "why_update"
+      },
+      "why": {
+        "step": "evidence",
+        "field": "evidence"
+      }
     }
   }
 }
