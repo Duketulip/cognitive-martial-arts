@@ -5,7 +5,10 @@
   "title": "复杂系统与意外结果",
   "subtitle": "非线性、反馈与涌现",
   "estimatedMinutes": 36,
-  "prerequisites": ["c05", "c06"],
+  "prerequisites": [
+    "c05",
+    "c06"
+  ],
   "learningObjectives": [
     "能用反馈回路、时间延迟与局部—整体关系，解释小变化如何产生不成比例的结果",
     "能区分非线性、涌现与蝴蝶效应在科学中的含义和流行误用",
@@ -181,9 +184,21 @@
           }
         ],
         "dimensions": [
-          { "id": "mechanism", "label": "哪份给出了可讨论的机制？", "answer": "b" },
-          { "id": "evidence", "label": "哪份指出了可观察的变量？", "answer": "b" },
-          { "id": "action", "label": "哪份提出了可检验、可逆的干预？", "answer": "b" }
+          {
+            "id": "mechanism",
+            "label": "哪份给出了可讨论的机制？",
+            "answer": "b"
+          },
+          {
+            "id": "evidence",
+            "label": "哪份指出了可观察的变量？",
+            "answer": "b"
+          },
+          {
+            "id": "action",
+            "label": "哪份提出了可检验、可逆的干预？",
+            "answer": "b"
+          }
         ],
         "reveal": "A 用「涌现」给解释画上句号。B 把局部加订、补货延迟与整体波动连起来，并指出该看什么、可以试什么。三个维度都选 B。"
       },
@@ -320,7 +335,13 @@
       "question": "既然系统互相耦合，任何干预都可能带来副作用，是不是最好什么都不做？",
       "answer": "不是。耦合提高的是对副作用与延迟的警觉，不是行动禁令。可采取小步、可逆、分层的干预，预设观察指标与退出条件；「不干预」本身也是一种选择，同样有代价。系统视角的价值，是让行动更可观察、可修订，而不是让行动停摆。"
     },
-    "modelIds": ["nonlinearity", "feedback-loop", "emergence", "time-delay", "local-global"]
+    "modelIds": [
+      "nonlinearity",
+      "feedback-loop",
+      "emergence",
+      "time-delay",
+      "local-global"
+    ]
   },
   "visuals": [
     {
@@ -336,6 +357,13 @@
       "file": "assets/illustrations/c07-local-global.svg",
       "caption": "局部选择与整体结果的耦合：个体重选路径、信号配时、信息传播共同改变路网状态。",
       "purpose": "展示局部变量如何相互作用并改变整体，避免单因解释"
+    },
+    {
+      "id": "c07-scene",
+      "type": "svg",
+      "file": "assets/illustrations/c07-scene.svg",
+      "caption": "复杂系统中的局部连接、反馈回路与整体涌现。",
+      "purpose": "用网络场景帮助学习者直观看到局部互动如何形成整体结果"
     }
   ],
   "sources": [
@@ -375,7 +403,13 @@
         "label": "选定系统与边界",
         "hint": "写清要看的整体结果，不要只看某一个人的感受。",
         "fields": [
-          { "key": "system", "type": "textarea", "rows": 2, "label": "系统与整体结果", "placeholder": "例：团队交付速度与返工率。" }
+          {
+            "key": "system",
+            "type": "textarea",
+            "rows": 2,
+            "label": "系统与整体结果",
+            "placeholder": "例：团队交付速度与返工率。"
+          }
         ]
       },
       {
@@ -383,7 +417,12 @@
         "label": "描述意外结果",
         "hint": "写「预期什么、实际发生什么」，不急着归因。",
         "fields": [
-          { "key": "outcome", "type": "textarea", "rows": 3, "label": "预期与实际" }
+          {
+            "key": "outcome",
+            "type": "textarea",
+            "rows": 3,
+            "label": "预期与实际"
+          }
         ]
       },
       {
@@ -391,7 +430,12 @@
         "label": "列出关键变量",
         "hint": "区分存量与流量，至少写三个，并标注哪些能测到。",
         "fields": [
-          { "key": "variables", "type": "textarea", "rows": 3, "label": "变量与可测代理量" }
+          {
+            "key": "variables",
+            "type": "textarea",
+            "rows": 3,
+            "label": "变量与可测代理量"
+          }
         ]
       },
       {
@@ -399,7 +443,12 @@
         "label": "写出一条反馈回路",
         "hint": "用「A 增加 → B 增加 → A 再增加」或「A 增加 → B 增加 → A 减少」的句式写。",
         "fields": [
-          { "key": "loop", "type": "textarea", "rows": 3, "label": "回路与方向" }
+          {
+            "key": "loop",
+            "type": "textarea",
+            "rows": 3,
+            "label": "回路与方向"
+          }
         ]
       },
       {
@@ -407,7 +456,12 @@
         "label": "标注延迟与阈值",
         "hint": "反馈需要多久？哪个区间可能突然变化？",
         "fields": [
-          { "key": "delay", "type": "textarea", "rows": 3, "label": "时间延迟与可能阈值" }
+          {
+            "key": "delay",
+            "type": "textarea",
+            "rows": 3,
+            "label": "时间延迟与可能阈值"
+          }
         ]
       },
       {
@@ -415,8 +469,23 @@
         "label": "设计可逆的小步干预",
         "hint": "至少勾选一项安全属性，并写清具体动作。",
         "fields": [
-          { "key": "intervention", "type": "textarea", "rows": 3, "label": "干预动作" },
-          { "key": "safety", "type": "checkboxes", "label": "安全属性", "options": ["可逆", "可观察", "可停止", "有小范围对照"] }
+          {
+            "key": "intervention",
+            "type": "textarea",
+            "rows": 3,
+            "label": "干预动作"
+          },
+          {
+            "key": "safety",
+            "type": "checkboxes",
+            "label": "安全属性",
+            "options": [
+              "可逆",
+              "可观察",
+              "可停止",
+              "有小范围对照"
+            ]
+          }
         ]
       },
       {
@@ -424,16 +493,37 @@
         "label": "设观察窗口与更新条件",
         "hint": "用一个数字表示观察天数，并写下什么结果会让你修改回路图。",
         "fields": [
-          { "key": "window", "type": "range", "min": 1, "max": 30, "step": 1, "label": "观察窗口（天）" },
-          { "key": "signal", "type": "textarea", "rows": 2, "label": "修改回路图的条件" }
+          {
+            "key": "window",
+            "type": "range",
+            "min": 1,
+            "max": 30,
+            "step": 1,
+            "label": "观察窗口（天）"
+          },
+          {
+            "key": "signal",
+            "type": "textarea",
+            "rows": 2,
+            "label": "修改回路图的条件"
+          }
         ]
       }
     ],
     "reminder": "这个实战的目标不是证明系统无法理解，而是让解释带上结构与边界。若回路图被证据推翻，那也是进展。",
     "profileMap": {
-      "oldView": { "step": "outcome", "field": "outcome" },
-      "newView": { "step": "loop", "field": "loop" },
-      "why": { "step": "delay", "field": "delay" }
+      "oldView": {
+        "step": "outcome",
+        "field": "outcome"
+      },
+      "newView": {
+        "step": "loop",
+        "field": "loop"
+      },
+      "why": {
+        "step": "delay",
+        "field": "delay"
+      }
     }
   }
 }
