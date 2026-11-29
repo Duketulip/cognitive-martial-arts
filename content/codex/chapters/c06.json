@@ -367,6 +367,13 @@
       "file": "assets/illustrations/c06-metric-side-effects.svg",
       "caption": "目标、代理指标、可预见副作用与制衡手段的对照矩阵。",
       "purpose": "把「指标漏掉什么」做成可填写的检查表，便于事前预演"
+    },
+    {
+      "id": "c06-customer-service-scene",
+      "type": "svg",
+      "file": "assets/illustrations/c06-customer-service-scene.svg",
+      "caption": "客服团队追求更短处理时长，可能让工单更快关闭，却让复开率和满意度恶化。",
+      "purpose": "让指标副作用可视化，呈现被考核行为与真实服务目标之间的偏离。"
     }
   ],
   "sources": [
