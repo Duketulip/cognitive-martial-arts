@@ -22,7 +22,7 @@ window.CMA_CONTENT = {
           "subtitle": "你看到的从来不是世界本身",
           "minutes": 30,
           "prerequisites": [],
-          "status": "sample"
+          "status": "ready"
         },
         {
           "id": "r02",
@@ -33,7 +33,7 @@ window.CMA_CONTENT = {
           "prerequisites": [
             "r01"
           ],
-          "status": "sample"
+          "status": "ready"
         },
         {
           "id": "r03",
@@ -531,6 +531,13 @@ window.CMA_CONTENT = {
               "caption": "线框地图悬浮于真实山地之上：地图上的直线河流，在地表是蜿蜒的河道。简化是有代价的。",
               "purpose": "用概念插画强化「地图不等于领土」的核心隐喻",
               "generatedBy": "tutorial-visual-router2.0 / mscope"
+            },
+            {
+              "id": "r01-scene",
+              "type": "svg",
+              "file": "assets/illustrations/r01-scene.svg",
+              "caption": "电动三轮车的两套独立控制路径：实体钥匙与遥控器并不控制同一条线路。",
+              "purpose": "用场景插画把「熟悉的控制模型遗漏了第二套系统」具象化"
             }
           ],
           "sources": [
@@ -6146,7 +6153,8 @@ window.CMA_CONTENT = {
             }
           }
         }
-      }
+      },
+      "cover": "assets/covers/rationality-cover.svg"
     },
     "zen-motorcycle": {
       "id": "zen-motorcycle",
@@ -6609,6 +6617,13 @@ window.CMA_CONTENT = {
               "file": "assets/illustrations/z01-diagnosis-tree.svg",
               "caption": "诊断允许多条假设路径：供油、点火、进气各有检查方式。",
               "purpose": "可视化多假设诊断，避免过早锁定单一原因"
+            },
+            {
+              "id": "z01-scene",
+              "type": "svg",
+              "file": "assets/illustrations/z01-scene.svg",
+              "caption": "山路旁的摩托车维修：观察、假设、检查与反馈构成认识系统的过程。",
+              "purpose": "用场景插画连接摩托车旅行叙事与系统诊断方法"
             }
           ],
           "sources": [
@@ -11083,7 +11098,8 @@ window.CMA_CONTENT = {
             }
           }
         }
-      }
+      },
+      "cover": "assets/covers/zen-cover.svg"
     },
     "codex": {
       "id": "codex",
@@ -14583,6 +14599,13 @@ window.CMA_CONTENT = {
               "file": "assets/illustrations/c07-local-global.svg",
               "caption": "局部选择与整体结果的耦合：个体重选路径、信号配时、信息传播共同改变路网状态。",
               "purpose": "展示局部变量如何相互作用并改变整体，避免单因解释"
+            },
+            {
+              "id": "c07-scene",
+              "type": "svg",
+              "file": "assets/illustrations/c07-scene.svg",
+              "caption": "复杂系统中的局部连接、反馈回路与整体涌现。",
+              "purpose": "用网络场景帮助学习者直观看到局部互动如何形成整体结果"
             }
           ],
           "sources": [
@@ -17396,7 +17419,8 @@ window.CMA_CONTENT = {
             }
           }
         }
-      }
+      },
+      "cover": "assets/covers/codex-cover.svg"
     }
   }
 };
