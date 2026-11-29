@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-label="复杂系统中的局部连接与反馈">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#19182e"/><stop offset="1" stop-color="#0b1627"/></linearGradient><radialGradient id="halo"><stop stop-color="#9b8cc4" stop-opacity=".35"/><stop offset="1" stop-color="#9b8cc4" stop-opacity="0"/></radialGradient></defs>
+<rect width="860" height="420" rx="18" fill="url(#bg)"/><circle cx="430" cy="205" r="190" fill="url(#halo)"/>
+<g fill="none" stroke="#5fc2d6" stroke-width="2" opacity=".65">
+ <path d="M100 100L260 65 420 135 600 70 760 130M100 100L180 275 360 340 540 270 760 130M260 65L360 340M420 135L540 270M600 70L540 270M180 275L420 135M100 100L540 270M260 65L760 130"/>
+ <path d="M100 100Q430 -30 760 130" stroke="#c7bae8" stroke-dasharray="8 8"/>
+ <path d="M760 130Q820 300 540 270Q300 430 180 275" stroke="#c7bae8" stroke-dasharray="8 8"/>
+</g>
+<g fill="#c7bae8" stroke="#0b1627" stroke-width="6">
+ <circle cx="100" cy="100" r="17"/><circle cx="260" cy="65" r="15"/><circle cx="420" cy="135" r="22"/>
+ <circle cx="600" cy="70" r="16"/><circle cx="760" cy="130" r="18"/><circle cx="180" cy="275" r="18"/>
+ <circle cx="360" cy="340" r="16"/><circle cx="540" cy="270" r="22"/>
+</g>
+<g fill="none" stroke="#e8c96a" stroke-width="3">
+ <circle cx="420" cy="135" r="48"/><circle cx="540" cy="270" r="48"/>
+ <path d="M450 170L510 235" stroke-dasharray="5 6"/>
+</g>
+<text x="430" y="390" fill="#c7bae8" font-family="sans-serif" font-size="17" text-anchor="middle">局部行动彼此连接 · 反馈累积 · 整体结果可能超出单点预期</text>
+</svg>
