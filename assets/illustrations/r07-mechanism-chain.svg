@@ -1,0 +1,20 @@
+<svg viewBox="0 0 860 394" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="机制链：从原因到结果 intermediate 环节">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arwg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3BF"/>
+    </marker>
+  </defs>
+  <rect width="860" height="394" fill="#0E1824"/>
+  <text x="430.0" y="34" fill="#C9A227" font-family="system-ui,sans-serif" font-size="17" font-weight="600" text-anchor="middle">机制链：从原因到结果 intermediate 环节</text>
+<rect x="60" y="90" width="150" height="64" rx="10" fill="#152234" stroke="#C9A227" stroke-width="1.6"/><text x="135.0" y="116.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">原因</text><text x="135.0" y="136.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">触发条件</text>
+<line x1="210" y1="122" x2="306" y2="122" stroke="#22D3EE" stroke-width="2" marker-end="url(#arw)"/>
+<rect x="306" y="90" width="150" height="64" rx="10" fill="#152234" stroke="#22D3EE" stroke-width="1.6"/><text x="381.0" y="116.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">中间机制</text><text x="381.0" y="136.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">看不见的环节</text>
+<line x1="456" y1="122" x2="552" y2="122" stroke="#22D3EE" stroke-width="2" marker-end="url(#arw)"/>
+<rect x="552" y="90" width="150" height="64" rx="10" fill="#152234" stroke="#22D3EE" stroke-width="1.6"/><text x="627.0" y="116.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">中介变量</text><text x="627.0" y="136.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">可测量</text>
+<line x1="702" y1="122" x2="798" y2="122" stroke="#22D3EE" stroke-width="2" marker-end="url(#arw)"/>
+<rect x="798" y="90" width="150" height="64" rx="10" fill="#152234" stroke="#C9A227" stroke-width="1.6"/><text x="873.0" y="116.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">结果</text><text x="873.0" y="136.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">观察到的</text>
+<text x="430.0" y="354" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">拆解机制就是补全「原因→结果」之间看不见的中间环节</text>
+</svg>

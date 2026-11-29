@@ -1,0 +1,104 @@
+[
+  {
+    "file": "r07-mechanism-chain.svg",
+    "type": "flow",
+    "title": "机制链：从原因到结果 intermediate 环节",
+    "nodes": [
+      { "label": "原因", "sub": "触发条件" },
+      { "label": "中间机制", "sub": "看不见的环节" },
+      { "label": "中介变量", "sub": "可测量" },
+      { "label": "结果", "sub": "观察到的" }
+    ],
+    "note": "拆解机制就是补全「原因→结果」之间看不见的中间环节"
+  },
+  {
+    "file": "r07-necessary-sufficient.svg",
+    "type": "matrix",
+    "title": "必要条件与充分条件",
+    "columns": ["条件成立", "结果必出现", "结果必不出现"],
+    "rows": ["充分条件", "必要条件", "充要条件"],
+    "cells": [
+      ["是", "是", "—"],
+      ["否", "—", "是"],
+      ["是", "是", "是"]
+    ],
+    "note": "「下雨」是「地面湿」的充分条件之一，但不是必要条件（洒水也能湿）"
+  },
+  {
+    "file": "r08-inversion-flow.svg",
+    "type": "flow",
+    "title": "逆向思考：从「怎么成功」到「怎么必然失败」",
+    "nodes": [
+      { "label": "正向目标", "sub": "要做好" },
+      { "label": "反转提问", "sub": "怎样会搞砸" },
+      { "label": "列失败路径", "sub": "系统性清单" },
+      { "label": "预防清单", "sub": "逐一封堵" }
+    ],
+    "note": "正面路径有很多条，失败路径往往集中且可枚举"
+  },
+  {
+    "file": "r08-premortem-loop.svg",
+    "type": "loop",
+    "title": "预分析：在行动前先办一场「失败葬礼」",
+    "stages": [
+      { "label": "假设已失败", "sub": "未来视角" },
+      { "label": "写失败原因", "sub": "各自独立" },
+      { "label": "找共性风险", "sub": "汇总排序" },
+      { "label": "现在就预防", "sub": "改计划" }
+    ],
+    "center": "先想怎么死，才能活下来",
+    "note": "比「这次一定成功」的乐观更能暴露真实风险"
+  },
+  {
+    "file": "r09-calibration-tree.svg",
+    "type": "tree",
+    "title": "校准：把「信心」变成可检验的预测",
+    "root": { "label": "我说「70% 把握」", "sub": "意味着什么" },
+    "branches": [
+      { "label": "10 次里对约 7 次", "sub": "长期频率", "prob": "校准", "good": true },
+      { "label": "10 次里对 9 次", "sub": "说明过度保守", "prob": "欠自信", "good": false },
+      { "label": "10 次里对 5 次", "sub": "说明过度自信", "prob": "过自信", "good": false }
+    ],
+    "note": "单次结果不说明预测好坏；看的是同置信度的一批预测"
+  },
+  {
+    "file": "r09-confidence-bands.svg",
+    "type": "compare",
+    "title": "概率表达：精确数字 vs 合理区间",
+    "columns": ["情境", "伪精确说法", "更诚实的说法"],
+    "rows": [
+      { "label": "明天是否下雨", "values": ["降水概率 73.4%", "大约七成，可能 60-80%"] },
+      { "label": "项目能否按时", "values": ["90% 成功", "有把握但不确定，约七八成"] },
+      { "label": "依据", "values": ["无来源的小数", "有依据的区间"] }
+    ],
+    "note": "小数点的位数不等于证据的质量；区间往往比单点更诚实"
+  },
+  {
+    "file": "r10-causal-network.svg",
+    "type": "network",
+    "title": "相关不等于因果：找出共同原因",
+    "nodes": [
+      { "id": "a", "label": "冰淇淋销量" },
+      { "id": "b", "label": "溺水人数" },
+      { "id": "c", "label": "炎热天气" }
+    ],
+    "edges": [
+      { "from": "c", "to": "a", "label": "导致" },
+      { "from": "c", "to": "b", "label": "导致" },
+      { "from": "a", "to": "b", "label": "看似相关" }
+    ],
+    "note": "冰淇淋与溺水一起上升，共同原因是夏天的炎热——不是彼此"
+  },
+  {
+    "file": "r10-observe-vs-intervene.svg",
+    "type": "compare",
+    "title": "观察 vs 干预",
+    "columns": ["问题", "观察数据", "干预数据"],
+    "rows": [
+      { "label": "能回答", "values": ["看到 X 时 Y 常发生吗", "人为改变 X，Y 会变吗"] },
+      { "label": "受混杂影响", "values": ["是", "理论上可控"] },
+      { "label": "例子", "values": ["吃保健品的人更健康", "随机分组试验"] }
+    ],
+    "note": "因果图依赖假设；随机干预是控制混杂的有力手段"
+  }
+]

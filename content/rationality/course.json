@@ -79,46 +79,46 @@
       "id": "r07",
       "index": 7,
       "title": "把问题拆解到基本机制",
-      "subtitle": "",
+      "subtitle": "沿着机制链往下拆",
       "minutes": 34,
       "prerequisites": [
         "r06"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "r08",
       "index": 8,
       "title": "逆向思考",
-      "subtitle": "",
+      "subtitle": "反过来想，总是反过来想",
       "minutes": 30,
       "prerequisites": [
         "r07"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "r09",
       "index": 9,
       "title": "概率与不确定性",
-      "subtitle": "",
+      "subtitle": "你有多确定，真的吗",
       "minutes": 32,
       "prerequisites": [
         "r03"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "r10",
       "index": 10,
       "title": "因果推理",
-      "subtitle": "",
+      "subtitle": "相关不等于因果，然后呢",
       "minutes": 36,
       "prerequisites": [
         "r07",
         "r09"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "r11",
