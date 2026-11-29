@@ -5,7 +5,9 @@
   "title": "激励机制如何改变行为",
   "subtitle": "指标、代理与副作用",
   "estimatedMinutes": 32,
-  "prerequisites": ["c05"],
+  "prerequisites": [
+    "c05"
+  ],
   "learningObjectives": [
     "能解释委托—代理关系中目标差异与信息不对称如何产生道德风险",
     "能用「目标—代理指标—行为—副作用」链条分析一项奖励设计",
@@ -54,10 +56,10 @@
       {
         "name": "古德哈特定律",
         "tag": "判定工具",
-        "definition": "一项指标一旦被当作目标使用，它就倾向于失去作为可靠衡量指标的价值。这是经验性概括，不是数学定律。",
+        "definition": "常见的经验性警示是：当一个指标被直接当作目标，参与者会调整行为去优化这个数字，指标因此可能不再可靠地代表原本目标。它常被称为「古德哈特定律」，但不同文献中的表述与归因并不完全一致，不应把它当作严格数学定律。",
         "solves": "解释考核指标被「优化」之后，数字与真实决策逐渐脱节的现象。",
         "why": "被考核者会把资源投向可测量维度，包括表面达标；原本只是「信号」的数字，开始被「生产」。",
-        "limit": "效应强弱取决于指标质量、复核成本与指标数量。单一、粗糙、易于操纵的指标风险更高；因此不能推出「任何量化都无效」。",
+        "limit": "效应强弱取决于指标质量、复核成本、参与者可操纵空间与指标数量。单一、粗糙、易操纵的指标风险更高；这不意味着任何量化都无效。",
         "misunderstanding": "把它当成拒绝一切指标的理由，或当成「人性本坏」的证明。"
       },
       {
@@ -176,9 +178,21 @@
           }
         ],
         "dimensions": [
-          { "id": "goal", "label": "哪份把目标与指标分开写了？", "answer": "b" },
-          { "id": "side", "label": "哪份预演了可能的绕行方式？", "answer": "b" },
-          { "id": "verify", "label": "哪份设置了复核与反馈通道？", "answer": "b" }
+          {
+            "id": "goal",
+            "label": "哪份把目标与指标分开写了？",
+            "answer": "b"
+          },
+          {
+            "id": "side",
+            "label": "哪份预演了可能的绕行方式？",
+            "answer": "b"
+          },
+          {
+            "id": "verify",
+            "label": "哪份设置了复核与反馈通道？",
+            "answer": "b"
+          }
         ],
         "reveal": "方案 A 把单一数字当成目标，副作用要等很久才在别处显现。方案 B 承认扭曲的可能，用指标组合、抽样和小范围试运行把副作用尽早暴露出来。三个维度都选 B。"
       },
@@ -188,6 +202,23 @@
         "title": "给一项任务设计激励",
         "instruction": "选一项你负责或熟悉的任务。写出：真实目标、当前代理指标、两种可预见的绕行方式、一个制衡指标、一项抽样复核方法，以及什么证据会让你改指标。",
         "placeholder": "目标：____。代理指标：____。绕行方式一：____。绕行方式二：____。制衡指标：____。复核方法：____。改指标的条件：____。"
+      },
+      {
+        "id": "c06-i4",
+        "type": "choice",
+        "title": "指标实验室：数字漂亮，目标却变差？",
+        "instruction": "一家店把客服考核改成「每小时关闭 20 个工单」。一周后关闭量上涨，但顾客重复咨询也明显增加。下一步哪种做法最能检验指标是否带偏行为？",
+        "options": [
+          "A. 再把目标提高到每小时 25 个",
+          "B. 取消所有数据指标，只凭主管感觉评价",
+          "C. 抽样检查工单是否真正解决，同时观察重复咨询、满意度和复杂问题处理情况",
+          "D. 只奖励关闭量最高的员工"
+        ],
+        "answer": 2,
+        "feedback": {
+          "correct": "对。关闭量只是代理指标。抽样核验真实解决情况，再配合重复咨询和满意度等护栏指标，才能看见数字背后的行为变化。",
+          "wrong": "继续加码单一数字，可能放大原有绕行；完全放弃数据也失去反馈。要把代理指标与真实目标交叉核对。"
+        }
       }
     ],
     "transfer": [
@@ -315,7 +346,12 @@
       "question": "既然激励会扭曲行为，是不是干脆不设指标？",
       "answer": "不是。没有指标会让目标难以沟通、反馈变得迟缓。关键是承认扭曲的可能：用指标组合、延迟兑现、抽样复核和小范围试运行把副作用尽早暴露出来，并保留修改通道。真正要避免的不是指标本身，而是把代理指标误当成目标本身。"
     },
-    "modelIds": ["principal-agent", "moral-hazard", "goodhart-law", "incentive-boundary"]
+    "modelIds": [
+      "principal-agent",
+      "moral-hazard",
+      "goodhart-law",
+      "incentive-boundary"
+    ]
   },
   "visuals": [
     {
@@ -353,6 +389,11 @@
       "label": "Wikipedia: Incentive",
       "note": "激励的概念、物质与非物质形式；支撑「激励并非行为唯一来源」的边界讨论。",
       "url": "https://en.wikipedia.org/wiki/Incentive"
+    },
+    {
+      "label": "Strathern (1997), ‘Improving ratings’: audit in the British University system",
+      "note": "分析评价指标成为目标后可能反过来改变被评价行为；文中讨论了常被称为 Goodhart's law 的表述及其归因背景",
+      "url": "https://doi.org/10.1017/S1062798700002660"
     }
   ],
   "drill": {
@@ -365,7 +406,13 @@
         "label": "写清真实目标",
         "hint": "用「我们希望发生什么」来写，不要用数字代替目标。",
         "fields": [
-          { "key": "goal", "type": "textarea", "rows": 2, "label": "真实目标", "placeholder": "例：用户的问题被一次解决。" }
+          {
+            "key": "goal",
+            "type": "textarea",
+            "rows": 2,
+            "label": "真实目标",
+            "placeholder": "例：用户的问题被一次解决。"
+          }
         ]
       },
       {
@@ -373,7 +420,12 @@
         "label": "写出当前代理指标",
         "hint": "写下实际被考核、被奖励或被复盘的那些数字。",
         "fields": [
-          { "key": "metric", "type": "textarea", "rows": 2, "label": "代理指标" }
+          {
+            "key": "metric",
+            "type": "textarea",
+            "rows": 2,
+            "label": "代理指标"
+          }
         ]
       },
       {
@@ -381,7 +433,12 @@
         "label": "标出指标与目标的差距",
         "hint": "哪些对目标重要的东西没有被指标覆盖？",
         "fields": [
-          { "key": "gap", "type": "textarea", "rows": 3, "label": "被漏掉的维度" }
+          {
+            "key": "gap",
+            "type": "textarea",
+            "rows": 3,
+            "label": "被漏掉的维度"
+          }
         ]
       },
       {
@@ -389,7 +446,12 @@
         "label": "预演两种绕行方式",
         "hint": "写「看起来达标但目标受损」的具体做法，不要写成泛指的「有人会作弊」。",
         "fields": [
-          { "key": "gaming", "type": "textarea", "rows": 3, "label": "两种达标却偏离目标的做法" }
+          {
+            "key": "gaming",
+            "type": "textarea",
+            "rows": 3,
+            "label": "两种达标却偏离目标的做法"
+          }
         ]
       },
       {
@@ -397,8 +459,23 @@
         "label": "选择对冲手段",
         "hint": "至少选两项，并在下一步写清其中一项怎么落地。",
         "fields": [
-          { "key": "safeguards", "type": "checkboxes", "label": "对冲手段", "options": ["增加制衡指标", "随机抽样复核", "奖励延迟兑现", "小范围试运行"] },
-          { "key": "sideeffects", "type": "textarea", "rows": 2, "label": "我准备观察的副作用指标" }
+          {
+            "key": "safeguards",
+            "type": "checkboxes",
+            "label": "对冲手段",
+            "options": [
+              "增加制衡指标",
+              "随机抽样复核",
+              "奖励延迟兑现",
+              "小范围试运行"
+            ]
+          },
+          {
+            "key": "sideeffects",
+            "type": "textarea",
+            "rows": 2,
+            "label": "我准备观察的副作用指标"
+          }
         ]
       },
       {
@@ -406,16 +483,37 @@
         "label": "记录确信度与修改条件",
         "hint": "写下什么结果会让你认定指标需要修改。",
         "fields": [
-          { "key": "confidence", "type": "range", "min": 0, "max": 100, "step": 5, "label": "对当前指标设计的确信度（%）" },
-          { "key": "trigger", "type": "textarea", "rows": 2, "label": "触发修改的条件" }
+          {
+            "key": "confidence",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "label": "对当前指标设计的确信度（%）"
+          },
+          {
+            "key": "trigger",
+            "type": "textarea",
+            "rows": 2,
+            "label": "触发修改的条件"
+          }
         ]
       }
     ],
     "reminder": "这个实战的目标不是找出「坏人」，而是发现指标与目标之间的缝隙。如果检查后确认当前设计已经覆盖关键维度，那也是有用的结论。",
     "profileMap": {
-      "oldView": { "step": "metric", "field": "metric" },
-      "newView": { "step": "sideeffects", "field": "sideeffects" },
-      "why": { "step": "gap", "field": "gap" }
+      "oldView": {
+        "step": "metric",
+        "field": "metric"
+      },
+      "newView": {
+        "step": "sideeffects",
+        "field": "sideeffects"
+      },
+      "why": {
+        "step": "gap",
+        "field": "gap"
+      }
     }
   }
 }
