@@ -389,6 +389,13 @@
       "file": "assets/illustrations/r04-bias-loop.svg",
       "caption": "动机性推理的自我强化环：想要的结论→选择性找证据→合理化→确信升级。",
       "purpose": "用反馈环展示偏差如何互相加固，对应机制第 4-6 步"
+    },
+    {
+      "id": "r04-bias-filter-scene",
+      "type": "svg",
+      "file": "assets/illustrations/r04-bias-filter-scene.svg",
+      "caption": "创业信息流：只看见成功案例，未必看见全部样本。",
+      "purpose": "把抽象认知偏差放入创业信息筛选场景，帮助学习者观察自己看见了什么、漏掉了什么。"
     }
   ],
   "sources": [
