@@ -312,6 +312,13 @@
       "file": "assets/illustrations/z06-feedback-loop.svg",
       "caption": "维修中的反馈循环：每次循环都缩小可能性空间。",
       "purpose": "展示诊断的循环性与状态更新"
+    },
+    {
+      "id": "z06-diagnostic-scene",
+      "type": "svg",
+      "file": "assets/illustrations/z06-diagnostic-scene.svg",
+      "caption": "维修师傅不盲目换件，而是选择能区分供电、点火与进气假设的检查。",
+      "purpose": "将诊断流程落到维修现场，突出区分性检查而非盲目换件。"
     }
   ],
   "sources": [
