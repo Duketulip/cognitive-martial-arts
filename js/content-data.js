@@ -1,5 +1,5 @@
 /* 自动生成：由 build.py 从 content/ 目录打包，请勿手动编辑 */
-window.CMA_CONTENT = {
+window.CMA_CONTENT = window.CMA_CONTENT = {
   "version": 1,
   "books": {
     "rationality": {
@@ -1540,6 +1540,13 @@ window.CMA_CONTENT = {
               "file": "assets/illustrations/r03-bayes-update-flow.svg",
               "caption": "先验经似然与归一化变成后验；后验又成为下一次更新的先验。",
               "purpose": "展示贝叶斯更新的循环结构，强调证据累积"
+            },
+            {
+              "id": "r03-clinic-scene",
+              "type": "svg",
+              "file": "assets/illustrations/r03-clinic-scene.svg",
+              "caption": "诊室中的阳性结果只是证据的一部分；先看检测前人群的基准率，再计算阳性预测值。",
+              "purpose": "用诊室情境把基准率、检测结果和阳性预测值放在同一画面中，帮助学习者先建立人群视角。"
             }
           ],
           "sources": [
@@ -5033,6 +5040,13 @@ window.CMA_CONTENT = {
               "file": "assets/illustrations/r10-observe-vs-intervene.svg",
               "caption": "观察数据问「看到 X 时 Y 是否常发生」，干预数据问「改变 X 后 Y 是否变化」。",
               "purpose": "对比观察与干预能回答的不同问题"
+            },
+            {
+              "id": "r10-confounder-scene",
+              "type": "svg",
+              "file": "assets/illustrations/r10-confounder-scene.svg",
+              "caption": "炎热天气同时影响冰淇淋销量与游泳风险；共同原因可以制造相关，不代表两个变量互为因果。",
+              "purpose": "用夏日场景呈现共同原因造成的相关错觉，为后续因果网络图提供现实锚点。"
             }
           ],
           "sources": [
@@ -8141,6 +8155,13 @@ window.CMA_CONTENT = {
               "file": "assets/illustrations/z04-expert-loop.svg",
               "caption": "专家直觉的形成循环：练习→反馈→模式内化→直觉。",
               "purpose": "展示反馈在直觉形成中的关键作用"
+            },
+            {
+              "id": "z04-new-system-scene",
+              "type": "svg",
+              "file": "assets/illustrations/z04-new-system-scene.svg",
+              "caption": "熟练维修师傅面对陌生电子系统时，先把经验当作候选假设，再用检测反馈校准直觉。",
+              "purpose": "呈现专家经验跨入陌生环境时的边界，强调直觉必须接受反馈检验。"
             }
           ],
           "sources": [
@@ -9091,6 +9112,13 @@ window.CMA_CONTENT = {
               "file": "assets/illustrations/z06-feedback-loop.svg",
               "caption": "维修中的反馈循环：每次循环都缩小可能性空间。",
               "purpose": "展示诊断的循环性与状态更新"
+            },
+            {
+              "id": "z06-diagnostic-scene",
+              "type": "svg",
+              "file": "assets/illustrations/z06-diagnostic-scene.svg",
+              "caption": "维修师傅不盲目换件，而是选择能区分供电、点火与进气假设的检查。",
+              "purpose": "将诊断流程落到维修现场，突出区分性检查而非盲目换件。"
             }
           ],
           "sources": [
@@ -11704,6 +11732,13 @@ window.CMA_CONTENT = {
               "file": "assets/illustrations/c01-fallacy-check.svg",
               "caption": "结论范围扩大：从'特定条件下的证据'跳到对象、条件、强度都更大的结论。",
               "purpose": "对比证据范围与结论范围，让跨得太大的推理步显形"
+            },
+            {
+              "id": "c01-ecommerce-sample-scene",
+              "type": "svg",
+              "file": "assets/illustrations/c01-ecommerce-sample-scene.svg",
+              "caption": "商家邀请的老客户中好评率很高，但这批样本不一定代表所有潜在消费者。",
+              "purpose": "将样本代表性问题放进电商调研情境，连接论证结构与真实商业判断。"
             }
           ],
           "sources": [
@@ -14220,6 +14255,13 @@ window.CMA_CONTENT = {
               "file": "assets/illustrations/c06-metric-side-effects.svg",
               "caption": "目标、代理指标、可预见副作用与制衡手段的对照矩阵。",
               "purpose": "把「指标漏掉什么」做成可填写的检查表，便于事前预演"
+            },
+            {
+              "id": "c06-customer-service-scene",
+              "type": "svg",
+              "file": "assets/illustrations/c06-customer-service-scene.svg",
+              "caption": "客服团队追求更短处理时长，可能让工单更快关闭，却让复开率和满意度恶化。",
+              "purpose": "让指标副作用可视化，呈现被考核行为与真实服务目标之间的偏离。"
             }
           ],
           "sources": [
