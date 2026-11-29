@@ -334,6 +334,13 @@
       "file": "assets/illustrations/z05-fact-value.svg",
       "caption": "从事实判断到价值判断：能力不能单独决定该做什么。",
       "purpose": "可视化事实与价值的区分与衔接"
+    },
+    {
+      "id": "z05-human-ai-service-scene",
+      "type": "svg",
+      "file": "assets/illustrations/z05-human-ai-service-scene.svg",
+      "caption": "AI 处理标准问题，人工接手复杂情境；效率与体验需要共同设计。",
+      "purpose": "用人机协作客服现场呈现技术效率与人文关怀之间的真实权衡。"
     }
   ],
   "sources": [
