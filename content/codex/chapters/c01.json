@@ -176,9 +176,21 @@
           }
         ],
         "dimensions": [
-          { "id": "claim", "label": "哪份明确写出了结论及其范围？", "answer": "a" },
-          { "id": "premise", "label": "哪份挖出了隐含前提？", "answer": "a" },
-          { "id": "chain", "label": "哪份标出了推理链里跨度最大的一步？", "answer": "a" }
+          {
+            "id": "claim",
+            "label": "哪份明确写出了结论及其范围？",
+            "answer": "a"
+          },
+          {
+            "id": "premise",
+            "label": "哪份挖出了隐含前提？",
+            "answer": "a"
+          },
+          {
+            "id": "chain",
+            "label": "哪份标出了推理链里跨度最大的一步？",
+            "answer": "a"
+          }
         ],
         "reveal": "标注 B 只是复述并赞同原话，没有拆解。标注 A 把结论、证据、隐含前提和推理链分开写，还指出'多人采用→方法可靠'这一步需要独立核实。三个维度都选 A。"
       },
@@ -188,6 +200,23 @@
         "title": "给一段话做论证标注",
         "instruction": "找一段你最近看到的说服性文字（广告、推文、汇报均可；涉及隐私请用公开材料）。写下：①它要你接受的结论及范围；②明面证据；③至少一个隐含前提；④推理链里跨度最大的一步；⑤哪种证据会让你改变判断。",
         "placeholder": "结论（含范围）：____。证据：____。隐含前提：____。跨度最大的一步：____。会让我改主意的证据：____。"
+      },
+      {
+        "id": "c01-i4",
+        "type": "choice",
+        "title": "论证拆弹：证据能走多远？",
+        "instruction": "某商家邀请 30 位老客户试用新品，其中 27 人表示满意。市场部准备写：「消费者普遍认为这款产品值得购买。」你最应该先追问什么？",
+        "options": [
+          "A. 27 人已经超过一半，可以直接代表所有消费者",
+          "B. 只要满意率达到 90%，就不必说明样本来源",
+          "C. 这 30 人如何被选中、是否代表目标消费者，以及结论是否应限定为「这批受邀老客户」",
+          "D. 把「普遍认为」改成「一致认为」，表达更有力度"
+        ],
+        "answer": 2,
+        "feedback": {
+          "correct": "对。27/30 是这批受邀老客户中的结果，不自动代表所有消费者。样本如何产生，决定了结论能推广到哪里。把结论范围和样本范围对齐，才是合格论证。",
+          "wrong": "关键不只是比例，而是样本代表性与结论范围。先查这 30 人如何选出，再决定能说到什么程度。"
+        }
       }
     ],
     "transfer": [
@@ -315,7 +344,12 @@
       "question": "如果拆解后找不到明显漏洞，是不是就可以放心接受这个结论？",
       "answer": "不一定。找不到漏洞只说明这段论证目前能自洽地支持结论，不排除前提本身错、证据来源不可靠，或存在你还没掌握的反向证据。稳妥的做法是把结论写成'在当前证据下暂且接受'，并留一句'什么新证据会让我改主意'。"
     },
-    "modelIds": ["claim-scope", "evidence-premise", "inference-chain", "structure-vs-truth"]
+    "modelIds": [
+      "claim-scope",
+      "evidence-premise",
+      "inference-chain",
+      "structure-vs-truth"
+    ]
   },
   "visuals": [
     {
@@ -334,9 +368,21 @@
     }
   ],
   "sources": [
-    { "label": "Wikipedia: Argument", "note": "论点、前提、结论与推理结构的概述；用于搭建论证拆解框架", "url": "https://en.wikipedia.org/wiki/Argument" },
-    { "label": "Wikipedia: Fallacy", "note": "常见谬误的分类与说明；用于识别推理跳跃的常见形态，而非给对话贴标签", "url": "https://en.wikipedia.org/wiki/Fallacy" },
-    { "label": "Stanford Encyclopedia of Philosophy: Informal Logic", "note": "非形式逻辑的权威综述；支撑'好论证的标准不止形式有效'的讨论", "url": "https://plato.stanford.edu/entries/logic-informal/" }
+    {
+      "label": "Wikipedia: Argument",
+      "note": "论点、前提、结论与推理结构的概述；用于搭建论证拆解框架",
+      "url": "https://en.wikipedia.org/wiki/Argument"
+    },
+    {
+      "label": "Wikipedia: Fallacy",
+      "note": "常见谬误的分类与说明；用于识别推理跳跃的常见形态，而非给对话贴标签",
+      "url": "https://en.wikipedia.org/wiki/Fallacy"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy: Informal Logic",
+      "note": "非形式逻辑的权威综述；支撑'好论证的标准不止形式有效'的讨论",
+      "url": "https://plato.stanford.edu/entries/logic-informal/"
+    }
   ],
   "drill": {
     "id": "c01-drill",
@@ -348,7 +394,13 @@
         "label": "选一段说服性文字",
         "hint": "公开材料或明确标注的虚构均可。先只抄原文，不评价。",
         "fields": [
-          { "key": "source_text", "type": "textarea", "rows": 3, "label": "原文", "placeholder": "例：同行都用这个方法，所以你也该用。" }
+          {
+            "key": "source_text",
+            "type": "textarea",
+            "rows": 3,
+            "label": "原文",
+            "placeholder": "例：同行都用这个方法，所以你也该用。"
+          }
         ]
       },
       {
@@ -356,7 +408,12 @@
         "label": "写下结论与范围",
         "hint": "用一句话复述作者要你接受的主张，写清对象、条件、强度。",
         "fields": [
-          { "key": "claim", "type": "textarea", "rows": 2, "label": "结论及其对象、条件、强度" }
+          {
+            "key": "claim",
+            "type": "textarea",
+            "rows": 2,
+            "label": "结论及其对象、条件、强度"
+          }
         ]
       },
       {
@@ -364,7 +421,12 @@
         "label": "列出明面证据",
         "hint": "逐条写下数据、观察或引用，并标注来源；写不出来源的标为待核对。",
         "fields": [
-          { "key": "evidence", "type": "textarea", "rows": 3, "label": "证据与来源" }
+          {
+            "key": "evidence",
+            "type": "textarea",
+            "rows": 3,
+            "label": "证据与来源"
+          }
         ]
       },
       {
@@ -372,7 +434,12 @@
         "label": "挖出隐含前提",
         "hint": "问：要让这些证据支持这个结论，还得默认什么成立？",
         "fields": [
-          { "key": "hidden_premise", "type": "textarea", "rows": 3, "label": "没写出但被默认成立的假设" }
+          {
+            "key": "hidden_premise",
+            "type": "textarea",
+            "rows": 3,
+            "label": "没写出但被默认成立的假设"
+          }
         ]
       },
       {
@@ -380,7 +447,12 @@
         "label": "画推理链并标最大跳跃",
         "hint": "把证据到结论的中间步骤写出，圈出跨得最大的一步。",
         "fields": [
-          { "key": "chain", "type": "textarea", "rows": 3, "label": "从证据到结论的中间步骤" }
+          {
+            "key": "chain",
+            "type": "textarea",
+            "rows": 3,
+            "label": "从证据到结论的中间步骤"
+          }
         ]
       },
       {
@@ -388,17 +460,43 @@
         "label": "定结论范围与复核点",
         "hint": "写清证据能支撑到哪，以及什么新证据出现时你会改变判断。",
         "fields": [
-          { "key": "scope", "type": "textarea", "rows": 2, "label": "证据能支撑的范围" },
-          { "key": "confidence", "type": "range", "min": 0, "max": 100, "step": 5, "label": "当前可接受程度（%）" },
-          { "key": "check", "type": "textarea", "rows": 2, "label": "什么证据出现时我会改主意" }
+          {
+            "key": "scope",
+            "type": "textarea",
+            "rows": 2,
+            "label": "证据能支撑的范围"
+          },
+          {
+            "key": "confidence",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "label": "当前可接受程度（%）"
+          },
+          {
+            "key": "check",
+            "type": "textarea",
+            "rows": 2,
+            "label": "什么证据出现时我会改主意"
+          }
         ]
       }
     ],
     "reminder": "标注的目的不是驳倒对方，而是让'听起来有道理'变成四项可逐条检查的内容。指出论证不足，不等于结论一定错。",
     "profileMap": {
-      "oldView": { "step": "text", "field": "source_text" },
-      "newView": { "step": "chain", "field": "chain" },
-      "why": { "step": "hidden", "field": "hidden_premise" }
+      "oldView": {
+        "step": "text",
+        "field": "source_text"
+      },
+      "newView": {
+        "step": "chain",
+        "field": "chain"
+      },
+      "why": {
+        "step": "hidden",
+        "field": "hidden_premise"
+      }
     }
   }
 }
