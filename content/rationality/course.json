@@ -11,17 +11,137 @@
   "description": "建立一套可靠的认知纠错机制。学习区分现实、解释与主观感受，识别认知偏差，并根据新证据真正更新观点。",
   "sourceNote": "原作是 2006–2009 年博客文章的编辑合集（6 卷、26 序列、333 篇），本课程按问题重组，不声称是原作的系统翻译。",
   "chapters": [
-    { "id": "r01", "index": 1, "title": "地图不等于领土", "subtitle": "你看到的从来不是世界本身", "minutes": 30, "prerequisites": [], "status": "sample" },
-    { "id": "r02", "index": 2, "title": "信念究竟从哪里来？", "subtitle": "你相信的，未必是你证实的", "minutes": 28, "prerequisites": ["r01"], "status": "sample" },
-    { "id": "r03", "index": 3, "title": "贝叶斯思维", "subtitle": "新证据如何改变旧判断", "minutes": 35, "prerequisites": ["r01"], "status": "planned" },
-    { "id": "r04", "index": 4, "title": "认知偏差与自我欺骗", "subtitle": "", "minutes": 40, "prerequisites": ["r02"], "status": "planned" },
-    { "id": "r05", "index": 5, "title": "如何真正改变自己的观点？", "subtitle": "", "minutes": 32, "prerequisites": ["r04"], "status": "planned" },
-    { "id": "r06", "index": 6, "title": "模糊问题与伪解释", "subtitle": "", "minutes": 30, "prerequisites": ["r01"], "status": "planned" },
-    { "id": "r07", "index": 7, "title": "把问题拆解到基本机制", "subtitle": "", "minutes": 34, "prerequisites": ["r06"], "status": "planned" },
-    { "id": "r08", "index": 8, "title": "逆向思考", "subtitle": "", "minutes": 30, "prerequisites": ["r07"], "status": "planned" },
-    { "id": "r09", "index": 9, "title": "概率与不确定性", "subtitle": "", "minutes": 32, "prerequisites": ["r03"], "status": "planned" },
-    { "id": "r10", "index": 10, "title": "因果推理", "subtitle": "", "minutes": 36, "prerequisites": ["r07", "r09"], "status": "planned" },
-    { "id": "r11", "index": 11, "title": "理性与情绪", "subtitle": "", "minutes": 28, "prerequisites": ["r04"], "status": "planned" },
-    { "id": "r12", "index": 12, "title": "建立个人认知纠错系统", "subtitle": "", "minutes": 40, "prerequisites": ["r05", "r10"], "status": "planned" }
+    {
+      "id": "r01",
+      "index": 1,
+      "title": "地图不等于领土",
+      "subtitle": "你看到的从来不是世界本身",
+      "minutes": 30,
+      "prerequisites": [],
+      "status": "sample"
+    },
+    {
+      "id": "r02",
+      "index": 2,
+      "title": "信念究竟从哪里来？",
+      "subtitle": "你相信的，未必是你证实的",
+      "minutes": 28,
+      "prerequisites": [
+        "r01"
+      ],
+      "status": "sample"
+    },
+    {
+      "id": "r03",
+      "index": 3,
+      "title": "贝叶斯思维",
+      "subtitle": "新证据如何改变旧判断",
+      "minutes": 35,
+      "prerequisites": [
+        "r01"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "r04",
+      "index": 4,
+      "title": "认知偏差与自我欺骗",
+      "subtitle": "那些你察觉不到的自我欺骗",
+      "minutes": 40,
+      "prerequisites": [
+        "r02"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "r05",
+      "index": 5,
+      "title": "如何真正改变自己的观点？",
+      "subtitle": "让观点真正发生位移",
+      "minutes": 32,
+      "prerequisites": [
+        "r04"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "r06",
+      "index": 6,
+      "title": "模糊问题与伪解释",
+      "subtitle": "当解释什么也没解释",
+      "minutes": 30,
+      "prerequisites": [
+        "r01"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "r07",
+      "index": 7,
+      "title": "把问题拆解到基本机制",
+      "subtitle": "",
+      "minutes": 34,
+      "prerequisites": [
+        "r06"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "r08",
+      "index": 8,
+      "title": "逆向思考",
+      "subtitle": "",
+      "minutes": 30,
+      "prerequisites": [
+        "r07"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "r09",
+      "index": 9,
+      "title": "概率与不确定性",
+      "subtitle": "",
+      "minutes": 32,
+      "prerequisites": [
+        "r03"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "r10",
+      "index": 10,
+      "title": "因果推理",
+      "subtitle": "",
+      "minutes": 36,
+      "prerequisites": [
+        "r07",
+        "r09"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "r11",
+      "index": 11,
+      "title": "理性与情绪",
+      "subtitle": "",
+      "minutes": 28,
+      "prerequisites": [
+        "r04"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "r12",
+      "index": 12,
+      "title": "建立个人认知纠错系统",
+      "subtitle": "",
+      "minutes": 40,
+      "prerequisites": [
+        "r05",
+        "r10"
+      ],
+      "status": "planned"
+    }
   ]
 }
