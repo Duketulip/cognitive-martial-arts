@@ -350,6 +350,13 @@
       "file": "assets/illustrations/z04-expert-loop.svg",
       "caption": "专家直觉的形成循环：练习→反馈→模式内化→直觉。",
       "purpose": "展示反馈在直觉形成中的关键作用"
+    },
+    {
+      "id": "z04-new-system-scene",
+      "type": "svg",
+      "file": "assets/illustrations/z04-new-system-scene.svg",
+      "caption": "熟练维修师傅面对陌生电子系统时，先把经验当作候选假设，再用检测反馈校准直觉。",
+      "purpose": "呈现专家经验跨入陌生环境时的边界，强调直觉必须接受反馈检验。"
     }
   ],
   "sources": [
