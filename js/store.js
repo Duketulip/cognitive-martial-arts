@@ -7,6 +7,7 @@
     breakthroughs: 'breakthroughs',
     models: 'models',
     profile: 'profile',
+    drills: 'drills',
     settings: 'settings'
   };
 
@@ -73,6 +74,41 @@
       p.unshift(Object.assign({ id: 'p' + Date.now(), at: Date.now() }, entry));
       this.set(KEYS.profile, p);
     },
+    /* ---------- 真实情境实战修炼 ----------
+       记录结构：{ [chapterId]: [ { id, at, updatedAt, values } ] }
+       values: { [stepId]: { [fieldKey]: string | number | string[] } }
+       所有数据只保存在本机 localStorage。写入失败时返回 ok:false，由界面给出明确反馈。 */
+    getDrills(chapterId) {
+      const all = this.get(KEYS.drills, {});
+      if (!chapterId) return all;
+      return Array.isArray(all[chapterId]) ? all[chapterId] : [];
+    },
+    saveDrill(chapterId, values, editId) {
+      const all = this.get(KEYS.drills, {});
+      if (!Array.isArray(all[chapterId])) all[chapterId] = [];
+      const now = Date.now();
+      let id = editId || null;
+      let isNew = false;
+      if (editId) {
+        const idx = all[chapterId].findIndex(r => r.id === editId);
+        if (idx < 0) return { ok: false, reason: '找不到要修改的记录，请刷新后重试' };
+        all[chapterId][idx] = Object.assign({}, all[chapterId][idx], { values, updatedAt: now });
+      } else {
+        id = 'd' + now + Math.random().toString(36).slice(2, 6);
+        all[chapterId].unshift({ id, chapterId, at: now, updatedAt: now, values });
+        isNew = true;
+      }
+      if (!this.set(KEYS.drills, all)) {
+        return { ok: false, reason: '本机存储写入失败（空间已满、隐私模式或被浏览器禁用）' };
+      }
+      return { ok: true, id, isNew };
+    },
+    removeDrill(chapterId, id) {
+      const all = this.get(KEYS.drills, {});
+      if (!Array.isArray(all[chapterId])) return false;
+      all[chapterId] = all[chapterId].filter(r => r.id !== id);
+      return this.set(KEYS.drills, all);
+    },
     // 全量备份
     exportJSON() {
       const data = { app: 'cognitive-martial-arts', version: 1, exportedAt: Date.now() };
@@ -122,6 +158,39 @@
         lines.push(`- 仍然存在的疑问：${p.questions || '—'}`);
         lines.push('');
       });
+
+      lines.push('## 实战修炼记录', '');
+      const drills = this.getDrills();
+      const bookList = window.CMA_CONTENT ? window.CMA_CONTENT.books : {};
+      const findDrill = cid => {
+        let found = null;
+        Object.keys(bookList).forEach(bid => {
+          const ch = bookList[bid].chaptersData && bookList[bid].chaptersData[cid];
+          if (ch && ch.drill) found = { drill: ch.drill, title: `${bookList[bid].title} · ${ch.title}` };
+        });
+        return found;
+      };
+      let drillTotal = 0;
+      Object.keys(drills).forEach(cid => {
+        const list = Array.isArray(drills[cid]) ? drills[cid] : [];
+        if (!list.length) return;
+        const meta = findDrill(cid);
+        list.forEach(r => {
+          drillTotal++;
+          lines.push(`### ${meta ? meta.title : cid} · ${new Date(r.at).toLocaleString('zh-CN')}`, '');
+          (meta && meta.drill.steps ? meta.drill.steps : []).forEach(st => {
+            const stepVal = (r.values || {})[st.id] || {};
+            lines.push(`**${st.label}**`);
+            (st.fields || []).forEach(f => {
+              const v = stepVal[f.key];
+              const shown = Array.isArray(v) ? v.join('、') : (v == null || v === '' ? '—' : String(v));
+              lines.push(`- ${f.label}：${shown}`);
+            });
+            lines.push('');
+          });
+        });
+      });
+      if (!drillTotal) lines.push('（暂无记录）', '');
 
       lines.push('## 我的笔记', '');
       if (notes.length === 0) lines.push('（暂无笔记）', '');

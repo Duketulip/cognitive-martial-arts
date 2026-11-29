@@ -4,79 +4,163 @@
 <body>
 <pre id="out">running...</pre>
 <iframe id="frame" src="../index.html#chapter/rationality/r01" style="width:1200px;height:800px"></iframe>
+<iframe id="mobile" src="../index.html#chapter/rationality/r01" style="width:390px;height:800px"></iframe>
 <script>
 const out = document.getElementById('out');
 const lines = [];
 function log(name, ok, detail) { lines.push((ok ? 'PASS ' : 'FAIL ') + name + (detail ? ' :: ' + detail : '')); }
 function done() { out.textContent = lines.join('\n'); document.title = lines.some(l=>l.startsWith('FAIL')) ? 'TEST FAIL' : 'TEST PASS'; }
-setTimeout(() => {
+const frameEl = document.getElementById('frame');
+const F = () => frameEl.contentDocument;
+const W = () => frameEl.contentWindow;
+
+function testR01() {
   try {
-    const f = document.getElementById('frame').contentDocument;
-    const w = document.getElementById('frame').contentWindow;
+    const f = F(), w = W();
+    w.CMAStore.clearAll();
+    w.confirm = () => true;
     log('内容加载', !!w.CMA_CONTENT && !!w.CMA_CONTENT.books.rationality, Object.keys(w.CMA_CONTENT?.books || {}).join(','));
     log('章节正文渲染', !!f.querySelector('#sec-hook') && !!f.querySelector('#sec-quiz'));
     log('图示引用（含 AI 插画）', f.querySelectorAll('.figure img').length >= 3, f.querySelectorAll('.figure img').length + ' 张');
 
-    // 认知冲击：点击正确选项 B（index 1）
     const hookBtn = f.querySelector('[data-hook-opt="1"]');
     hookBtn.click();
     log('认知冲击反馈', !!f.querySelector('.hook-feedback .feedback.good'));
     log('认知冲击揭晓', f.querySelector('#sec-hook .reveal').style.display === 'block');
 
-    // 概念卡展开
     const concept = f.querySelectorAll('.concept')[1];
     concept.querySelector('.concept-head').click();
     log('概念卡展开', concept.classList.contains('open'));
+    log('教学模型非线性说明', f.querySelector('#sec-mechanism .model-note')?.textContent.includes('不是大脑认知过程的固定流水线'));
+    log('租金工具边界补充', !!f.querySelector('#sec-concepts .boundary-note'));
 
-    // 互动1：分类，全部按顺序选择正确答案
     const answers = ['fact','interpretation','hypothesis','fact','interpretation','hypothesis'];
     const rows = f.querySelectorAll('#r01-i1 .classify-row');
-    answers.forEach((cat, i) => {
-      rows[i].querySelector(`[data-cat="${cat}"]`).click();
-    });
-    const checkBtns = f.querySelectorAll('#r01-i1 button.btn-primary');
-    checkBtns[0].click();
+    answers.forEach((cat, i) => { rows[i].querySelector(`[data-cat="${cat}"]`).click(); });
+    f.querySelectorAll('#r01-i1 button.btn-primary')[0].click();
     const resultText = f.querySelector('#r01-i1 .classify-result').textContent;
     log('分类互动判分', resultText.includes('6/6'), resultText.slice(0, 40));
 
-    // 互动2：正确的是 index 2
     f.querySelector('#r01-i2 [data-opt="2"]').click();
     log('情境互动反馈', !!f.querySelector('#r01-i2 .feedback.good'));
 
-    // 测验：3 基础 + 2 情境 + 1 反例，答案 0,1,1,1,2,1
+    // AI 输出四维判断
+    const cmp = f.querySelector('#r01-i3');
+    ['fluency:a','structure:b','evidence:b','accuracy:b'].forEach(pair => {
+      const [dim, pick] = pair.split(':');
+      cmp.querySelector(`[data-cmp="${dim}"][data-pick="${pick}"]`).click();
+    });
+    cmp.querySelector('button.btn-primary').click();
+    log('AI 输出四维判断', !!cmp.querySelector('.feedback.good') && cmp.textContent.includes('4/4'));
+
+    // 实战：多步骤填写 + 保存
+    const drill = f.querySelector('#sec-drill');
+    log('R01 实战五步渲染', drill && drill.querySelectorAll('.drill-step').length === 5,
+        drill ? drill.querySelectorAll('.drill-step').length + ' 步' : 'missing');
+    drill.querySelectorAll('textarea[data-drill-field]').forEach((ta, i) => { ta.value = '测试内容 ' + (i + 1); });
+    const range = drill.querySelector('input[type="range"][data-drill-field="confidence"]');
+    range.value = '55';
+    range.dispatchEvent(new Event('input'));
+    log('滑块数值同步', drill.querySelector('[data-drill-out="confidence"]').textContent === '55%');
+    drill.querySelector('[data-drill-save]').click();
+    const saved = w.CMAStore.getDrills('r01');
+    log('实战多步骤保存', saved.length === 1 && saved[0].values.first.first_explanation === '测试内容 2' && saved[0].values.update.confidence === 55,
+        JSON.stringify(saved[0]?.values?.update?.confidence));
+    log('保存成功反馈', drill.querySelector('[data-drill-status]').classList.contains('good'));
+    log('实战记录可回顾', drill.querySelector('[data-drill-count]').textContent === '1' && !!drill.querySelector('[data-drill-view]'));
+    log('实战联动认知档案', w.CMAStore.getProfile().some(p => p.kind === 'drill' && p.drillId === saved[0]?.id));
+
+    // 查看 / 修改
+    drill.querySelector('[data-drill-view]').click();
+    log('历史记录查看弹层', !!f.querySelector('.modal .drill-view-step'));
+    w.CMA.closeModal();
+    drill.querySelector('[data-drill-edit]').click();
+    log('载入记录可修改', drill.querySelector('[data-drill-field="first_explanation"]').value === '测试内容 2');
+    drill.querySelector('[data-drill-field="first_explanation"]').value = '修改后的解释';
+    drill.querySelector('[data-drill-save]').click();
+    const edited = w.CMAStore.getDrills('r01');
+    log('修改不产生重复记录', edited.length === 1 && edited[0].values.first.first_explanation === '修改后的解释');
+
+    // 测验 + 原进度
     const quizAns = [0,1,1,1,2,1];
     quizAns.forEach((a, i) => { const b = f.querySelector(`[data-q="${i}"][data-a="${a}"]`); if (b) b.click(); });
     f.querySelector('#quiz-items > button.btn-primary').click();
     const score = f.querySelector('#quiz-score-val').textContent;
     log('测验计分', score === '6/6', score);
-
-    // 存档
     const prog = w.CMAStore.getProgress();
     log('进度保存', !!prog.r01 && prog.r01.quiz.score === 6, JSON.stringify(prog.r01));
 
-    // 卡片翻转
     f.querySelector('[data-card="0"]').click();
     log('突破卡片翻转', f.querySelector('[data-card="0"]').classList.contains('flipped'));
-
-    // 卡片收藏
     f.querySelector('[data-fav="0"]').click();
     log('卡片收藏', w.CMAStore.getFavorites().includes('r01-card-0'));
 
-    // 导出
     const md = w.CMAStore.exportMarkdown();
-    log('Markdown 导出', md.includes('学习进度') && md.includes('地图不等于领土'), md.length + ' 字符');
+    log('Markdown 导出含实战', md.includes('实战修炼记录') && md.includes('修改后的解释'), md.length + ' 字符');
     const js = w.CMAStore.exportJSON();
-    log('JSON 导出', js.includes('cognitive-martial-arts'), js.length + ' 字符');
+    log('JSON 导出含实战', js.includes('"drills"') && js.includes('cognitive-martial-arts'), js.length + ' 字符');
 
-    // 级联：档案弹层
     w.CMA.openArchive();
-    log('认知档案弹层', !!f.querySelector('.modal'));
+    log('档案含实战入口', !!f.querySelector('.modal') && f.querySelector('.modal').textContent.includes('实战修炼记录'));
+    w.CMA.closeModal();
 
+    // 删除记录（最后做）
+    drill.querySelector('[data-drill-del]').click();
+    log('删除实战记录', w.CMAStore.getDrills('r01').length === 0);
+
+    // R02：切换路由后测试
+    w.location.hash = '#chapter/rationality/r02';
+    setTimeout(testR02, 1500);
   } catch (e) {
-    lines.push('FAIL 异常 :: ' + e.message + ' @ ' + e.stack.split('\n')[1]);
+    lines.push('FAIL R01 异常 :: ' + e.message + ' @ ' + (e.stack.split('\n')[1] || ''));
+    done();
   }
-  done();
-}, 2500);
+}
+
+function testR02() {
+  try {
+    const f = F(), w = W();
+    const page = f.querySelector('#chapter-article');
+    log('R02 章节切换', !!page && page.textContent.includes('信念究竟从哪里来'));
+    log('R02 承接 R01', f.querySelector('#sec-hook .reveal')?.textContent.includes('第一章'));
+    log('R02 来源分类边界', f.querySelector('#sec-concepts')?.textContent.includes('不是信念形成因素的完整、互斥分类'));
+    log('R02 事件表述已校准', !page.textContent.includes('事件本身是沉默的') && page.textContent.includes('有限但真实的信息'));
+    const drill = f.querySelector('#sec-drill');
+    log('R02 实战六步渲染', drill && drill.querySelectorAll('.drill-step').length === 6,
+        drill ? drill.querySelectorAll('.drill-step').length + ' 步' : 'missing');
+    log('R02 确信度前后滑块', drill && drill.querySelectorAll('input[type="range"]').length === 2);
+    log('R02 来源多选非互斥', drill && drill.querySelectorAll('input[type="checkbox"]').length === 10);
+    drill.querySelectorAll('textarea[data-drill-field]').forEach((ta, i) => { ta.value = '审计内容 ' + (i + 1); });
+    drill.querySelectorAll('input[type="checkbox"]')[0].click();
+    drill.querySelector('[data-drill-save]').click();
+    const rec = w.CMAStore.getDrills('r02');
+    log('R02 实战保存含多选', rec.length === 1 && rec[0].values.sources.source_types.includes('个人经验'),
+        JSON.stringify(rec[0]?.values?.sources?.source_types));
+
+    // 移动端视口：检查横向溢出
+    const mf = document.getElementById('mobile').contentDocument;
+    const mw = document.getElementById('mobile').contentWindow;
+    mw.location.hash = '#chapter/rationality/r02';
+    setTimeout(() => {
+      try {
+        const width = mf.documentElement.clientWidth;
+        const scroll = mf.documentElement.scrollWidth;
+        log('移动端无横向溢出', scroll <= width + 2, `client=${width} scroll=${scroll}`);
+        const md = mf.querySelector('#sec-drill');
+        log('移动端实战区可见', !!md && md.querySelectorAll('.drill-step').length === 6);
+        const ta = md && md.querySelector('textarea');
+        log('移动端输入框字号', ta && parseFloat(mw.getComputedStyle(ta).fontSize) >= 16,
+            ta ? mw.getComputedStyle(ta).fontSize : 'n/a');
+      } catch (e) { lines.push('FAIL 移动端异常 :: ' + e.message); }
+      done();
+    }, 1200);
+  } catch (e) {
+    lines.push('FAIL R02 异常 :: ' + e.message + ' @ ' + (e.stack.split('\n')[1] || ''));
+    done();
+  }
+}
+
+setTimeout(testR01, 2500);
 </script>
 </body>
 </html>

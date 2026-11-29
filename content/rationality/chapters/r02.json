@@ -5,9 +5,11 @@
   "title": "信念究竟从哪里来？",
   "subtitle": "你相信的，未必是你证实的",
   "estimatedMinutes": 28,
-  "prerequisites": ["r01"],
+  "prerequisites": [
+    "r01"
+  ],
   "learningObjectives": [
-    "能说出信念形成的四条主要路径：经验、情绪、权威与群体、熟悉感",
+    "能说出信念形成的四条主要教学路径：经验、情绪、权威与群体、熟悉感，并知道这不是完整、互斥的分类",
     "能识别「熟悉」被误认为「正确」的情形",
     "能对一个自己持有的信念做来源溯源"
   ],
@@ -26,9 +28,9 @@
       "answer": 1,
       "feedback": {
         "correct": "对。你接受的解释往往不是证据最强的，而是最「顺手」的——它和你此刻的情绪、过往的经历、对自己的看法最匹配。",
-        "wrong": "注意题目问的是「为什么是这个」。证据本身并不偏向任何一个解释——三条消息你都没收到。真正决定选择的是你自己：情绪、经验、身份。正确答案是 B。"
+        "wrong": "注意题目问的是「为什么是这个」。没收到回复确实提供了有限信息，但它不足以在三个解释之间做出区分。真正决定你选哪个的，更多是你自己：情绪、经验、身份。正确答案是 B。"
       },
-      "reveal": "信念不是从证据里凭空长出来的。它来自经验、情绪、权威、群体和熟悉感——而这些路径，每一条都可能让你相信一个错误的东西。"
+      "reveal": "第一章我们发现，自己的解释模型可能不完整。这一章继续追问：当多个解释同时存在时，究竟是什么影响了你最先接受其中一个？情绪、经验、权威、群体和熟悉感可能参与了选择，但它们不等同于证据。信念不是从证据里凭空长出来的——它来自这些路径，而每一条都可能让你相信一个错误的东西。"
     },
     "concepts": [
       {
@@ -38,7 +40,8 @@
         "solves": "解释「为什么聪明人也会相信错误的东西」——因为聪明只提升推理能力，不改变信念的输入渠道。",
         "why": "人不可能亲自验证每一件事。借助经验捷径、情绪信号和他人证言是必要的生存策略；问题在于这些捷径会在现代环境里失灵。",
         "limit": "这些路径并非全坏。专家直觉来自高质量经验，情绪能提示危险，群体能传递知识。关键是知道它们何时可靠。",
-        "misunderstanding": "以为「我是自己想清楚的」。大多数信念的起点都不是独立思考，而是环境的馈赠。"
+        "misunderstanding": "以为「我是自己想清楚的」。大多数信念的起点都不是独立思考，而是环境的馈赠。",
+        "boundaryNote": "这是一组用于训练来源识别的教学分类，不是信念形成因素的完整、互斥分类。其他因素（如记忆、推理、教育、语言框架、激励和环境）也可能影响信念；同一个信念往往同时被多条路径塑造。"
       },
       {
         "name": "熟悉感 ≠ 正确性",
@@ -61,14 +64,38 @@
     ],
     "mechanism": {
       "title": "一个信念是怎么装进脑子的？",
-      "intro": "事件本身是沉默的，它不自带意义。意义是你加上去的，加的过程有六个环节。",
+      "intro": "事件本身可能提供有限但真实的信息。我们需要区分三件事：事件提供的证据、证据尚未覆盖的部分，以及自己额外补充的解释。下面六步描述的是「解释如何被选中」，不是说事件本身没有意义。",
       "steps": [
-        { "n": 1, "name": "事件沉默", "detail": "同事没回消息，只是一个物理事实。它不包含「讨厌你」或「在忙」的信息。" },
-        { "n": 2, "name": "情绪先到", "detail": "焦虑给事件染色，让威胁性解释跳出来；平静状态下，同样的事件可能根本不被注意。" },
-        { "n": 3, "name": "记忆候选", "detail": "你过去见过什么，就更容易想到什么。刚刷到过「职场冷暴力」的内容，威胁解释就更容易出现。" },
-        { "n": 4, "name": "权威与群体", "detail": "「大家都这么说」「专家讲过」提供现成答案，省去自己验证的力气。" },
-        { "n": 5, "name": "重复变熟悉", "detail": "同一解释出现多次，熟悉感伪装成正确感。你开始觉得「本来就是这么回事」。" },
-        { "n": 6, "name": "身份锁定", "detail": "如果接受某个解释会威胁你的自我形象，你会拒绝它——不是基于证据，而是基于自我保护。" }
+        {
+          "n": 1,
+          "name": "有限的信息",
+          "detail": "同事没回消息，确实提供了一点信息（比如他当天没有回复），但它远不足以确定原因。沟通习惯、历史行为、工作状态、其他背景信息都可能影响。把「没回复」与「讨厌我」分开，是这一步的关键。"
+        },
+        {
+          "n": 2,
+          "name": "情绪先到",
+          "detail": "焦虑给事件染色，让威胁性解释跳出来；平静状态下，同样的事件可能根本不被注意。"
+        },
+        {
+          "n": 3,
+          "name": "记忆候选",
+          "detail": "你过去见过什么，就更容易想到什么。刚刷到过「职场冷暴力」的内容，威胁解释就更容易出现。"
+        },
+        {
+          "n": 4,
+          "name": "权威与群体",
+          "detail": "「大家都这么说」「专家讲过」提供现成答案，省去自己验证的力气。"
+        },
+        {
+          "n": 5,
+          "name": "重复变熟悉",
+          "detail": "同一解释出现多次，熟悉感伪装成正确感。你开始觉得「本来就是这么回事」。"
+        },
+        {
+          "n": 6,
+          "name": "身份锁定",
+          "detail": "如果接受某个解释会威胁你的自我形象，你会拒绝它——不是基于证据，而是基于自我保护。"
+        }
       ]
     },
     "cases": [
@@ -145,13 +172,83 @@
       }
     ],
     "quiz": [
-      { "type": "basic", "prompt": "信念形成的主要路径不包括下列哪一项？", "options": ["个人经验", "情绪状态", "权威与群体", "纯粹的逻辑必然"], "answer": 3, "feedback": "正确。逻辑推演是加工方式，不是信念的原始来源。" },
-      { "type": "basic", "prompt": "「听多了就觉得对」描述的是哪种现象？", "options": ["确认偏误", "熟悉感被误认为正确性", "幸存者偏差", "锚定效应"], "answer": 1, "feedback": "正确。加工流畅度被大脑误当成真理信号。" },
-      { "type": "basic", "prompt": "「解释的可得性」说的是？", "options": ["最先想到的解释往往不是概率最高的", "解释越长越可信", "专家的解释一定对", "解释必须可证伪"], "answer": 0, "feedback": "正确。记忆提取的难易被误当成发生频率。" },
-      { "type": "scenario", "prompt": "你焦虑时觉得「这次面试肯定完了」。按本章框架，这是什么？", "options": ["准确的风险评估", "情绪给事件染色，生成了威胁性解释", "权威意见", "基于数据的预测"], "answer": 1, "feedback": "正确。情绪提供信号，但不提供结论。" },
-      { "type": "scenario", "prompt": "一位物理学家推荐某保健品。下列哪个态度最恰当？", "options": ["完全相信，他是专家", "完全否定，专家也会错", "把「谁说的」和「证据是什么」分开核查", "看广告投放量决定"], "answer": 2, "feedback": "正确。权威有边界，核查证据才是关键。" },
-      { "type": "counter", "prompt": "有人说「所有信念都是社会建构，所以没有真假」。本章会如何评价？", "options": ["完全赞同", "这是相对主义，论证自毁", "这是正确的哲学立场", "说明情绪不可信"], "answer": 1, "feedback": "正确。如果一切都是建构，那这个判断本身也是建构——它无法自我证成。" },
-      { "type": "open", "prompt": "选一个你从群体里继承的信念（家庭、公司、圈子都可以）。它承担的功能是描述世界，还是标记归属？如果去掉群体身份，你还会相信它吗？", "hint": "回答会存入个人认知档案。重点不是否定群体，而是看清信念在替你做什么。" }
+      {
+        "type": "basic",
+        "prompt": "信念形成的主要路径不包括下列哪一项？",
+        "options": [
+          "个人经验",
+          "情绪状态",
+          "权威与群体",
+          "纯粹的逻辑必然"
+        ],
+        "answer": 3,
+        "feedback": "正确。逻辑推演是加工方式，不是信念的原始来源。"
+      },
+      {
+        "type": "basic",
+        "prompt": "「听多了就觉得对」描述的是哪种现象？",
+        "options": [
+          "确认偏误",
+          "熟悉感被误认为正确性",
+          "幸存者偏差",
+          "锚定效应"
+        ],
+        "answer": 1,
+        "feedback": "正确。加工流畅度被大脑误当成真理信号。"
+      },
+      {
+        "type": "basic",
+        "prompt": "「解释的可得性」说的是？",
+        "options": [
+          "最先想到的解释往往不是概率最高的",
+          "解释越长越可信",
+          "专家的解释一定对",
+          "解释必须可证伪"
+        ],
+        "answer": 0,
+        "feedback": "正确。记忆提取的难易被误当成发生频率。"
+      },
+      {
+        "type": "scenario",
+        "prompt": "你焦虑时觉得「这次面试肯定完了」。按本章框架，这是什么？",
+        "options": [
+          "准确的风险评估",
+          "情绪给事件染色，生成了威胁性解释",
+          "权威意见",
+          "基于数据的预测"
+        ],
+        "answer": 1,
+        "feedback": "正确。情绪提供信号，但不提供结论。"
+      },
+      {
+        "type": "scenario",
+        "prompt": "一位物理学家推荐某保健品。下列哪个态度最恰当？",
+        "options": [
+          "完全相信，他是专家",
+          "完全否定，专家也会错",
+          "把「谁说的」和「证据是什么」分开核查",
+          "看广告投放量决定"
+        ],
+        "answer": 2,
+        "feedback": "正确。权威有边界，核查证据才是关键。"
+      },
+      {
+        "type": "counter",
+        "prompt": "有人说「所有信念都是社会建构，所以没有真假」。本章会如何评价？",
+        "options": [
+          "完全赞同",
+          "这是相对主义，论证自毁",
+          "这是正确的哲学立场",
+          "说明情绪不可信"
+        ],
+        "answer": 1,
+        "feedback": "正确。如果一切都是建构，那这个判断本身也是建构——它无法自我证成。"
+      },
+      {
+        "type": "open",
+        "prompt": "选一个你从群体里继承的信念（家庭、公司、圈子都可以）。它承担的功能是描述世界，还是标记归属？如果去掉群体身份，你还会相信它吗？",
+        "hint": "回答会存入个人认知档案。重点不是否定群体，而是看清信念在替你做什么。"
+      }
     ]
   },
   "breakthrough": {
@@ -182,16 +279,205 @@
       "question": "专家说的话一定更正确吗？",
       "answer": "不一定，但也不能一概否定。专家的优势是在自己的领域内拥有更高质量的经验模型和更快的模式识别。但优势有三条边界：领域边界（跨领域时优势消失）、结构变化（环境变了，旧经验可能失效）、激励机制（权威的判断可能被利益关系扭曲）。恰当的态度不是「信」或「不信」，而是把「谁说的」与「证据是什么」分开处理。"
     },
-    "modelIds": ["four-sources-of-belief", "familiarity-not-truth", "availability-of-explanations"]
+    "modelIds": [
+      "four-sources-of-belief",
+      "familiarity-not-truth",
+      "availability-of-explanations"
+    ]
   },
   "visuals": [
-    { "id": "belief-sources-svg", "type": "svg", "file": "assets/illustrations/belief-sources.svg", "caption": "四条来源汇入同一个信念：经验、情绪、权威与群体、熟悉感。", "purpose": "展示信念并非单一来源，对应本章核心概念" },
-    { "id": "interpretation-fork-svg", "type": "svg", "file": "assets/illustrations/interpretation-fork.svg", "caption": "同一个沉默事件，通向三个不同的解释。走哪条路，取决于你，而不是事件。", "purpose": "可视化「认知冲击」案例，强化事实与解释的分离" },
-    { "id": "r02-belief-sources-illustration", "type": "illustration", "file": "assets/illustrations/r02-belief-sources.png", "caption": "感官、语言、文化与他人证言四股光线，经过不同棱镜折射后才汇成掌中的信念晶体。", "purpose": "用概念插画强化「信念是加工产物」的核心隐喻", "generatedBy": "tutorial-visual-router2.0 / mscope" }
+    {
+      "id": "belief-sources-svg",
+      "type": "svg",
+      "file": "assets/illustrations/belief-sources.svg",
+      "caption": "四条来源汇入同一个信念：经验、情绪、权威与群体、熟悉感。",
+      "purpose": "展示信念并非单一来源，对应本章核心概念"
+    },
+    {
+      "id": "interpretation-fork-svg",
+      "type": "svg",
+      "file": "assets/illustrations/interpretation-fork.svg",
+      "caption": "同一个信息有限的事件，通向三个不同的解释。走哪条路，取决于你如何补充证据未覆盖的部分。",
+      "purpose": "可视化「认知冲击」案例，强化事实与解释的分离"
+    },
+    {
+      "id": "r02-belief-sources-illustration",
+      "type": "illustration",
+      "file": "assets/illustrations/r02-belief-sources.png",
+      "caption": "感官、语言、文化与他人证言四股光线，经过不同棱镜折射后才汇成掌中的信念晶体。",
+      "purpose": "用概念插画强化「信念是加工产物」的核心隐喻",
+      "generatedBy": "tutorial-visual-router2.0 / mscope"
+    }
   ],
   "sources": [
-    { "label": "Belief in Belief", "note": "原作文章，信念与表演性信念", "url": "https://www.lesswrong.com/posts/R3nFbTCgTcTA5Dxac/belief-in-belief" },
-    { "label": "Feeling Rational", "note": "原作文章，感受理性与实际理性的区别", "url": "https://www.lesswrong.com/posts/E9f7DMFzya4RK4d5Z/feeling-rational" },
-    { "label": "Cached Thoughts", "note": "原作文章，现成思想如何替代独立推理", "url": "https://www.lesswrong.com/posts/jZMiYYH9JHzQzLxFR/cached-thoughts" }
-  ]
+    {
+      "label": "Belief in Belief",
+      "note": "原作文章，信念与表演性信念",
+      "url": "https://www.lesswrong.com/posts/R3nFbTCgTcTA5Dxac/belief-in-belief"
+    },
+    {
+      "label": "Feeling Rational",
+      "note": "原作文章，感受理性与实际理性的区别",
+      "url": "https://www.lesswrong.com/posts/E9f7DMFzya4RK4d5Z/feeling-rational"
+    },
+    {
+      "label": "Cached Thoughts",
+      "note": "原作文章，现成思想如何替代独立推理",
+      "url": "https://www.lesswrong.com/posts/jZMiYYH9JHzQzLxFR/cached-thoughts"
+    }
+  ],
+  "drill": {
+    "id": "r02-drill",
+    "title": "给一个强信念做来源审计",
+    "intro": "选一个你现在确实相信的真实观点——不必是最争议的，但最好是你愿意认真检查的那个。审计的目标不是逼自己怀疑一切或强制降低确信度，而是让证据与判断相匹配。内容只保存在你的浏览器里。",
+    "steps": [
+      {
+        "id": "claim",
+        "label": "写出观点与确信程度",
+        "hint": "用一句具体的话写出你相信什么，然后给出现在的确信程度。",
+        "fields": [
+          {
+            "key": "view",
+            "type": "textarea",
+            "rows": 3,
+            "label": "我确信的观点",
+            "placeholder": "例：远程办公的团队整体效率更高。"
+          },
+          {
+            "key": "confidence_before",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "default": 70,
+            "label": "此刻的确信程度"
+          }
+        ]
+      },
+      {
+        "id": "sources",
+        "label": "追溯可能的来源",
+        "hint": "这些来源可能重叠，不是互斥的分类。可以多选，也可以在补充说明里写下其他因素。",
+        "fields": [
+          {
+            "key": "source_types",
+            "type": "checkboxes",
+            "label": "可能参与的路径（可多选）",
+            "options": [
+              "个人经验",
+              "情绪状态",
+              "权威/群体",
+              "熟悉感",
+              "记忆",
+              "推理",
+              "教育背景",
+              "语言框架",
+              "激励与环境",
+              "其他"
+            ]
+          },
+          {
+            "key": "source_detail",
+            "type": "textarea",
+            "rows": 3,
+            "label": "具体说说：它是怎么来的",
+            "placeholder": "我第一次是从……听说或经历的；后来因为……反复出现，就越来越觉得理所当然。"
+          }
+        ]
+      },
+      {
+        "id": "evidence",
+        "label": "分开：支持它的证据 vs 影响我接受它的因素",
+        "hint": "前者是关于世界的信息，后者是关于你自己的心理和社会环境。两栏都写，不要混在一起。",
+        "fields": [
+          {
+            "key": "supporting",
+            "type": "textarea",
+            "rows": 3,
+            "label": "真正支持这个观点的证据",
+            "placeholder": "哪些是可核查的数据、可复核的经验？"
+          },
+          {
+            "key": "influences",
+            "type": "textarea",
+            "rows": 3,
+            "label": "影响我接受它的因素（不等于证据）",
+            "placeholder": "情绪、权威、群体归属、熟悉感……"
+          }
+        ]
+      },
+      {
+        "id": "falsify",
+        "label": "写出可能推翻或削弱它的证据",
+        "hint": "至少一条。找不到也不要硬凑——「我目前想不到」本身就是有价值的信息。",
+        "fields": [
+          {
+            "key": "counter_evidence",
+            "type": "textarea",
+            "rows": 3,
+            "label": "什么证据会让我改变或降低确信",
+            "placeholder": "如果我看到……，我会认为这个观点需要修正。"
+          }
+        ]
+      },
+      {
+        "id": "verify",
+        "label": "设计一项现实可行的验证行动",
+        "hint": "如果目前无法验证，明确写出原因，以及是否有间接路径。",
+        "fields": [
+          {
+            "key": "action",
+            "type": "textarea",
+            "rows": 3,
+            "label": "我可以做的一件小事",
+            "placeholder": "例：找两份不同来源的数据对比；问一个持不同看法的人……"
+          },
+          {
+            "key": "blocker",
+            "type": "textarea",
+            "rows": 2,
+            "label": "若无法验证，原因是什么"
+          }
+        ]
+      },
+      {
+        "id": "update",
+        "label": "重新记录确信程度与更新理由",
+        "hint": "不是必须降低。证据支持的话，提高也完全合理。关键是理由要说清楚。",
+        "fields": [
+          {
+            "key": "confidence_after",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "default": 70,
+            "label": "现在的确信程度"
+          },
+          {
+            "key": "reflection",
+            "type": "textarea",
+            "rows": 3,
+            "label": "更新理由",
+            "placeholder": "我改变或没有改变，是因为……"
+          }
+        ]
+      }
+    ],
+    "reminder": "审计的目的不是把自己说服成怀疑论者。如果核查后证据确实支持，保持甚至提高确信度是完全理性的；真正要避免的是「确信程度」和「证据强度」脱节。",
+    "profileMap": {
+      "oldView": {
+        "step": "claim",
+        "field": "view"
+      },
+      "newView": {
+        "step": "update",
+        "field": "reflection"
+      },
+      "why": {
+        "step": "evidence",
+        "field": "supporting"
+      }
+    }
+  }
 }

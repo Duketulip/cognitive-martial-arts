@@ -191,6 +191,7 @@
             <dt>为什么成立</dt><dd>${esc(c.why)}</dd>
             <dt>适用边界</dt><dd>${esc(c.limit)}</dd>
             <dt>最容易误解</dt><dd>${esc(c.misunderstanding)}</dd>
+            ${c.boundaryNote ? `<dt>边界补充</dt><dd class="boundary-note">${esc(c.boundaryNote)}</dd>` : ''}
           </dl></div>
         </div>`
       ).join('');
@@ -226,7 +227,7 @@
       const idx = book.chapters.findIndex(c => c.id === cid);
       const prev = book.chapters[idx - 1];
       const next = book.chapters[idx + 1];
-      const ctx = { bookTitle: book.title, chapterTitle: `${ch.index}. ${ch.title}` };
+      const ctx = { chapterId: cid, bookTitle: book.title, chapterTitle: `${ch.index}. ${ch.title}` };
 
       document.body.innerHTML = this.topbar(`<b>${esc(book.title)}</b> › 第 ${ch.index} 章 ${esc(ch.title)}`) + `<div class="layout">
         <aside class="sidebar">
@@ -262,6 +263,7 @@
           <div class="section" id="sec-mechanism">
             <div class="section-head"><h2>机制分析</h2><span class="tag">为什么会这样</span></div>
             <p class="mechanism-intro">${esc(s.mechanism.intro)}</p>
+            ${s.mechanism.note ? `<div class="model-note"><b>关于这个模型：</b>${esc(s.mechanism.note)}</div>` : ''}
             <div class="steps">${steps}</div>
             ${figs}
           </div>
@@ -282,6 +284,8 @@
             <div class="section-head"><h2>迁移到现实</h2><span class="tag">今天学到的能用在哪</span></div>
             <div class="transfer-grid">${transfer}</div>
           </div>
+
+          ${E().renderDrill(ch.drill)}
 
           ${E().renderQuiz(s.quiz)}
 
@@ -310,6 +314,7 @@
             <li><a href="#sec-boundaries">反例与边界</a></li>
             <li><a href="#sec-interactive">动手推演</a></li>
             <li><a href="#sec-transfer">迁移到现实</a></li>
+            ${ch.drill ? '<li><a href="#sec-drill">实战修炼</a></li>' : ''}
             <li><a href="#sec-quiz">修炼测试</a></li>
             <li><a href="#sec-breakthrough">突破卡片</a></li>
             <li><a href="#sec-sources">资料来源</a></li>
@@ -321,6 +326,7 @@
 
       E().bindHook(document, s.hook);
       E().bindInteractives(document, s.interactive, ctx);
+      E().bindDrill(document, ch.drill, ctx);
       E().bindQuiz(document, s.quiz, cid);
       E().bindCards(document, ch.breakthrough, cid);
 
@@ -403,6 +409,18 @@
 
     openArchive() {
       const p = S().getProfile();
+      const drills = S().getDrills();
+      const drillRows = [];
+      Object.keys(drills).forEach(cid => {
+        const list = Array.isArray(drills[cid]) ? drills[cid] : [];
+        if (!list.length) return;
+        let title = cid;
+        Object.keys(C().books).forEach(bid => {
+          const ch = C().books[bid].chaptersData && C().books[bid].chaptersData[cid];
+          if (ch && ch.drill) title = `${C().books[bid].title} · ${ch.drill.title}`;
+        });
+        list.forEach(r => drillRows.push({ cid, r, title }));
+      });
       this.modal(`<h2>个人认知档案</h2>
         <p style="color:var(--text-dim);font-size:13px;margin-top:0">记录「我以前怎么想 → 现在怎么想 → 为什么改变」。这些记录会随 Markdown 一起导出。</p>
         <div class="row"><label>以前的观点</label><textarea class="note-input" id="pf-old" style="min-height:70px" placeholder="我以前确信……"></textarea></div>
@@ -411,7 +429,31 @@
         <div class="row"><label>仍然存在的疑问</label><textarea class="note-input" id="pf-q" style="min-height:60px"></textarea></div>
         <div class="modal-actions"><button class="btn" onclick="CMA.closeModal()">取消</button><button class="btn btn-primary" onclick="CMA.saveProfile()">存入档案</button></div>
         <h3 style="font-size:15px;margin-top:24px">历史记录（${p.length}）</h3>
-        <ul class="note-list">${p.length ? p.map(x => `<li><b>${esc(x.oldView || '')}</b> → ${esc(x.newView || '')}<div class="meta2">${new Date(x.at).toLocaleString('zh-CN')}</div></li>`).join('') : '<div class="empty">暂无记录</div>'}</ul>`);
+        <ul class="note-list">${p.length ? p.map(x => `<li><b>${esc(x.oldView || '')}</b> → ${esc(x.newView || '')}<div class="meta2">${new Date(x.at).toLocaleString('zh-CN')}</div></li>`).join('') : '<div class="empty">暂无记录</div>'}</ul>
+        <h3 style="font-size:15px;margin-top:24px">实战修炼记录（${drillRows.length}）</h3>
+        <ul class="note-list">${drillRows.length ? drillRows.map(x => `<li>${esc(x.title)}<div class="meta2">${new Date(x.r.at).toLocaleString('zh-CN')} · <button class="btn" style="padding:2px 8px;font-size:11px" onclick="CMA.openArchiveDrill('${x.cid}','${x.r.id}')">查看</button></div></li>`).join('') : '<div class="empty">暂无实战记录</div>'}</ul>`);
+    },
+
+    openArchiveDrill(cid, id) {
+      const record = S().getDrills(cid).find(r => r.id === id);
+      let drill = null, chapterTitle = cid;
+      Object.keys(C().books).forEach(bid => {
+        const b = C().books[bid];
+        const ch = b.chaptersData && b.chaptersData[cid];
+        if (ch && ch.drill) { drill = ch.drill; chapterTitle = `${b.title} · ${ch.title}`; }
+      });
+      if (!record || !drill) { this.toast('找不到这条记录'); return; }
+      this.modal(`<h2>${esc(drill.title)}</h2>
+        <p style="color:var(--text-dim);font-size:12px;margin-top:0">${esc(chapterTitle)} · 保存于 ${new Date(record.at).toLocaleString('zh-CN')}</p>
+        ${(drill.steps || []).map(st => {
+          const sv = (record.values && record.values[st.id]) || {};
+          return `<div class="drill-view-step"><b>${esc(st.label)}</b>${(st.fields || []).map(f => {
+            const v = sv[f.key];
+            const shown = Array.isArray(v) ? v.join('、') : (v == null || v === '' ? '—' : String(v));
+            return `<div class="drill-view-field"><span>${esc(f.label)}</span><div>${esc(shown)}</div></div>`;
+          }).join('')}</div>`;
+        }).join('')}
+        <div class="modal-actions"><button class="btn" onclick="CMA.closeModal()">关闭</button></div>`);
     },
 
     saveProfile() {
@@ -429,8 +471,9 @@
 
     openTools() {
       const notes = S().getNotes().length, prof = S().getProfile().length, fav = S().getFavorites().length;
+      const drillCount = Object.values(S().getDrills()).reduce((n, list) => n + (Array.isArray(list) ? list.length : 0), 0);
       this.modal(`<h2>工具：备份、导出与恢复</h2>
-        <div class="reveal" style="margin-bottom:18px">当前数据：${notes} 条笔记 · ${prof} 条认知记录 · ${fav} 张收藏卡片。数据保存在本机浏览器，不会上传。</div>
+        <div class="reveal" style="margin-bottom:18px">当前数据：${notes} 条笔记 · ${prof} 条认知记录 · ${drillCount} 条实战记录 · ${fav} 张收藏卡片。数据保存在本机浏览器，不会上传。</div>
         <div class="row"><h3 style="font-size:15px">导出</h3>
           <button class="btn" onclick="CMA.download('cma-backup.json', CMAStore.exportJSON(), 'application/json')">↓ 导出 JSON 全量备份</button>
           <button class="btn" style="margin-left:8px" onclick="CMA.download('cma-archive.md', CMAStore.exportMarkdown(), 'text/markdown')">↓ 导出 Markdown 档案</button>

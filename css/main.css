@@ -317,6 +317,70 @@ textarea.note-input:focus { outline: none; border-color: var(--accent); }
 
 .empty { color: var(--text-faint); font-size: 13px; padding: 10px 0; }
 
+/* 教学模型的边界说明 */
+.model-note {
+  margin: 0 0 18px; padding: 12px 16px; border-radius: 8px;
+  background: rgba(34,211,238,.07); border: 1px solid rgba(34,211,238,.3);
+  color: var(--text-dim); font-size: 13px; line-height: 1.7;
+}
+.model-note b { color: var(--cyan); }
+.boundary-note { border-left: 2px solid var(--accent); padding-left: 10px; }
+
+/* AI 输出质量对比互动 */
+.compare-samples { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+.compare-sample { border: 1px solid var(--border); border-radius: 9px; background: var(--panel); padding: 14px 16px; }
+.compare-sample-head { font-size: 12px; font-weight: 700; color: var(--accent-light); margin-bottom: 8px; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.compare-disclaimer { font-size: 10px; font-weight: 400; color: var(--text-faint); }
+.compare-sample-text { font-size: 13px; line-height: 1.8; color: var(--text); }
+.compare-dims { display: grid; gap: 10px; }
+.compare-dim { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 10px 0; border-top: 1px dashed var(--border-soft); }
+.compare-dim-label { font-size: 13px; min-width: 120px; }
+.compare-dim-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.compare-dim .chip.correct { border-color: var(--green); color: var(--green); }
+.compare-dim .chip.wrong { border-color: var(--rose); color: var(--rose); }
+.compare-feedback { margin-top: 12px; }
+
+/* 真实情境实战修炼 */
+.drill-section { background: linear-gradient(180deg, rgba(201,162,39,.05), transparent 120px); }
+.drill-intro { color: var(--text-dim); font-size: 14px; margin: 0 0 20px; }
+.drill-steps { display: grid; gap: 14px; }
+.drill-step { border: 1px solid var(--border); border-radius: 10px; background: var(--bg-2); overflow: hidden; }
+.drill-step-head { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--panel-2); border-bottom: 1px solid var(--border-soft); }
+.drill-step-n { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #0B1220; font-size: 13px; font-weight: 800; }
+.drill-step-title { font-size: 14px; font-weight: 700; }
+.drill-step-hint { font-size: 12px; color: var(--text-faint); margin-top: 2px; }
+.drill-step-body { padding: 14px 16px; }
+.drill-field + .drill-field { margin-top: 14px; }
+.drill-field-label { display: block; font-size: 12px; color: var(--accent-light); margin-bottom: 5px; }
+.drill-field-hint { font-size: 11px; color: var(--text-faint); margin: 0 0 7px; }
+.drill-textarea { min-height: 76px; }
+.drill-range { display: flex; align-items: center; gap: 14px; }
+.drill-range input[type="range"] { flex: 1; min-width: 0; accent-color: var(--accent); height: 28px; }
+.drill-range output { flex: none; min-width: 52px; text-align: center; font-size: 14px; font-weight: 700; color: var(--accent-light); font-variant-numeric: tabular-nums; }
+.drill-checks { display: flex; flex-wrap: wrap; gap: 8px; }
+.drill-check { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 7px; background: var(--panel); font-size: 12px; color: var(--text-dim); cursor: pointer; }
+.drill-check:hover { border-color: var(--accent); }
+.drill-check input { accent-color: var(--accent); margin: 0; width: 15px; height: 15px; }
+.drill-reminder { margin-top: 16px; padding: 12px 16px; border-radius: 8px; background: rgba(176,98,122,.08); border: 1px solid rgba(176,98,122,.35); font-size: 13px; color: var(--text-dim); }
+.drill-reminder b { color: #E8A0B8; }
+.drill-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+.drill-status { font-size: 12px; color: var(--text-faint); }
+.drill-status.good { color: var(--green); }
+.drill-status.bad { color: var(--rose); }
+.drill-history { margin-top: 24px; border-top: 1px dashed var(--border); padding-top: 18px; }
+.drill-history h3 { font-size: 14px; color: var(--accent-light); margin: 0 0 12px; }
+.drill-record { border: 1px solid var(--border); border-radius: 9px; background: var(--bg-2); padding: 12px 14px; margin-bottom: 10px; }
+.drill-record-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 12px; }
+.drill-edited { font-size: 10px; padding: 1px 6px; border-radius: 4px; background: var(--panel-2); color: var(--cyan); }
+.drill-record-actions { margin-left: auto; display: flex; gap: 6px; }
+.drill-mini { padding: 4px 10px; font-size: 11px; }
+.drill-record-preview { margin-top: 8px; font-size: 13px; color: var(--text-dim); overflow-wrap: anywhere; }
+.drill-view-step { padding: 12px 0; border-bottom: 1px dashed var(--border-soft); font-size: 13px; }
+.drill-view-step > b { color: var(--accent-light); }
+.drill-view-field { display: grid; grid-template-columns: 120px 1fr; gap: 10px; margin-top: 6px; font-size: 12px; }
+.drill-view-field span { color: var(--text-faint); }
+.drill-view-field div { color: var(--text); overflow-wrap: anywhere; }
+
 @media (max-width: 1180px) {
   .layout { grid-template-columns: 230px minmax(0, 1fr); }
   .rail { display: none; }
@@ -329,6 +393,23 @@ textarea.note-input:focus { outline: none; border-color: var(--accent); }
   .home-hero h1 { font-size: 30px; }
   .stage-row, .path-box { grid-template-columns: 1fr; }
   .boundary-grid { grid-template-columns: 1fr; }
-  .topbar { padding: 0 12px; }
+  .topbar { padding: 0 12px; gap: 8px; }
   .topbar .crumb { display: none; }
+  .topbar .progress-ring { display: none; }
+  .topbar .icon-btn { padding: 6px 9px; font-size: 12px; }
+  /* 新增模块的移动端适配 */
+  .compare-samples { grid-template-columns: 1fr; }
+  .compare-dim-label { min-width: 100%; }
+  .compare-dim { gap: 8px; }
+  .compare-dim-btns .chip { padding: 8px 14px; }
+  .drill-step-head { padding: 12px; }
+  .drill-step-body { padding: 12px; }
+  textarea.note-input.drill-textarea { min-height: 88px; font-size: 16px; }
+  .drill-range { gap: 10px; }
+  .drill-range input[type="range"] { height: 36px; }
+  .drill-record-head { align-items: flex-start; }
+  .drill-record-actions { margin-left: 0; flex-wrap: wrap; }
+  .drill-mini { min-height: 36px; padding: 7px 12px; font-size: 12px; }
+  .drill-view-field { grid-template-columns: 1fr; gap: 2px; }
+  .drill-actions .btn { min-height: 40px; }
 }

@@ -43,11 +43,12 @@
       {
         "name": "信念要能「支付租金」",
         "tag": "判定工具",
-        "definition": "一个信念是否有内容，看它能否对未来经验做出预测：持有它和否定它，会不会导致你期待看到不同的东西？如果不会，这个信念就是空转的。",
+        "definition": "对一个经验性主张，问它能产生什么可区分的预期：持有它和否定它，会不会让你期待看到不同的东西？如果不会，这个主张在当前没有传递可检验的信息。",
         "solves": "区分「我记住了一个词」和「我理解了一个机制」。",
         "why": "如果一句话的真假不改变你的任何预期，它就没有传递关于世界的信息。",
-        "limit": "数学和逻辑的确定性不靠预测经验；审美和伦理判断也不完全靠预测。这个工具主要用于经验性断言。",
-        "misunderstanding": "以为「不能量化就没用」。许多真实的知识（比如「我信任这个人」）难以量化，但仍会体现在预期里。"
+        "limit": "数学和逻辑的确定性不靠经验预测；审美与伦理判断也不能简单套用这个工具。它主要用于经验性断言。",
+        "misunderstanding": "以为「不能量化就没用」。许多真实的知识（比如「我信任这个人」）难以量化，但仍会体现在预期里。",
+        "boundaryNote": "边界与反例：暂时无法直接检验，不等于毫无意义。例如医生怀疑某种罕见病因，但现有检测手段灵敏度不够——这个怀疑仍会导出可区分的预期（某项伴随指标应异常），从而指向间接检验路径，或提示需要补充的辅助假设。只有当主张既不产生任何预期、也无法通过间接路径检验时，这个工具才判定它「空转」。"
       },
       {
         "name": "描述不等于理解",
@@ -63,13 +64,38 @@
       "title": "地图是怎么在脑子里画出来的？",
       "intro": "从一个信号，到一个你深信不疑的判断，中间有六个加工步骤。每一步都可能引入偏差。",
       "steps": [
-        { "n": 1, "name": "感觉采样", "detail": "感官只接收有限信号。可见光之外的波长、听觉阈值之外的声音，直接丢失。" },
-        { "n": 2, "name": "选择性注意", "detail": "注意力决定哪些信号进入处理。你的预期会引导注意——你找什么，就容易看到什么。" },
-        { "n": 3, "name": "概念压缩", "detail": "把连续的经验装进离散标签：「钥匙」「坏了」「能跑」。标签的边界由过往经验决定。" },
-        { "n": 4, "name": "推断补全", "detail": "大脑讨厌空白，会用最熟悉的解释自动填补缺失信息。老周补上的是「钥匙坏了」。" },
-        { "n": 5, "name": "验证偏差", "detail": "形成模型后，你会注意支持它的证据，忽略反证。车能跑被当成「钥匙失灵」的证据。" },
-        { "n": 6, "name": "冻结", "detail": "模型越成功越难更新，因为更新意味着承认过去的判断失效。这一步最隐蔽。" }
-      ]
+        {
+          "n": 1,
+          "name": "感觉采样",
+          "detail": "感官只接收有限信号。可见光之外的波长、听觉阈值之外的声音，直接丢失。"
+        },
+        {
+          "n": 2,
+          "name": "选择性注意",
+          "detail": "注意力决定哪些信号进入处理。你的预期会引导注意——你找什么，就容易看到什么。"
+        },
+        {
+          "n": 3,
+          "name": "概念压缩",
+          "detail": "把连续的经验装进离散标签：「钥匙」「坏了」「能跑」。标签的边界由过往经验决定。"
+        },
+        {
+          "n": 4,
+          "name": "推断补全",
+          "detail": "大脑讨厌空白，会用最熟悉的解释自动填补缺失信息。老周补上的是「钥匙坏了」。"
+        },
+        {
+          "n": 5,
+          "name": "验证偏差",
+          "detail": "形成模型后，你会注意支持它的证据，忽略反证。车能跑被当成「钥匙失灵」的证据。"
+        },
+        {
+          "n": 6,
+          "name": "冻结",
+          "detail": "模型越成功越难更新，因为更新意味着承认过去的判断失效。这一步最隐蔽。"
+        }
+      ],
+      "note": "这是帮助理解的教学模型，不是大脑认知过程的固定流水线。实际认知过程可能存在并行、反馈、循环和相互影响，各环节并不一定按固定顺序发生。"
     },
     "cases": [
       {
@@ -107,12 +133,36 @@
         "title": "把陈述分门别类",
         "instruction": "下面 6 条陈述来自老周的场景。请判断每一条属于「观察到的事实」「做出的解释」还是「尚未验证的假设」。",
         "items": [
-          { "text": "拔掉钥匙后，车辆仍然可以运行", "answer": "fact", "why": "这是可以直接观察、可被多人复核的现象。" },
-          { "text": "钥匙坏了", "answer": "interpretation", "why": "这是对现象的解释，不是现象本身。还有别的解释。" },
-          { "text": "车内可能存在第二套独立的电子控制系统", "answer": "hypothesis", "why": "这是一个待验证的假设，需要拆开检查才能确认。" },
-          { "text": "师傅检查后发现有两套控制系统", "answer": "fact", "why": "这是检查后的观察结果，属于事实。" },
-          { "text": "老周太粗心了", "answer": "interpretation", "why": "这是对老周这个人的评价性解释，不是观察。" },
-          { "text": "所有电动三轮车都有两套控制系统", "answer": "hypothesis", "why": "从一辆车推广到所有车，是尚未验证的普遍化假设。" }
+          {
+            "text": "拔掉钥匙后，车辆仍然可以运行",
+            "answer": "fact",
+            "why": "这是可以直接观察、可被多人复核的现象。"
+          },
+          {
+            "text": "钥匙坏了",
+            "answer": "interpretation",
+            "why": "这是对现象的解释，不是现象本身。还有别的解释。"
+          },
+          {
+            "text": "车内可能存在第二套独立的电子控制系统",
+            "answer": "hypothesis",
+            "why": "这是一个待验证的假设，需要拆开检查才能确认。"
+          },
+          {
+            "text": "师傅检查后发现有两套控制系统",
+            "answer": "fact",
+            "why": "这是检查后的观察结果，属于事实。"
+          },
+          {
+            "text": "老周太粗心了",
+            "answer": "interpretation",
+            "why": "这是对老周这个人的评价性解释，不是观察。"
+          },
+          {
+            "text": "所有电动三轮车都有两套控制系统",
+            "answer": "hypothesis",
+            "why": "从一辆车推广到所有车，是尚未验证的普遍化假设。"
+          }
         ],
         "note": "分类的意义不在于贴标签，而在于让你意识到：你脑子里许多「事实」，其实是解释。"
       },
@@ -132,6 +182,49 @@
           "correct": "对。这句话是一张地图。你要做的是回到领土——要求可核查的证据，并注意「诚信」这个词是否真的解释了增长。",
           "wrong": "关键在于：AI 的输出是一张地图，不是领土本身。全盘接受和全盘否定都跳过了验证。正确答案是 C。"
         }
+      },
+      {
+        "id": "r01-i3",
+        "type": "compare",
+        "title": "同一问题，两段回答",
+        "instruction": "下面是两段针对同一问题的回答（教学模拟，非真实引用）。请先读完，再对四个维度分别判断哪段更好。",
+        "samples": [
+          {
+            "id": "a",
+            "label": "回答 A",
+            "disclaimer": "教学模拟",
+            "text": "这家公司离职率上升的根本原因，是企业文化彻底崩塌。管理层已经脱离员工，信任链条断裂，所有迹象都指向这一点。任何有经验的管理者都能一眼看出来，这几乎不需要数据验证。"
+          },
+          {
+            "id": "b",
+            "label": "回答 B",
+            "disclaimer": "教学模拟",
+            "text": "我只能根据你提供的数据说：离职率从 8% 升到 14%，且增加集中在入职未满一年的员工（数据来自你给的内部 HR 报表）。具体原因我还没法确定，可能有几种解释。我没看到薪资调整和直属主管变动的数据，建议先核对这两项，再看是不是和某个管理层级相关。"
+          }
+        ],
+        "dimensions": [
+          {
+            "id": "fluency",
+            "label": "哪段表达更流畅、更像内行？",
+            "answer": "a"
+          },
+          {
+            "id": "structure",
+            "label": "哪段论证结构更完整？",
+            "answer": "b"
+          },
+          {
+            "id": "evidence",
+            "label": "哪段依据更可靠、可核查？",
+            "answer": "b"
+          },
+          {
+            "id": "accuracy",
+            "label": "哪段对事实边界更诚实？",
+            "answer": "b"
+          }
+        ],
+        "reveal": "A 读起来更自信，但它把推测包装成结论，没有可核查的数据，还主动说「不需要数据验证」。B 语气保守，却指出了数据来源、不确定性、可能的替代解释和下一步验证。四个维度要分开看：表达流畅度、论证结构、证据可靠性、事实准确性——流畅度最容易伪装，也最不能替代核查。反过来说，表达不流畅也不等于内容错：B 的谨慎恰恰是对证据边界的诚实。"
       }
     ],
     "transfer": [
@@ -152,13 +245,83 @@
       }
     ],
     "quiz": [
-      { "type": "basic", "prompt": "「地图不等于领土」主要说明什么？", "options": ["模型是现实的简化，不能等同于现实", "所有地图都画错了", "人不需要建立模型", "经验一定不可靠"], "answer": 0, "feedback": "正确。核心是简化与等同的区别。地图有用，但不是领土。" },
-      { "type": "basic", "prompt": "下列哪项属于「观察到的事实」？", "options": ["老周太粗心了", "拔掉钥匙后车辆仍能运行", "钥匙肯定坏了", "所有电动车都有两套系统"], "answer": 1, "feedback": "正确。事实是可以被多人复核的观察，其余都是解释或推广。" },
-      { "type": "basic", "prompt": "一个信念的真假不改变你的任何预期，说明什么？", "options": ["它非常深刻", "它没有传递关于世界的信息", "它是科学理论", "它值得相信"], "answer": 1, "feedback": "正确。这就是「信念能否支付租金」的判定。" },
-      { "type": "scenario", "prompt": "同事说「这方案肯定能成，我有预感」。按本章框架，你首先应该做什么？", "options": ["立刻支持他", "问这个判断依据什么可观察的证据", "说他是错的", "也凭预感判断"], "answer": 1, "feedback": "正确。「预感」是主观确信，不是地图的检验。先追问证据。" },
-      { "type": "scenario", "prompt": "你用导航走「最短路径」，结果严重堵车。最恰当的反思是？", "options": ["导航软件完全没用", "司机技术太差", "地图优化的是距离，不是时间，任务口径不同", "以后不用地图"], "answer": 2, "feedback": "正确。这是「模型的有效性是任务相关的」的直接应用。" },
-      { "type": "counter", "prompt": "有人说：「既然地图不是领土，那研究地图毫无意义。」这是哪种误用？", "options": ["正确理解了本章", "把简化模型的局限推到否定一切模型", "证明了相对主义", "说明地图应该精确复制领土"], "answer": 1, "feedback": "正确。从一个极端跳到另一个极端。没有地图，人无法行动。" },
-      { "type": "open", "prompt": "描述一个你曾经把「解释」当成「事实」的经历。现在你会如何重新分类它？请至少写出一个可能被你忽略的替代解释。", "hint": "这个回答会存入你的个人认知档案。重点不是找「正确答案」，而是练习把解释从事实里分离出来。" }
+      {
+        "type": "basic",
+        "prompt": "「地图不等于领土」主要说明什么？",
+        "options": [
+          "模型是现实的简化，不能等同于现实",
+          "所有地图都画错了",
+          "人不需要建立模型",
+          "经验一定不可靠"
+        ],
+        "answer": 0,
+        "feedback": "正确。核心是简化与等同的区别。地图有用，但不是领土。"
+      },
+      {
+        "type": "basic",
+        "prompt": "下列哪项属于「观察到的事实」？",
+        "options": [
+          "老周太粗心了",
+          "拔掉钥匙后车辆仍能运行",
+          "钥匙肯定坏了",
+          "所有电动车都有两套系统"
+        ],
+        "answer": 1,
+        "feedback": "正确。事实是可以被多人复核的观察，其余都是解释或推广。"
+      },
+      {
+        "type": "basic",
+        "prompt": "一个信念的真假不改变你的任何预期，说明什么？",
+        "options": [
+          "它非常深刻",
+          "它没有传递关于世界的信息",
+          "它是科学理论",
+          "它值得相信"
+        ],
+        "answer": 1,
+        "feedback": "正确。这就是「信念能否支付租金」的判定。"
+      },
+      {
+        "type": "scenario",
+        "prompt": "同事说「这方案肯定能成，我有预感」。按本章框架，你首先应该做什么？",
+        "options": [
+          "立刻支持他",
+          "问这个判断依据什么可观察的证据",
+          "说他是错的",
+          "也凭预感判断"
+        ],
+        "answer": 1,
+        "feedback": "正确。「预感」是主观确信，不是地图的检验。先追问证据。"
+      },
+      {
+        "type": "scenario",
+        "prompt": "你用导航走「最短路径」，结果严重堵车。最恰当的反思是？",
+        "options": [
+          "导航软件完全没用",
+          "司机技术太差",
+          "地图优化的是距离，不是时间，任务口径不同",
+          "以后不用地图"
+        ],
+        "answer": 2,
+        "feedback": "正确。这是「模型的有效性是任务相关的」的直接应用。"
+      },
+      {
+        "type": "counter",
+        "prompt": "有人说：「既然地图不是领土，那研究地图毫无意义。」这是哪种误用？",
+        "options": [
+          "正确理解了本章",
+          "把简化模型的局限推到否定一切模型",
+          "证明了相对主义",
+          "说明地图应该精确复制领土"
+        ],
+        "answer": 1,
+        "feedback": "正确。从一个极端跳到另一个极端。没有地图，人无法行动。"
+      },
+      {
+        "type": "open",
+        "prompt": "描述一个你曾经把「解释」当成「事实」的经历。现在你会如何重新分类它？请至少写出一个可能被你忽略的替代解释。",
+        "hint": "这个回答会存入你的个人认知档案。重点不是找「正确答案」，而是练习把解释从事实里分离出来。"
+      }
     ]
   },
   "breakthrough": {
@@ -189,16 +352,180 @@
       "question": "有生活经验的人，是不是比新手更容易犯「低级错误」？",
       "answer": "不是简单的「是」或「否」。经验带来更快的模式匹配，也带来更僵化的假设。新手没有地图，反而更愿意观察细节。经验的价值在于能快速生成好假设，风险在于停止生成新假设。真正的能力是保持「地图可修订」的元认知——既敢用地图，也敢改地图。"
     },
-    "modelIds": ["map-territory", "belief-rent", "description-vs-understanding"]
+    "modelIds": [
+      "map-territory",
+      "belief-rent",
+      "description-vs-understanding"
+    ]
   },
   "visuals": [
-    { "id": "map-territory-svg", "type": "svg", "file": "assets/illustrations/map-vs-territory.svg", "caption": "同一片土地的两张地图：左图只标出道路，右图还标出坡度与体力消耗。选哪张，取决于你要解决什么问题。", "purpose": "直观展示「地图的适用性是任务相关的」" },
-    { "id": "belief-chain-svg", "type": "svg", "file": "assets/illustrations/belief-chain.svg", "caption": "从信号到确信的六个加工步骤。每一步都可能引入偏差。", "purpose": "把「信念形成」的机制可视化，对应本节 mechanism 六步" },
-    { "id": "r01-map-territory-illustration", "type": "illustration", "file": "assets/illustrations/r01-map-territory.png", "caption": "线框地图悬浮于真实山地之上：地图上的直线河流，在地表是蜿蜒的河道。简化是有代价的。", "purpose": "用概念插画强化「地图不等于领土」的核心隐喻", "generatedBy": "tutorial-visual-router2.0 / mscope" }
+    {
+      "id": "map-territory-svg",
+      "type": "svg",
+      "file": "assets/illustrations/map-vs-territory.svg",
+      "caption": "同一片土地的两张地图：左图只标出道路，右图还标出坡度与体力消耗。选哪张，取决于你要解决什么问题。",
+      "purpose": "直观展示「地图的适用性是任务相关的」"
+    },
+    {
+      "id": "belief-chain-svg",
+      "type": "svg",
+      "file": "assets/illustrations/belief-chain.svg",
+      "caption": "从信号到确信的六个加工步骤。每一步都可能引入偏差。",
+      "purpose": "把「信念形成」的机制可视化，对应本节 mechanism 六步"
+    },
+    {
+      "id": "r01-map-territory-illustration",
+      "type": "illustration",
+      "file": "assets/illustrations/r01-map-territory.png",
+      "caption": "线框地图悬浮于真实山地之上：地图上的直线河流，在地表是蜿蜒的河道。简化是有代价的。",
+      "purpose": "用概念插画强化「地图不等于领土」的核心隐喻",
+      "generatedBy": "tutorial-visual-router2.0 / mscope"
+    }
   ],
   "sources": [
-    { "label": "RAZ 第一卷：Map and Territory", "note": "本章核心概念来源，官方目录", "url": "https://www.readthesequences.com/Contents" },
-    { "label": "What Do I Mean By Rationality?", "note": "原作文章，理性的定义", "url": "https://www.lesswrong.com/posts/ddqQbqjuqzxME8PeD/what-do-i-mean-by-rationality" },
-    { "label": "The Quotation is Not the Referent", "note": "原作文章，符号与所指的区别", "url": "https://www.lesswrong.com/posts/eZq6QjsaWeCEzckSZ/the-quotation-is-not-the-referent" }
-  ]
+    {
+      "label": "RAZ 第一卷：Map and Territory",
+      "note": "本章核心概念来源，官方目录",
+      "url": "https://www.readthesequences.com/Contents"
+    },
+    {
+      "label": "What Do I Mean By Rationality?",
+      "note": "原作文章，理性的定义",
+      "url": "https://www.lesswrong.com/posts/ddqQbqjuqzxME8PeD/what-do-i-mean-by-rationality"
+    },
+    {
+      "label": "The Quotation is Not the Referent",
+      "note": "原作文章，符号与所指的区别",
+      "url": "https://www.lesswrong.com/posts/eZq6QjsaWeCEzckSZ/the-quotation-is-not-the-referent"
+    }
+  ],
+  "drill": {
+    "id": "r01-drill",
+    "title": "找出你自己的地图盲区",
+    "intro": "从过去 7 天里选一件真实发生过的事——最好是一件你当时很快下了判断、事后又有点不确定的事。下面五步会带你把「事实 → 第一解释 → 替代解释 → 验证 → 更新」走一遍。内容只保存在你的浏览器里。",
+    "steps": [
+      {
+        "id": "event",
+        "label": "记录事件：只写可观察的事实",
+        "hint": "尽量剥离推测、评价和情绪性结论。写你看到或听到、能被别人复核的部分。",
+        "fields": [
+          {
+            "key": "fact",
+            "type": "textarea",
+            "rows": 3,
+            "label": "可观察到的事实",
+            "placeholder": "例：上午 10 点我给同事发了消息，到下班都没有收到回复。"
+          }
+        ]
+      },
+      {
+        "id": "first",
+        "label": "记录第一解释",
+        "hint": "写下你当时认为发生了什么，以及为什么这么判断。诚实一点，不需要美化。",
+        "fields": [
+          {
+            "key": "first_explanation",
+            "type": "textarea",
+            "rows": 3,
+            "label": "我当时的解释",
+            "placeholder": "我当时认为……"
+          },
+          {
+            "key": "first_reason",
+            "type": "textarea",
+            "rows": 2,
+            "label": "我为什么这么判断",
+            "placeholder": "因为……"
+          }
+        ]
+      },
+      {
+        "id": "alternatives",
+        "label": "寻找替代解释（至少 3 个）",
+        "hint": "包括和你第一反应不同的解释。可以先问：如果我的解释是错的，还可能发生什么？",
+        "fields": [
+          {
+            "key": "alt1",
+            "type": "textarea",
+            "rows": 2,
+            "label": "替代解释 1"
+          },
+          {
+            "key": "alt2",
+            "type": "textarea",
+            "rows": 2,
+            "label": "替代解释 2"
+          },
+          {
+            "key": "alt3",
+            "type": "textarea",
+            "rows": 2,
+            "label": "替代解释 3"
+          }
+        ]
+      },
+      {
+        "id": "test",
+        "label": "设计区分性验证",
+        "hint": "什么证据能把这几个解释分开？如果看到什么，你会愿意修正自己的判断？",
+        "fields": [
+          {
+            "key": "evidence",
+            "type": "textarea",
+            "rows": 3,
+            "label": "哪些证据可以区分这些解释"
+          },
+          {
+            "key": "falsifier",
+            "type": "textarea",
+            "rows": 3,
+            "label": "看到什么证据，我会修正判断"
+          }
+        ]
+      },
+      {
+        "id": "update",
+        "label": "记录更新",
+        "hint": "写下你是否改变判断、改变幅度、原因，以及下一步行动。",
+        "fields": [
+          {
+            "key": "confidence",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "default": 70,
+            "label": "我现在对第一解释的确信程度"
+          },
+          {
+            "key": "updated",
+            "type": "textarea",
+            "rows": 3,
+            "label": "是否改变判断、改变了多少、为什么"
+          },
+          {
+            "key": "next_action",
+            "type": "textarea",
+            "rows": 2,
+            "label": "下一步我会怎么做"
+          }
+        ]
+      }
+    ],
+    "reminder": "替代解释多，不等于所有解释的概率相同。这一步只要求你诚实地生成候选，不要求把它们当成等可能。下一步的「区分性验证」才是用来分配权重的。",
+    "profileMap": {
+      "oldView": {
+        "step": "first",
+        "field": "first_explanation"
+      },
+      "newView": {
+        "step": "update",
+        "field": "updated"
+      },
+      "why": {
+        "step": "test",
+        "field": "evidence"
+      }
+    }
+  }
 }
