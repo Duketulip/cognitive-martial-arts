@@ -18,7 +18,7 @@
       "subtitle": "你看到的从来不是世界本身",
       "minutes": 30,
       "prerequisites": [],
-      "status": "sample"
+      "status": "ready"
     },
     {
       "id": "r02",
@@ -29,7 +29,7 @@
       "prerequisites": [
         "r01"
       ],
-      "status": "sample"
+      "status": "ready"
     },
     {
       "id": "r03",
@@ -143,5 +143,6 @@
       ],
       "status": "ready"
     }
-  ]
+  ],
+  "cover": "assets/covers/rationality-cover.svg"
 }
