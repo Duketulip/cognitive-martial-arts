@@ -11,17 +11,141 @@
   "description": "以 The Codex 文章集为锚点，按教学能力重组：论证、科学方法、专家失误、心理机制、制度与激励、复杂系统、医学证据、跨学科迁移与完整问题分析。学习把推理用于现实世界。",
   "sourceNote": "The Codex 是 Scott Alexander 的博客文章合集，按子序列组织。课程按教学能力重组，不声称是原作的系统翻译。文章观点属于作者论证，不自动等同科学共识；重要研究案例尽量回到原始论文、可靠综述或官方资料。",
   "chapters": [
-    { "id": "c01", "index": 1, "title": "什么是好的论证", "subtitle": "论点、证据与结论的范围", "minutes": 32, "prerequisites": [], "status": "ready" },
-    { "id": "c02", "index": 2, "title": "科学是如何工作的", "subtitle": "假设、证伪与共识", "minutes": 36, "prerequisites": ["c01"], "status": "ready" },
-    { "id": "c03", "index": 3, "title": "为什么专家也会犯错", "subtitle": "专业边界、激励与制度", "minutes": 32, "prerequisites": ["c02"], "status": "ready" },
-    { "id": "c04", "index": 4, "title": "人类心理隐藏机制", "subtitle": "动机、认同与自我合理化", "minutes": 34, "prerequisites": ["c01", "r04"], "status": "ready" },
-    { "id": "c05", "index": 5, "title": "制度为何形成", "subtitle": "路径依赖与非预期后果", "minutes": 34, "prerequisites": ["c02"], "status": "ready" },
-    { "id": "c06", "index": 6, "title": "激励机制如何改变行为", "subtitle": "指标、代理与副作用", "minutes": 32, "prerequisites": ["c05"], "status": "ready" },
-    { "id": "c07", "index": 7, "title": "复杂系统与意外结果", "subtitle": "非线性、反馈与涌现", "minutes": 36, "prerequisites": ["c05", "c06"], "status": "ready" },
-    { "id": "c08", "index": 8, "title": "社会现象背后的隐藏变量", "subtitle": "相关、混杂与多重解释", "minutes": 34, "prerequisites": ["c02", "r10"], "status": "ready" },
-    { "id": "c09", "index": 9, "title": "医学与科学证据", "subtitle": "证据等级、效应与机制", "minutes": 38, "prerequisites": ["c02"], "status": "ready" },
-    { "id": "c10", "index": 10, "title": "如何研究陌生领域", "subtitle": "领域地图与来源层级", "minutes": 34, "prerequisites": ["c01", "c02"], "status": "ready" },
-    { "id": "c11", "index": 11, "title": "跨学科迁移", "subtitle": "多模型比较与适用范围", "minutes": 34, "prerequisites": ["c10"], "status": "ready" },
-    { "id": "c12", "index": 12, "title": "复杂问题的完整分析", "subtitle": "综合推理、决策与复盘", "minutes": 44, "prerequisites": ["c07", "c10"], "status": "ready" }
-  ]
+    {
+      "id": "c01",
+      "index": 1,
+      "title": "什么是好的论证",
+      "subtitle": "论点、证据与结论的范围",
+      "minutes": 32,
+      "prerequisites": [],
+      "status": "ready"
+    },
+    {
+      "id": "c02",
+      "index": 2,
+      "title": "科学是如何工作的",
+      "subtitle": "假设、证伪与共识",
+      "minutes": 36,
+      "prerequisites": [
+        "c01"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "c03",
+      "index": 3,
+      "title": "为什么专家也会犯错",
+      "subtitle": "专业边界、激励与制度",
+      "minutes": 32,
+      "prerequisites": [
+        "c02"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "c04",
+      "index": 4,
+      "title": "人类心理隐藏机制",
+      "subtitle": "动机、认同与自我合理化",
+      "minutes": 34,
+      "prerequisites": [
+        "c01",
+        "r04"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "c05",
+      "index": 5,
+      "title": "制度为何形成",
+      "subtitle": "路径依赖与非预期后果",
+      "minutes": 34,
+      "prerequisites": [
+        "c02"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "c06",
+      "index": 6,
+      "title": "激励机制如何改变行为",
+      "subtitle": "指标、代理与副作用",
+      "minutes": 32,
+      "prerequisites": [
+        "c05"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "c07",
+      "index": 7,
+      "title": "复杂系统与意外结果",
+      "subtitle": "非线性、反馈与涌现",
+      "minutes": 36,
+      "prerequisites": [
+        "c05",
+        "c06"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "c08",
+      "index": 8,
+      "title": "社会现象背后的隐藏变量",
+      "subtitle": "相关、混杂与多重解释",
+      "minutes": 34,
+      "prerequisites": [
+        "c02",
+        "r10"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "c09",
+      "index": 9,
+      "title": "医学与科学证据",
+      "subtitle": "证据等级、效应与机制",
+      "minutes": 38,
+      "prerequisites": [
+        "c02"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "c10",
+      "index": 10,
+      "title": "如何研究陌生领域",
+      "subtitle": "领域地图与来源层级",
+      "minutes": 34,
+      "prerequisites": [
+        "c01",
+        "c02"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "c11",
+      "index": 11,
+      "title": "跨学科迁移",
+      "subtitle": "多模型比较与适用范围",
+      "minutes": 34,
+      "prerequisites": [
+        "c10"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "c12",
+      "index": 12,
+      "title": "复杂问题的完整分析",
+      "subtitle": "综合推理、决策与复盘",
+      "minutes": 44,
+      "prerequisites": [
+        "c07",
+        "c10"
+      ],
+      "status": "ready"
+    }
+  ],
+  "cover": "assets/covers/codex-cover.svg"
 }
