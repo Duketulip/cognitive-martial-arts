@@ -1,0 +1,106 @@
+[
+  {
+    "file": "c01-argument-structure.svg",
+    "type": "flow",
+    "title": "一段论证拆成四部分",
+    "nodes": [
+      { "label": "论点与范围", "sub": "对象、条件、强度" },
+      { "label": "证据", "sub": "数据、观察、引用" },
+      { "label": "隐含前提", "sub": "默认成立的桥梁" },
+      { "label": "推理链", "sub": "每一步为何成立" }
+    ],
+    "note": "好论证不是让人点头，而是让人能逐项检查——把'听起来对'变成可核对的四块"
+  },
+  {
+    "file": "c01-fallacy-check.svg",
+    "type": "compare",
+    "title": "结论范围检查：证据说了多少 vs 结论说了多少",
+    "columns": ["检查点", "证据实际支持", "结论实际宣称"],
+    "rows": [
+      { "label": "对象", "values": ["被选中的灰度用户", "全体用户"] },
+      { "label": "条件", "values": ["实验室特定条件", "任何设备"] },
+      { "label": "强度", "values": ["提示相关", "科学证明"] }
+    ],
+    "note": "范围扩大常发生在对象、条件、强度三处——对比两栏就能让跨太大的推理步显形"
+  },
+  {
+    "file": "c02-hypothesis-loop.svg",
+    "type": "loop",
+    "title": "假设—检验—修正的纠错循环",
+    "stages": [
+      { "label": "提出假设", "sub": "写明失败条件" },
+      { "label": "设计检验", "sub": "观察或实验" },
+      { "label": "接受审查", "sub": "方法与数据被检查" },
+      { "label": "修正或放弃", "sub": "按结果调整" }
+    ],
+    "center": "被证伪也是前进",
+    "note": "科学不是直线通向真理，而是能暴露错误并修正的循环——可纠错性恰是可信的来源"
+  },
+  {
+    "file": "c02-evidence-ladder.svg",
+    "type": "layers",
+    "title": "证据层级：从单项研究到共识",
+    "layers": [
+      { "label": "单项研究", "sub": "偶然与混杂风险较高" },
+      { "label": "独立重复", "sub": "别人能否得到相近结果" },
+      { "label": "系统综述", "sub": "按标准汇总多项研究" },
+      { "label": "证据共识", "sub": "稳定但仍可修正" }
+    ],
+    "note": "离单项研究越远，结论通常越稳、表述越谨慎——给新闻主张定位到合适层级"
+  },
+  {
+    "file": "c03-boundary-tree.svg",
+    "type": "tree",
+    "title": "面对专家判断，先分能力圈内还是圈外",
+    "root": { "label": "一条专家意见", "sub": "该信多少" },
+    "branches": [
+      { "label": "能力圈内", "sub": "方法匹配", "prob": "可直接核对证据", "good": true },
+      { "label": "能力圈外", "sub": "头衔不迁移", "prob": "需独立求证", "good": false },
+      { "label": "激励牵扯", "sub": "利益相关", "prob": "增加独立核对", "good": false }
+    ],
+    "note": "不是信或不信专家，而是先定位判断落在哪一层——避免盲目信任与一概否定"
+  },
+  {
+    "file": "c03-calibration-loop.svg",
+    "type": "loop",
+    "title": "预测校准：写下置信度，回头对照频率",
+    "stages": [
+      { "label": "写下预测", "sub": "带百分比" },
+      { "label": "等待结果", "sub": "结果需可判定" },
+      { "label": "对照频率", "sub": "七成把握是否约七成发生" },
+      { "label": "调整下次", "sub": "修正置信度" }
+    ],
+    "center": "单次对错不够，要看长期校准",
+    "note": "过度自信会让判断比证据支持的更确定——留记录、定复盘点才能看见"
+  },
+  {
+    "file": "c04-motivation-loop.svg",
+    "type": "loop",
+    "title": "动机性推理的自我强化与打断",
+    "stages": [
+      { "label": "想要的结论", "sub": "先有偏好" },
+      { "label": "选择性审视", "sub": "支持宽松、反对苛刻" },
+      { "label": "合理化", "sub": "补上理由" },
+      { "label": "确信升级", "sub": "更想守住" }
+    ],
+    "center": "越信越找，越找越信",
+    "note": "打断入口：先写下'什么证据会让我改变'，并把机制先用在自己身上"
+  },
+  {
+    "file": "c04-multifactor-network.svg",
+    "type": "network",
+    "title": "同一个行为，多个因素共同作用",
+    "nodes": [
+      { "id": "behavior", "label": "一个行为" },
+      { "id": "motive", "label": "动机与利益" },
+      { "id": "identity", "label": "群体信号" },
+      { "id": "info", "label": "信息环境" }
+    ],
+    "edges": [
+      { "from": "motive", "to": "behavior", "label": "可能促成" },
+      { "from": "identity", "to": "behavior", "label": "可能促成" },
+      { "from": "info", "to": "behavior", "label": "可能促成" }
+    ],
+    "note": "机制是提示不是诊断——列多种可能，再找能把它们区分开的证据"
+  }
+]
