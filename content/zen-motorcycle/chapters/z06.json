@@ -5,7 +5,9 @@
   "title": "维修是认识世界的方式",
   "subtitle": "在拧螺丝中认识世界",
   "estimatedMinutes": 36,
-  "prerequisites": ["z01"],
+  "prerequisites": [
+    "z01"
+  ],
   "learningObjectives": [
     "能把诊断表述为假设—检查—排除—反馈的循环",
     "能在多步骤情境中依据证据而非猜测推进",
@@ -127,17 +129,17 @@
         "id": "z06-i1",
         "type": "choice",
         "title": "选一个区分性检查",
-        "instruction": "电脑无法开机。假设有两个：电源故障 or 显示器故障。哪个检查最能区分它们？",
+        "instruction": "情境：主机能正常启动，风扇也在转，但显示器没有画面。你怀疑是显示器/线缆链路故障，或主机的视频输出路径故障。哪项检查最能区分这两个假设？",
         "options": [
           "A. 反复按电源键",
-          "B. 换一台显示器看是否有画面（若仍无画面，更可能是电源/主机问题）",
+          "B. 用已知正常的显示器和线缆连接主机；若恢复画面，原显示链路更可疑；若仍无画面，再检查主机输出路径",
           "C. 重启路由器",
           "D. 把电脑搬个位置"
         ],
         "answer": 1,
         "feedback": {
-          "correct": "对。换显示器能让两种假设给出不同结果：若新显示器有画面，问题在显示器；若无，问题更可能在主机或电源。",
-          "wrong": "关键是「不同假设给出不同结果」。正确答案是 B——这才是区分性检查。"
+          "correct": "对。用已知正常的显示器和线缆替换原显示链路，能把问题范围缩小。若仍无画面，也不能立刻断定主机某个部件坏了，还需继续检查显卡输出、接口与启动状态。",
+          "wrong": "题目要区分的是显示链路与主机输出路径。单纯反复按电源键不会产生有区分力的新信息；优先用已知正常的显示器和线缆做替换检查。"
         }
       },
       {
@@ -222,7 +224,12 @@
       {
         "type": "scenario",
         "prompt": "电脑不开机，怀疑电源或显示器。最有区分度的检查是？",
-        "options": ["反复开机", "换显示器看是否有画面", "搬位置", "重启路由器"],
+        "options": [
+          "反复开机",
+          "换显示器看是否有画面",
+          "搬位置",
+          "重启路由器"
+        ],
         "answer": 1,
         "feedback": "正确。换显示器让两个假设给出不同结果。"
       },
@@ -285,7 +292,11 @@
       "question": "是不是所有问题都能用诊断循环解决？",
       "answer": "不是。诊断循环适合结构清晰、可检查、原因可分离的系统。对于多重因素叠加的社会现象、无法观察的黑箱、或根本没有明确「故障」的开放问题，诊断循环会简化过度。此时需要 R10 的因果推断、C 部的系统思维等工具。诊断是一个强大的工具，但不是万能钥匙。"
     },
-    "modelIds": ["diagnosis-loop", "discriminating-test", "feedback-model-update"]
+    "modelIds": [
+      "diagnosis-loop",
+      "discriminating-test",
+      "feedback-model-update"
+    ]
   },
   "visuals": [
     {
@@ -304,10 +315,26 @@
     }
   ],
   "sources": [
-    { "label": "Wikipedia: Troubleshooting", "note": "故障诊断的一般方法", "url": "https://en.wikipedia.org/wiki/Troubleshooting" },
-    { "label": "Wikipedia: Systems thinking", "note": "系统思维背景", "url": "https://en.wikipedia.org/wiki/Systems_thinking" },
-    { "label": "Wikipedia: Confirmation bias", "note": "确认偏误，诊断中需避免（承接 R04）", "url": "https://en.wikipedia.org/wiki/Confirmation_bias" },
-    { "label": "Wikipedia: Zen and the Art of Motorcycle Maintenance", "note": "原作「维修即认识」主题背景", "url": "https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance" }
+    {
+      "label": "Wikipedia: Troubleshooting",
+      "note": "故障诊断的一般方法",
+      "url": "https://en.wikipedia.org/wiki/Troubleshooting"
+    },
+    {
+      "label": "Wikipedia: Systems thinking",
+      "note": "系统思维背景",
+      "url": "https://en.wikipedia.org/wiki/Systems_thinking"
+    },
+    {
+      "label": "Wikipedia: Confirmation bias",
+      "note": "确认偏误，诊断中需避免（承接 R04）",
+      "url": "https://en.wikipedia.org/wiki/Confirmation_bias"
+    },
+    {
+      "label": "Wikipedia: Zen and the Art of Motorcycle Maintenance",
+      "note": "原作「维修即认识」主题背景",
+      "url": "https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance"
+    }
   ],
   "drill": {
     "id": "z06-drill",
@@ -319,7 +346,13 @@
         "label": "描述症状（只写观察）",
         "hint": "不要写原因。写什么时候发生、有什么表现。",
         "fields": [
-          { "key": "symptom", "type": "textarea", "rows": 3, "label": "可观察的症状", "placeholder": "例：电脑按住电源键 3 秒后风扇转一下就停，无画面。" }
+          {
+            "key": "symptom",
+            "type": "textarea",
+            "rows": 3,
+            "label": "可观察的症状",
+            "placeholder": "例：电脑按住电源键 3 秒后风扇转一下就停，无画面。"
+          }
         ]
       },
       {
@@ -327,9 +360,24 @@
         "label": "生成多个假设",
         "hint": "列出至少 3 个都能解释症状的原因，不急着选。",
         "fields": [
-          { "key": "h1", "type": "textarea", "rows": 1, "label": "假设 1" },
-          { "key": "h2", "type": "textarea", "rows": 1, "label": "假设 2" },
-          { "key": "h3", "type": "textarea", "rows": 1, "label": "假设 3" }
+          {
+            "key": "h1",
+            "type": "textarea",
+            "rows": 1,
+            "label": "假设 1"
+          },
+          {
+            "key": "h2",
+            "type": "textarea",
+            "rows": 1,
+            "label": "假设 2"
+          },
+          {
+            "key": "h3",
+            "type": "textarea",
+            "rows": 1,
+            "label": "假设 3"
+          }
         ]
       },
       {
@@ -337,8 +385,19 @@
         "label": "设计并做区分性检查",
         "hint": "什么检查能让不同假设给出不同结果？记录结果。",
         "fields": [
-          { "key": "test", "type": "textarea", "rows": 3, "label": "检查方案", "placeholder": "如果做____：假设1成立会看到____，假设2成立会看到____。" },
-          { "key": "result", "type": "textarea", "rows": 2, "label": "实际观察到的结果" }
+          {
+            "key": "test",
+            "type": "textarea",
+            "rows": 3,
+            "label": "检查方案",
+            "placeholder": "如果做____：假设1成立会看到____，假设2成立会看到____。"
+          },
+          {
+            "key": "result",
+            "type": "textarea",
+            "rows": 2,
+            "label": "实际观察到的结果"
+          }
         ]
       },
       {
@@ -346,8 +405,18 @@
         "label": "排除与更新状态",
         "hint": "哪些假设被排除了？哪些可能性上升了？",
         "fields": [
-          { "key": "excluded", "type": "textarea", "rows": 2, "label": "被排除的假设及理由" },
-          { "key": "remaining", "type": "textarea", "rows": 2, "label": "剩下的最可能原因" }
+          {
+            "key": "excluded",
+            "type": "textarea",
+            "rows": 2,
+            "label": "被排除的假设及理由"
+          },
+          {
+            "key": "remaining",
+            "type": "textarea",
+            "rows": 2,
+            "label": "剩下的最可能原因"
+          }
         ]
       },
       {
@@ -355,8 +424,19 @@
         "label": "采取措施并验证",
         "hint": "针对最可能原因行动，然后看症状是否消失。",
         "fields": [
-          { "key": "action", "type": "textarea", "rows": 2, "label": "采取的措施" },
-          { "key": "verify", "type": "textarea", "rows": 2, "label": "验证结果", "placeholder": "症状消失了吗？若没有，回到哪一步？" }
+          {
+            "key": "action",
+            "type": "textarea",
+            "rows": 2,
+            "label": "采取的措施"
+          },
+          {
+            "key": "verify",
+            "type": "textarea",
+            "rows": 2,
+            "label": "验证结果",
+            "placeholder": "症状消失了吗？若没有，回到哪一步？"
+          }
         ]
       },
       {
@@ -364,15 +444,30 @@
         "label": "更新你的系统模型",
         "hint": "这次诊断让你对这个系统多理解了什么？",
         "fields": [
-          { "key": "learning", "type": "textarea", "rows": 3, "label": "我学到的机制", "placeholder": "原来____和____的关系是____，我以前以为____。" }
+          {
+            "key": "learning",
+            "type": "textarea",
+            "rows": 3,
+            "label": "我学到的机制",
+            "placeholder": "原来____和____的关系是____，我以前以为____。"
+          }
         ]
       }
     ],
     "reminder": "诊断的副产品是理解。即使问题没解决，只要排除了错误假设、更新了模型，这次实战也有价值。若没有合适的真实故障，可用明确标注的教学模拟。",
     "profileMap": {
-      "oldView": { "step": "hypotheses", "field": "h1" },
-      "newView": { "step": "update", "field": "remaining" },
-      "why": { "step": "test", "field": "result" }
+      "oldView": {
+        "step": "hypotheses",
+        "field": "h1"
+      },
+      "newView": {
+        "step": "update",
+        "field": "remaining"
+      },
+      "why": {
+        "step": "test",
+        "field": "result"
+      }
     }
   }
 }
