@@ -5,7 +5,9 @@
   "title": "理性与直觉",
   "subtitle": "直觉什么时候值得信",
   "estimatedMinutes": 30,
-  "prerequisites": ["z02"],
+  "prerequisites": [
+    "z02"
+  ],
   "learningObjectives": [
     "能说明专家直觉成立需要的条件（规律、反馈、练习）",
     "能判断哪些情境可以信直觉、哪些需要校验",
@@ -36,10 +38,10 @@
       {
         "name": "专家直觉的条件",
         "tag": "核心概念",
-        "definition": "可靠的专家直觉通常需要三个条件：环境有稳定规律、有快速清晰的反馈、有大量刻意练习的机会。三者缺一，直觉就容易失真。",
+        "definition": "可靠的专家直觉通常需要：环境中存在相对稳定、可学习的规律；判断者有足够机会反复练习；结果反馈及时且足够清晰。经验年限本身不保证直觉可靠。",
         "solves": "判断「这位专家的直觉在这里可信吗」。",
         "why": "直觉本质是内化的模式识别。只有环境规律稳定，模式才可学；只有反馈快速，才能校正；只有足够练习，才能内化。",
-        "limit": "这是教学简化。真实研究中条件更复杂，且不同领域差异大。它提供判断框架，不是精确定律。",
+        "limit": "这是对研究结论的教学化概括，不是三项条件的机械打分表。领域内不同任务的可预测性不同；环境变化也会让原本可靠的直觉失效。",
         "misunderstanding": "以为「经验年限」是可靠性的主要指标。在无反馈或规律不稳定的领域，十年经验可能只是重复十年错误。"
       },
       {
@@ -160,9 +162,21 @@
           }
         ],
         "dimensions": [
-          { "id": "假设", "label": "哪段把直觉当假设而非结论？", "answer": "b" },
-          { "id": "具体", "label": "哪段说清了直觉指向什么？", "answer": "b" },
-          { "id": "验证", "label": "哪段用证据核验？", "answer": "b" }
+          {
+            "id": "假设",
+            "label": "哪段把直觉当假设而非结论？",
+            "answer": "b"
+          },
+          {
+            "id": "具体",
+            "label": "哪段说清了直觉指向什么？",
+            "answer": "b"
+          },
+          {
+            "id": "验证",
+            "label": "哪段用证据核验？",
+            "answer": "b"
+          }
         ],
         "reveal": "A 用年限为直觉背书、拒绝讨论，是把直觉当权威。B 把直觉具体化、追溯来源、设计核验——这才是直觉与理性协作。三个维度都选 B。"
       },
@@ -172,6 +186,23 @@
         "title": "审视你的一次直觉",
         "instruction": "回想一次你很相信的直觉。写下：它具体指向什么？所在领域有稳定规律和快速反馈吗？你能怎样核验它？",
         "placeholder": "直觉：____。指向：____。领域条件：____。核验方式：____。"
+      },
+      {
+        "id": "z04-i4",
+        "type": "choice",
+        "title": "直觉压力测试：环境变了，还能照旧判断吗？",
+        "instruction": "一位维修师傅凭 20 年经验，能快速判断老款燃油摩托的异响。但他第一次接触一款新型电控车型，系统结构和故障提示都变了。他的第一直觉应该怎么用？",
+        "options": [
+          "A. 直接按老经验更换最常坏的零件",
+          "B. 把直觉当作候选假设，先确认新系统的结构与故障信息，再用检查结果更新判断",
+          "C. 因为经验丰富，不必看说明书",
+          "D. 经验在新车型上完全没有价值"
+        ],
+        "answer": 1,
+        "feedback": {
+          "correct": "对。旧经验可以帮助提出候选假设，但系统结构变化会改变线索与结果的关系。先确认环境是否仍然「善待」旧直觉，再用新证据校准。",
+          "wrong": "A 和 C 把经验年限当成可靠性的保证；D 又走向另一个极端。更稳妥的是保留经验的启发价值，同时检查新环境是否改变了规律。"
+        }
       }
     ],
     "transfer": [
@@ -219,14 +250,24 @@
       {
         "type": "basic",
         "prompt": "直觉与理性的理想关系是？",
-        "options": ["对立", "直觉生成假设，理性核验", "直觉永远优先", "理性消灭直觉"],
+        "options": [
+          "对立",
+          "直觉生成假设，理性核验",
+          "直觉永远优先",
+          "理性消灭直觉"
+        ],
         "answer": 1,
         "feedback": "正确。两者协作：直觉快，理性准。"
       },
       {
         "type": "scenario",
         "prompt": "哪个领域的专家直觉最可能可靠？",
-        "options": ["股市预测", "创业成败预测", "医学影像读数", "选举预测"],
+        "options": [
+          "股市预测",
+          "创业成败预测",
+          "医学影像读数",
+          "选举预测"
+        ],
         "answer": 2,
         "feedback": "正确。医学影像有稳定规律、快速反馈和大量练习。"
       },
@@ -289,7 +330,11 @@
       "question": "在没有稳定规律的领域（比如预测创业成败），专家直觉是不是完全没用？",
       "answer": "不完全没用，但要大幅 discount。专家可能在局部子任务上仍有可靠直觉（如「这个团队执行力可能不足」，基于具体观察），但对整体结果的预测往往不如简单统计模型。正确态度是：把直觉当线索，拆出其中可检验的具体判断，用数据或对照验证，而不是把「我觉得」当成结论。"
     },
-    "modelIds": ["expert-intuition", "intuition-friendly-environment", "intuition-as-hypothesis"]
+    "modelIds": [
+      "expert-intuition",
+      "intuition-friendly-environment",
+      "intuition-as-hypothesis"
+    ]
   },
   "visuals": [
     {
@@ -308,10 +353,31 @@
     }
   ],
   "sources": [
-    { "label": "Wikipedia: Intuition (psychology)", "note": "直觉的心理学研究概述", "url": "https://en.wikipedia.org/wiki/Intuition_(psychology)" },
-    { "label": "Wikipedia: Expertise", "note": "专长形成与专家表现的条件", "url": "https://en.wikipedia.org/wiki/Expertise" },
-    { "label": "Wikipedia: Decision making", "note": "直觉与分析的决策研究背景", "url": "https://en.wikipedia.org/wiki/Decision_making" },
-    { "label": "Wikipedia: Zen and the Art of Motorcycle Maintenance", "note": "原作对理性与直觉关系的讨论背景", "url": "https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance" }
+    {
+      "label": "Wikipedia: Intuition (psychology)",
+      "note": "直觉的心理学研究概述",
+      "url": "https://en.wikipedia.org/wiki/Intuition_(psychology)"
+    },
+    {
+      "label": "Wikipedia: Expertise",
+      "note": "专长形成与专家表现的条件",
+      "url": "https://en.wikipedia.org/wiki/Expertise"
+    },
+    {
+      "label": "Wikipedia: Decision making",
+      "note": "直觉与分析的决策研究背景",
+      "url": "https://en.wikipedia.org/wiki/Decision_making"
+    },
+    {
+      "label": "Wikipedia: Zen and the Art of Motorcycle Maintenance",
+      "note": "原作对理性与直觉关系的讨论背景",
+      "url": "https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance"
+    },
+    {
+      "label": "Kahneman & Klein (2009), Conditions for Intuitive Expertise: A Failure to Disagree",
+      "note": "同行评议论文，讨论专家直觉何时可靠：环境可预测性与学习机会（包括练习和清晰反馈）是关键条件",
+      "url": "https://doi.org/10.1037/a0016755"
+    }
   ],
   "drill": {
     "id": "z04-drill",
@@ -323,8 +389,20 @@
         "label": "写下直觉内容",
         "hint": "把模糊的感觉转成具体判断。",
         "fields": [
-          { "key": "intuition", "type": "textarea", "rows": 2, "label": "直觉判断", "placeholder": "例：我觉得这次合作会有问题。" },
-          { "key": "specific", "type": "textarea", "rows": 2, "label": "它具体指向什么", "placeholder": "我担心的是____环节。" }
+          {
+            "key": "intuition",
+            "type": "textarea",
+            "rows": 2,
+            "label": "直觉判断",
+            "placeholder": "例：我觉得这次合作会有问题。"
+          },
+          {
+            "key": "specific",
+            "type": "textarea",
+            "rows": 2,
+            "label": "它具体指向什么",
+            "placeholder": "我担心的是____环节。"
+          }
         ]
       },
       {
@@ -332,9 +410,24 @@
         "label": "检查三个条件",
         "hint": "规律稳定吗？反馈快吗？有多少针对性练习？",
         "fields": [
-          { "key": "regularity", "type": "textarea", "rows": 2, "label": "环境规律性" },
-          { "key": "feedback", "type": "textarea", "rows": 2, "label": "反馈速度与清晰度" },
-          { "key": "practice", "type": "textarea", "rows": 2, "label": "练习量" }
+          {
+            "key": "regularity",
+            "type": "textarea",
+            "rows": 2,
+            "label": "环境规律性"
+          },
+          {
+            "key": "feedback",
+            "type": "textarea",
+            "rows": 2,
+            "label": "反馈速度与清晰度"
+          },
+          {
+            "key": "practice",
+            "type": "textarea",
+            "rows": 2,
+            "label": "练习量"
+          }
         ]
       },
       {
@@ -342,7 +435,13 @@
         "label": "排查偏差来源",
         "hint": "这个直觉会不会来自可得性启发、锚定或情绪投射？",
         "fields": [
-          { "key": "bias", "type": "textarea", "rows": 3, "label": "可能的偏差来源", "placeholder": "我可能是想起了某个印象深的例子……" }
+          {
+            "key": "bias",
+            "type": "textarea",
+            "rows": 3,
+            "label": "可能的偏差来源",
+            "placeholder": "我可能是想起了某个印象深的例子……"
+          }
         ]
       },
       {
@@ -350,7 +449,12 @@
         "label": "转化为可检验假设",
         "hint": "把「我觉得」变成「如果我的直觉对了，应该会看到____」。",
         "fields": [
-          { "key": "hypothesis", "type": "textarea", "rows": 3, "label": "可检验的假设" }
+          {
+            "key": "hypothesis",
+            "type": "textarea",
+            "rows": 3,
+            "label": "可检验的假设"
+          }
         ]
       },
       {
@@ -358,7 +462,12 @@
         "label": "设计核验方式",
         "hint": "用什么证据或行动能确认或推翻它？",
         "fields": [
-          { "key": "verify", "type": "textarea", "rows": 3, "label": "核验方案" }
+          {
+            "key": "verify",
+            "type": "textarea",
+            "rows": 3,
+            "label": "核验方案"
+          }
         ]
       },
       {
@@ -366,16 +475,38 @@
         "label": "决定信任程度",
         "hint": "综合以上，这个直觉你打算信几分？为什么？",
         "fields": [
-          { "key": "trust", "type": "range", "min": 0, "max": 100, "step": 5, "default": 60, "label": "对直觉的信任程度" },
-          { "key": "reason", "type": "textarea", "rows": 2, "label": "理由" }
+          {
+            "key": "trust",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "default": 60,
+            "label": "对直觉的信任程度"
+          },
+          {
+            "key": "reason",
+            "type": "textarea",
+            "rows": 2,
+            "label": "理由"
+          }
         ]
       }
     ],
     "reminder": "这个实战不是要你否定直觉，而是让它从「模糊感觉」变成「可检验的判断」。若没有合适的真实例子，可用明确标注的教学模拟练习。",
     "profileMap": {
-      "oldView": { "step": "intuition", "field": "intuition" },
-      "newView": { "step": "hypothesis", "field": "hypothesis" },
-      "why": { "step": "verify", "field": "verify" }
+      "oldView": {
+        "step": "intuition",
+        "field": "intuition"
+      },
+      "newView": {
+        "step": "hypothesis",
+        "field": "hypothesis"
+      },
+      "why": {
+        "step": "verify",
+        "field": "verify"
+      }
     }
   }
 }
