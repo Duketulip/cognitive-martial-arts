@@ -5,7 +5,9 @@
   "title": "把问题拆解到基本机制",
   "subtitle": "沿着机制链往下拆",
   "estimatedMinutes": 34,
-  "prerequisites": ["r06"],
+  "prerequisites": [
+    "r06"
+  ],
   "learningObjectives": [
     "能说明「相关」与「因果机制」的区别，并给出中间环节的作用",
     "能用必要/充分条件分析一个具体条件关系",
@@ -56,7 +58,7 @@
         "tag": "重要边界",
         "definition": "拆解到基本机制很有用，但并非所有整体性质都能用部分性质简单加总解释。多个部分互动产生的新性质叫涌现，整体约束也会影响部分的行为。",
         "solves": "避免「假还原」——用更基础的词汇重述现象，却声称已经解释完。",
-        "why": "水分子 individually 不「湿」，湿度是大量分子互动的涌现性质；把「团队文化」还原成「个人性格之和」会丢失互动结构。",
+        "why": "单个水分子不能单独呈现宏观意义上的「湿润」；湿润是大量水分子与物体表面相互作用后呈现的宏观性质；把「团队文化」还原成「个人性格之和」会丢失互动结构。",
         "limit": "承认涌现不等于放弃还原。好的做法是既拆开看机制，也检查整体约束和反馈。",
         "misunderstanding": "以为「还原」就是把一切说成物理或生物，或反过来用「涌现」当挡箭牌拒绝任何机制分析。"
       }
@@ -146,12 +148,36 @@
         "title": "区分事实、解释与假设",
         "instruction": "关于「灯不亮」的讨论，把每条陈述分类。",
         "items": [
-          { "text": "按下开关后灯没有亮", "answer": "fact", "why": "可直接观察复核。" },
-          { "text": "灯泡烧坏了", "answer": "hypothesis", "why": "一个待验证的解释，需要换灯泡检验。" },
-          { "text": "用万用表测出插座没有电", "answer": "fact", "why": "检查后的观察结果。" },
-          { "text": "电工说可能是线路接触不良", "answer": "hypothesis", "why": "专家提出的待验证假设。" },
-          { "text": "这盏灯质量太差了", "answer": "interpretation", "why": "评价性解释，不是观察。" },
-          { "text": "所有同款灯都有问题", "answer": "hypothesis", "why": "从个别推广到全体的未经证实的假设。" }
+          {
+            "text": "按下开关后灯没有亮",
+            "answer": "fact",
+            "why": "可直接观察复核。"
+          },
+          {
+            "text": "灯泡烧坏了",
+            "answer": "hypothesis",
+            "why": "一个待验证的解释，需要换灯泡检验。"
+          },
+          {
+            "text": "用万用表测出插座没有电",
+            "answer": "fact",
+            "why": "检查后的观察结果。"
+          },
+          {
+            "text": "电工说可能是线路接触不良",
+            "answer": "hypothesis",
+            "why": "专家提出的待验证假设。"
+          },
+          {
+            "text": "这盏灯质量太差了",
+            "answer": "interpretation",
+            "why": "评价性解释，不是观察。"
+          },
+          {
+            "text": "所有同款灯都有问题",
+            "answer": "hypothesis",
+            "why": "从个别推广到全体的未经证实的假设。"
+          }
         ],
         "note": "分类的价值在于提醒你：很多「我知道原因了」其实只是假设，还没经过中间环节的检验。"
       },
@@ -208,7 +234,12 @@
       {
         "type": "basic",
         "prompt": "「界面好看所以产品火了」缺少什么？",
-        "options": ["更多赞美", "从界面到用户行为再到数据结果的中间环节", "更好看的界面", "更长的使用说明"],
+        "options": [
+          "更多赞美",
+          "从界面到用户行为再到数据结果的中间环节",
+          "更好看的界面",
+          "更长的使用说明"
+        ],
         "answer": 1,
         "feedback": "正确。没有中间环节的解释无法检验、无法复制。"
       },
@@ -283,7 +314,11 @@
       "question": "是不是任何问题都应该拆到最基本的物理层面？",
       "answer": "不是。好的拆解到「足以解释现象、又能被检验」的层级就停。拆得过细会丢失有意义的结构——比如解释「堵车」不需要到分子层面，需要的是车流密度、瓶颈、信号灯等中间层。拆解的目标是可干预的理解，不是无限细分。"
     },
-    "modelIds": ["mechanism-chain", "necessary-sufficient", "emergence"]
+    "modelIds": [
+      "mechanism-chain",
+      "necessary-sufficient",
+      "emergence"
+    ]
   },
   "visuals": [
     {
@@ -302,10 +337,26 @@
     }
   ],
   "sources": [
-    { "label": "Stanford Encyclopedia of Philosophy: Scientific Reduction", "note": "还原与机制解释的哲学讨论", "url": "https://plato.stanford.edu/entries/scientific-reduction/" },
-    { "label": "Wikipedia: Reductionism", "note": "还原论及过度还原的批评", "url": "https://en.wikipedia.org/wiki/Reductionism" },
-    { "label": "Wikipedia: Necessary and sufficient condition", "note": "必要/充分条件的逻辑定义", "url": "https://en.wikipedia.org/wiki/Necessary_and_sufficient_condition" },
-    { "label": "RAZ 官方目录（还原论相关序列）", "note": "原作序列锚点，课程按教学重组", "url": "https://www.readthesequences.com/Contents" }
+    {
+      "label": "Stanford Encyclopedia of Philosophy: Scientific Reduction",
+      "note": "还原与机制解释的哲学讨论",
+      "url": "https://plato.stanford.edu/entries/scientific-reduction/"
+    },
+    {
+      "label": "Wikipedia: Reductionism",
+      "note": "还原论及过度还原的批评",
+      "url": "https://en.wikipedia.org/wiki/Reductionism"
+    },
+    {
+      "label": "Wikipedia: Necessary and sufficient condition",
+      "note": "必要/充分条件的逻辑定义",
+      "url": "https://en.wikipedia.org/wiki/Necessary_and_sufficient_condition"
+    },
+    {
+      "label": "RAZ 官方目录（还原论相关序列）",
+      "note": "原作序列锚点，课程按教学重组",
+      "url": "https://www.readthesequences.com/Contents"
+    }
   ],
   "drill": {
     "id": "r07-drill",
@@ -317,8 +368,20 @@
         "label": "锁定可观察的现象",
         "hint": "写具体、可观察、可测量的现象，避免「产品不行」这类笼统判断。",
         "fields": [
-          { "key": "phenomenon", "type": "textarea", "rows": 2, "label": "要解释的现象", "placeholder": "例：过去一个月团队加班时长上升了 30%。" },
-          { "key": "vague_cause", "type": "textarea", "rows": 2, "label": "我原来的笼统解释", "placeholder": "例：因为管理层要求高。" }
+          {
+            "key": "phenomenon",
+            "type": "textarea",
+            "rows": 2,
+            "label": "要解释的现象",
+            "placeholder": "例：过去一个月团队加班时长上升了 30%。"
+          },
+          {
+            "key": "vague_cause",
+            "type": "textarea",
+            "rows": 2,
+            "label": "我原来的笼统解释",
+            "placeholder": "例：因为管理层要求高。"
+          }
         ]
       },
       {
@@ -326,9 +389,24 @@
         "label": "列出多个候选原因",
         "hint": "不要只选一个。列出 3 个以上可能原因，稍后再筛。",
         "fields": [
-          { "key": "c1", "type": "textarea", "rows": 1, "label": "候选原因 1" },
-          { "key": "c2", "type": "textarea", "rows": 1, "label": "候选原因 2" },
-          { "key": "c3", "type": "textarea", "rows": 1, "label": "候选原因 3" }
+          {
+            "key": "c1",
+            "type": "textarea",
+            "rows": 1,
+            "label": "候选原因 1"
+          },
+          {
+            "key": "c2",
+            "type": "textarea",
+            "rows": 1,
+            "label": "候选原因 2"
+          },
+          {
+            "key": "c3",
+            "type": "textarea",
+            "rows": 1,
+            "label": "候选原因 3"
+          }
         ]
       },
       {
@@ -336,9 +414,24 @@
         "label": "给主因补中间环节",
         "hint": "选一个你认为最可能的原因，写出它改变了什么，又如何一步步导致结果。",
         "fields": [
-          { "key": "step1", "type": "textarea", "rows": 2, "label": "中间环节 1：原因改变了什么" },
-          { "key": "step2", "type": "textarea", "rows": 2, "label": "中间环节 2：又导致了什么" },
-          { "key": "step3", "type": "textarea", "rows": 2, "label": "环节如何连接到结果" }
+          {
+            "key": "step1",
+            "type": "textarea",
+            "rows": 2,
+            "label": "中间环节 1：原因改变了什么"
+          },
+          {
+            "key": "step2",
+            "type": "textarea",
+            "rows": 2,
+            "label": "中间环节 2：又导致了什么"
+          },
+          {
+            "key": "step3",
+            "type": "textarea",
+            "rows": 2,
+            "label": "环节如何连接到结果"
+          }
         ]
       },
       {
@@ -346,7 +439,13 @@
         "label": "判断条件关系与关键节点",
         "hint": "哪个环节是必要的？哪个环节断了原因就失效？",
         "fields": [
-          { "key": "key_node", "type": "textarea", "rows": 3, "label": "关键节点（断了会怎样）", "placeholder": "如果____环节没有发生，那么即使有原因____，结果也不会出现。" }
+          {
+            "key": "key_node",
+            "type": "textarea",
+            "rows": 3,
+            "label": "关键节点（断了会怎样）",
+            "placeholder": "如果____环节没有发生，那么即使有原因____，结果也不会出现。"
+          }
         ]
       },
       {
@@ -354,7 +453,13 @@
         "label": "设计变量变化检验",
         "hint": "如果你改变某个中间环节，结果应该怎样变？怎样观察来验证？",
         "fields": [
-          { "key": "prediction", "type": "textarea", "rows": 3, "label": "可检验的预测", "placeholder": "如果改变____，那么____应该____。我可以通过____来观察。" }
+          {
+            "key": "prediction",
+            "type": "textarea",
+            "rows": 3,
+            "label": "可检验的预测",
+            "placeholder": "如果改变____，那么____应该____。我可以通过____来观察。"
+          }
         ]
       },
       {
@@ -362,15 +467,30 @@
         "label": "检查是否过度还原",
         "hint": "你的拆解有没有丢掉互动结构或整体约束？",
         "fields": [
-          { "key": "emergence", "type": "textarea", "rows": 2, "label": "整体约束检查", "placeholder": "这个现象里有没有「部分互动产生的新性质」是我拆开后丢失的？" }
+          {
+            "key": "emergence",
+            "type": "textarea",
+            "rows": 2,
+            "label": "整体约束检查",
+            "placeholder": "这个现象里有没有「部分互动产生的新性质」是我拆开后丢失的？"
+          }
         ]
       }
     ],
     "reminder": "拆解的目标是「足以解释并可干预」，不是无限细分。若没有合适的真实现象，可用明确标注的教学模拟练习。",
     "profileMap": {
-      "oldView": { "step": "phenomenon", "field": "vague_cause" },
-      "newView": { "step": "chain", "field": "step2" },
-      "why": { "step": "test", "field": "prediction" }
+      "oldView": {
+        "step": "phenomenon",
+        "field": "vague_cause"
+      },
+      "newView": {
+        "step": "chain",
+        "field": "step2"
+      },
+      "why": {
+        "step": "test",
+        "field": "prediction"
+      }
     }
   }
 }
