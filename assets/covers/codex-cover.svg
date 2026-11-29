@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="现实世界推理：复杂系统网络">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17172b"/><stop offset="1" stop-color="#0a1424"/></linearGradient>
+ <radialGradient id="core"><stop stop-color="#c7bae8" stop-opacity=".5"/><stop offset="1" stop-color="#9b8cc4" stop-opacity="0"/></radialGradient>
+ <linearGradient id="line"><stop stop-color="#5fc2d6"/><stop offset="1" stop-color="#c7bae8"/></linearGradient>
+</defs>
+<rect width="1200" height="560" fill="url(#bg)"/>
+<circle cx="650" cy="280" r="260" fill="url(#core)"/>
+<g fill="none" stroke="url(#line)" stroke-width="2" opacity=".5">
+ <path d="M120 170L300 100 470 210 650 80 840 170 1050 95M120 170L240 360 470 210 570 430 840 170 960 390 1100 280M300 100L360 470 570 430 650 80 760 500 960 390 1050 95"/>
+ <path d="M120 170L570 430M240 360L840 170M300 100L960 390M470 210L1100 280M650 80L1050 95"/>
+ <path d="M0 280H1200M600 0V560" opacity=".15"/>
+</g>
+<g fill="#c7bae8" stroke="#17172b" stroke-width="7">
+ <circle cx="120" cy="170" r="15"/><circle cx="300" cy="100" r="13"/><circle cx="470" cy="210" r="20"/>
+ <circle cx="650" cy="80" r="14"/><circle cx="840" cy="170" r="19"/><circle cx="1050" cy="95" r="14"/>
+ <circle cx="240" cy="360" r="16"/><circle cx="360" cy="470" r="12"/><circle cx="570" cy="430" r="20"/>
+ <circle cx="760" cy="500" r="12"/><circle cx="960" cy="390" r="18"/><circle cx="1100" cy="280" r="13"/>
+</g>
+<g transform="translate(470 145)" fill="#17172b" stroke="#9b8cc4" stroke-width="3">
+ <rect x="0" y="0" width="360" height="250" rx="16" fill-opacity=".8"/>
+ <path d="M35 50H325M35 90H325M35 130H325M35 170H325M35 210H325" opacity=".3"/>
+ <path d="M65 25V225M125 25V225M185 25V225M245 25V225M305 25V225" opacity=".3"/>
+ <circle cx="180" cy="125" r="58" fill="#2b2942"/>
+ <circle cx="180" cy="125" r="34" fill="none" stroke="#5fc2d6" stroke-width="5"/>
+ <path d="M180 68V182M123 125H237" stroke="#5fc2d6" stroke-width="2"/>
+</g>
+<text x="70" y="70" fill="#c7bae8" font-family="sans-serif" font-size="20" letter-spacing="5">PATH 03 · THE CODEX</text>
+</svg>
