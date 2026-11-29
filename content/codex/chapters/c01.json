@@ -365,6 +365,13 @@
       "file": "assets/illustrations/c01-fallacy-check.svg",
       "caption": "结论范围扩大：从'特定条件下的证据'跳到对象、条件、强度都更大的结论。",
       "purpose": "对比证据范围与结论范围，让跨得太大的推理步显形"
+    },
+    {
+      "id": "c01-ecommerce-sample-scene",
+      "type": "svg",
+      "file": "assets/illustrations/c01-ecommerce-sample-scene.svg",
+      "caption": "商家邀请的老客户中好评率很高，但这批样本不一定代表所有潜在消费者。",
+      "purpose": "将样本代表性问题放进电商调研情境，连接论证结构与真实商业判断。"
     }
   ],
   "sources": [
