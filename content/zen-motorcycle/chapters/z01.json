@@ -146,12 +146,36 @@
         "title": "区分书中陈述的性质（复习 R01）",
         "instruction": "关于《禅与摩托车维修艺术》的这几条陈述，请判断性质。",
         "items": [
-          { "text": "本书副标题是「对价值的探究」", "answer": "fact", "why": "可核查的出版事实。" },
-          { "text": "作者认为认真维修能通向对质量的探究", "answer": "interpretation", "why": "对作者哲学主张的概括。" },
-          { "text": "作者明确说本书不是禅宗佛教指南", "answer": "fact", "why": "原作引言中的明确陈述，可核查。" },
-          { "text": "所有读者都会从中获得哲学顿悟", "answer": "hypothesis", "why": "未经证实的普遍化假设。" },
-          { "text": "良质是科学已证明的实体", "answer": "interpretation", "why": "错误解释——良质是哲学探究概念，不是科学证明的实体。" },
-          { "text": "本书出版于 1974 年", "answer": "fact", "why": "可核查的出版事实。" }
+          {
+            "text": "本书副标题是「对价值的探究」",
+            "answer": "fact",
+            "why": "可核查的出版事实。"
+          },
+          {
+            "text": "作者认为认真维修能通向对质量的探究",
+            "answer": "interpretation",
+            "why": "对作者哲学主张的概括。"
+          },
+          {
+            "text": "作者明确说本书不是禅宗佛教指南",
+            "answer": "fact",
+            "why": "原作引言中的明确陈述，可核查。"
+          },
+          {
+            "text": "所有读者都会从中获得哲学顿悟",
+            "answer": "hypothesis",
+            "why": "未经证实的普遍化假设。"
+          },
+          {
+            "text": "良质是科学已证明的实体",
+            "answer": "interpretation",
+            "why": "错误解释——良质是哲学探究概念，不是科学证明的实体。"
+          },
+          {
+            "text": "本书出版于 1974 年",
+            "answer": "fact",
+            "why": "可核查的出版事实。"
+          }
         ],
         "note": "区分「书中说了什么」「我们如何解读」「外部事实」三类，是阅读哲学作品的基本功。"
       },
@@ -196,7 +220,12 @@
       {
         "type": "basic",
         "prompt": "诊断思维的第一步是？",
-        "options": ["立刻换零件", "描述可观察症状并列假设", "凭经验猜", "放弃"],
+        "options": [
+          "立刻换零件",
+          "描述可观察症状并列假设",
+          "凭经验猜",
+          "放弃"
+        ],
         "answer": 1,
         "feedback": "正确。先描述症状、建立模型、列出多个假设。"
       },
@@ -215,7 +244,12 @@
       {
         "type": "scenario",
         "prompt": "车冷启动困难，最符合诊断思维的开局是？",
-        "options": ["先换电瓶", "描述症状、列供油/点火等假设再检查", "照搬网上答案", "反复点火"],
+        "options": [
+          "先换电瓶",
+          "描述症状、列供油/点火等假设再检查",
+          "照搬网上答案",
+          "反复点火"
+        ],
         "answer": 1,
         "feedback": "正确。诊断要避免过早锁定单一原因。"
       },
@@ -278,7 +312,11 @@
       "question": "一个不会修车的人，是不是就无法从这本书里获益？",
       "answer": "不是。本书的维修场景是哲学探究的载体，核心是「认真对待具体事物如何通向理解与价值」。你不需要会修车，也能把诊断思维迁移到软件、组织、生活问题上。当然，了解一点基本机制会让隐喻更有具体感——但它不是门槛。"
     },
-    "modelIds": ["operation-vs-system", "diagnosis-as-inquiry", "everyday-as-philosophy"]
+    "modelIds": [
+      "operation-vs-system",
+      "diagnosis-as-inquiry",
+      "everyday-as-philosophy"
+    ]
   },
   "visuals": [
     {
@@ -294,13 +332,36 @@
       "file": "assets/illustrations/z01-diagnosis-tree.svg",
       "caption": "诊断允许多条假设路径：供油、点火、进气各有检查方式。",
       "purpose": "可视化多假设诊断，避免过早锁定单一原因"
+    },
+    {
+      "id": "z01-scene",
+      "type": "svg",
+      "file": "assets/illustrations/z01-scene.svg",
+      "caption": "山路旁的摩托车维修：观察、假设、检查与反馈构成认识系统的过程。",
+      "purpose": "用场景插画连接摩托车旅行叙事与系统诊断方法"
     }
   ],
   "sources": [
-    { "label": "Wikipedia: Zen and the Art of Motorcycle Maintenance", "note": "原作基本信息、副标题与作者自述（非禅宗指南/非维修手册）", "url": "https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance" },
-    { "label": "Wikipedia: System thinking", "note": "系统理解与系统思维的概述", "url": "https://en.wikipedia.org/wiki/Systems_thinking" },
-    { "label": "Wikipedia: Troubleshooting", "note": "故障诊断的一般方法", "url": "https://en.wikipedia.org/wiki/Troubleshooting" },
-    { "label": "Stanford Encyclopedia of Philosophy: Philosophy of Technology", "note": "技术哲学背景，用于理解本书主题脉络", "url": "https://plato.stanford.edu/entries/technology/" }
+    {
+      "label": "Wikipedia: Zen and the Art of Motorcycle Maintenance",
+      "note": "原作基本信息、副标题与作者自述（非禅宗指南/非维修手册）",
+      "url": "https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance"
+    },
+    {
+      "label": "Wikipedia: System thinking",
+      "note": "系统理解与系统思维的概述",
+      "url": "https://en.wikipedia.org/wiki/Systems_thinking"
+    },
+    {
+      "label": "Wikipedia: Troubleshooting",
+      "note": "故障诊断的一般方法",
+      "url": "https://en.wikipedia.org/wiki/Troubleshooting"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy: Philosophy of Technology",
+      "note": "技术哲学背景，用于理解本书主题脉络",
+      "url": "https://plato.stanford.edu/entries/technology/"
+    }
   ],
   "drill": {
     "id": "z01-drill",
@@ -312,8 +373,20 @@
         "label": "选择对象与症状",
         "hint": "选一个真实的东西和一个你遇到过的问题或好奇点。",
         "fields": [
-          { "key": "object", "type": "textarea", "rows": 2, "label": "我要理解的东西", "placeholder": "例：我的笔记本电脑。" },
-          { "key": "symptom", "type": "textarea", "rows": 2, "label": "症状或好奇点", "placeholder": "例：有时开机很慢，不知道为什么。" }
+          {
+            "key": "object",
+            "type": "textarea",
+            "rows": 2,
+            "label": "我要理解的东西",
+            "placeholder": "例：我的笔记本电脑。"
+          },
+          {
+            "key": "symptom",
+            "type": "textarea",
+            "rows": 2,
+            "label": "症状或好奇点",
+            "placeholder": "例：有时开机很慢，不知道为什么。"
+          }
         ]
       },
       {
@@ -321,7 +394,13 @@
         "label": "写下你当前的系统模型",
         "hint": "它有哪些主要部分？它们大概如何工作？诚实标注你不知道的地方。",
         "fields": [
-          { "key": "model", "type": "textarea", "rows": 3, "label": "我目前的理解", "placeholder": "我认为它主要由____组成，____影响____。我不确定的是____。" }
+          {
+            "key": "model",
+            "type": "textarea",
+            "rows": 3,
+            "label": "我目前的理解",
+            "placeholder": "我认为它主要由____组成，____影响____。我不确定的是____。"
+          }
         ]
       },
       {
@@ -329,9 +408,24 @@
         "label": "列出至少三个假设",
         "hint": "哪些原因能导致这个症状？不要过早锁定一个。",
         "fields": [
-          { "key": "h1", "type": "textarea", "rows": 1, "label": "假设 1" },
-          { "key": "h2", "type": "textarea", "rows": 1, "label": "假设 2" },
-          { "key": "h3", "type": "textarea", "rows": 1, "label": "假设 3" }
+          {
+            "key": "h1",
+            "type": "textarea",
+            "rows": 1,
+            "label": "假设 1"
+          },
+          {
+            "key": "h2",
+            "type": "textarea",
+            "rows": 1,
+            "label": "假设 2"
+          },
+          {
+            "key": "h3",
+            "type": "textarea",
+            "rows": 1,
+            "label": "假设 3"
+          }
         ]
       },
       {
@@ -339,7 +433,13 @@
         "label": "设计区分性检查",
         "hint": "做什么能把这几个假设分开？你观察到什么会支持或否定某个假设？",
         "fields": [
-          { "key": "tests", "type": "textarea", "rows": 3, "label": "检查方案", "placeholder": "如果原因是____，那么做____应看到____。" }
+          {
+            "key": "tests",
+            "type": "textarea",
+            "rows": 3,
+            "label": "检查方案",
+            "placeholder": "如果原因是____，那么做____应看到____。"
+          }
         ]
       },
       {
@@ -347,7 +447,13 @@
         "label": "记录发现与模型更新",
         "hint": "你查到了什么？你的模型哪里对、哪里错？",
         "fields": [
-          { "key": "finding", "type": "textarea", "rows": 3, "label": "发现与更新", "placeholder": "结果显示____，说明我原来以为的____是错的，正确的机制可能是____。" }
+          {
+            "key": "finding",
+            "type": "textarea",
+            "rows": 3,
+            "label": "发现与更新",
+            "placeholder": "结果显示____，说明我原来以为的____是错的，正确的机制可能是____。"
+          }
         ]
       },
       {
@@ -355,15 +461,30 @@
         "label": "迁移到另一个领域",
         "hint": "这套诊断思路还能用在什么地方？",
         "fields": [
-          { "key": "transfer", "type": "textarea", "rows": 2, "label": "迁移场景", "placeholder": "同样的方法可以用于____，因为____。" }
+          {
+            "key": "transfer",
+            "type": "textarea",
+            "rows": 2,
+            "label": "迁移场景",
+            "placeholder": "同样的方法可以用于____，因为____。"
+          }
         ]
       }
     ],
     "reminder": "这个实战的重点不是成为维修专家，而是体验「从症状到系统理解」的过程。若没有合适的真实现象，可用明确标注的教学模拟练习。",
     "profileMap": {
-      "oldView": { "step": "model", "field": "model" },
-      "newView": { "step": "result", "field": "finding" },
-      "why": { "step": "tests", "field": "tests" }
+      "oldView": {
+        "step": "model",
+        "field": "model"
+      },
+      "newView": {
+        "step": "result",
+        "field": "finding"
+      },
+      "why": {
+        "step": "tests",
+        "field": "tests"
+      }
     }
   }
 }
