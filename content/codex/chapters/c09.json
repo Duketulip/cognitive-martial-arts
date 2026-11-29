@@ -5,7 +5,9 @@
   "title": "医学与科学证据",
   "subtitle": "证据等级、效应与机制",
   "estimatedMinutes": 38,
-  "prerequisites": ["c02"],
+  "prerequisites": [
+    "c02"
+  ],
   "learningObjectives": [
     "能把一个疗法主张拆成疗效、效应量、机制、传统理论四层，分别寻找对应证据",
     "能解释随机对照试验、安慰剂对照与观察研究各自回答什么问题、有什么局限",
@@ -142,17 +144,17 @@
         "id": "c09-i1",
         "type": "choice",
         "title": "哪句话正确区分了疗效与机制",
-        "instruction": "选择最符合「不同问题需要不同证据」的表述。",
+        "instruction": "假设一项针对某种特定疼痛的高质量随机对照试验，观察到针灸组的平均症状评分有小幅改善。哪种结论最符合证据边界？",
         "options": [
-          "A. 机制说不清楚，所以肯定无效",
-          "B. 随机对照试验显示对某些疼痛有小到中等的平均效应，但这不证明经络理论成立",
-          "C. 既然有效，传统理论一定正确",
-          "D. 存在安慰剂效应，所以疗效都是假的"
+          "A. 机制尚未完全解释，因此疗效一定不存在",
+          "B. 这项研究可支持其特定人群和条件下存在一定平均效果，但不能单独证明经络理论成立，也不能外推到所有疾病",
+          "C. 既然观察到效果，传统理论就一定正确",
+          "D. 存在安慰剂效应，所以所有效果都是假的"
         ],
         "answer": 1,
         "feedback": {
-          "correct": "对。B 把疗效证据与传统理论证据分开陈述，没有跨层推理。",
-          "wrong": "关键是别把一层证据当成另一层的证明。正确答案是 B。"
+          "correct": "对。这里的研究是一个明确标注的假设情境。即使特定条件下观察到平均疗效，也不能自动证明某套传统理论，更不能外推到所有疾病或某个个体。",
+          "wrong": "不要把疗效、效应量、机制和传统理论混成一个问题。正确结论应严格限定在人群、干预、对照与结局范围内。"
         }
       },
       {
@@ -212,7 +214,12 @@
       {
         "type": "basic",
         "prompt": "在循证医学中，通常认为估计干预因果效应较强的研究设计是？",
-        "options": ["个案报告", "专家意见", "随机对照试验", "单纯的观察性关联"],
+        "options": [
+          "个案报告",
+          "专家意见",
+          "随机对照试验",
+          "单纯的观察性关联"
+        ],
         "answer": 2,
         "feedback": "正确。随机对照试验通过随机化平衡混杂因素，更利于估计因果效应。"
       },
@@ -231,14 +238,24 @@
       {
         "type": "basic",
         "prompt": "效应量主要回答什么问题？",
-        "options": ["研究是否发表", "效果有多大、是否有实际意义", "样本是否随机", "机制是否清楚"],
+        "options": [
+          "研究是否发表",
+          "效果有多大、是否有实际意义",
+          "样本是否随机",
+          "机制是否清楚"
+        ],
         "answer": 1,
         "feedback": "正确。效应量衡量大小，比单纯看统计显著性更有实际意义。"
       },
       {
         "type": "scenario",
         "prompt": "某观察研究发现「常喝咖啡的人更长寿」。最应警惕什么？",
-        "options": ["咖啡一定有害", "混杂因素与因果方向", "样本量太大", "效应量太小"],
+        "options": [
+          "咖啡一定有害",
+          "混杂因素与因果方向",
+          "样本量太大",
+          "效应量太小"
+        ],
         "answer": 1,
         "feedback": "正确。相关不等于因果，要考虑第三变量与反向因果。"
       },
@@ -301,7 +318,11 @@
       "question": "既然机制未明不否定疗效，疗效证据也不证明传统机制，那我们还能对疗法说什么？",
       "answer": "可以说得很精确：在特定人群和条件下，某干预相对对照的平均效果有多大、证据有多强、不确定性在哪；机制证据支持到什么程度；传统理论是否得到独立验证。把这些分开写，就是把模糊的「有没有用」变成可核查、可更新的判断——而不是给出个体诊疗建议，也不是简单站队。"
     },
-    "modelIds": ["four-question-layers", "rct-placebo-control", "evidence-grade-effect-size"]
+    "modelIds": [
+      "four-question-layers",
+      "rct-placebo-control",
+      "evidence-grade-effect-size"
+    ]
   },
   "visuals": [
     {
@@ -320,13 +341,41 @@
     }
   ],
   "sources": [
-    { "label": "Wikipedia: Evidence-based medicine", "url": "https://en.wikipedia.org/wiki/Evidence-based_medicine", "note": "循证医学与证据等级的通行背景；支撑「证据等级」概念" },
-    { "label": "Wikipedia: Randomized controlled trial", "url": "https://en.wikipedia.org/wiki/Randomized_controlled_trial", "note": "随机对照试验的设计、随机化与盲法定义；支撑 RCT 概念" },
-    { "label": "Wikipedia: Placebo", "url": "https://en.wikipedia.org/wiki/Placebo", "note": "安慰剂与安慰剂效应的定义；支撑对照设计概念，不作为疗效结论" },
-    { "label": "Wikipedia: Observational study", "url": "https://en.wikipedia.org/wiki/Observational_study", "note": "观察研究的设计与局限；支撑相关不等于因果的说明" },
-    { "label": "Wikipedia: Effect size", "url": "https://en.wikipedia.org/wiki/Effect_size", "note": "效应量与统计显著的区别；支撑「效应量」概念" },
-    { "label": "Wikipedia: Acupuncture", "url": "https://en.wikipedia.org/wiki/Acupuncture", "note": "针灸研究现状的背景性概述；用于教学梳理四类证据，不用于个体诊疗判断" },
-    { "label": "Cochrane", "url": "https://www.cochrane.org/", "note": "系统综述与循证实践的权威机构；指向证据等级顶端的综述来源" }
+    {
+      "label": "Wikipedia: Evidence-based medicine",
+      "url": "https://en.wikipedia.org/wiki/Evidence-based_medicine",
+      "note": "循证医学与证据等级的通行背景；支撑「证据等级」概念"
+    },
+    {
+      "label": "Wikipedia: Randomized controlled trial",
+      "url": "https://en.wikipedia.org/wiki/Randomized_controlled_trial",
+      "note": "随机对照试验的设计、随机化与盲法定义；支撑 RCT 概念"
+    },
+    {
+      "label": "Wikipedia: Placebo",
+      "url": "https://en.wikipedia.org/wiki/Placebo",
+      "note": "安慰剂与安慰剂效应的定义；支撑对照设计概念，不作为疗效结论"
+    },
+    {
+      "label": "Wikipedia: Observational study",
+      "url": "https://en.wikipedia.org/wiki/Observational_study",
+      "note": "观察研究的设计与局限；支撑相关不等于因果的说明"
+    },
+    {
+      "label": "Wikipedia: Effect size",
+      "url": "https://en.wikipedia.org/wiki/Effect_size",
+      "note": "效应量与统计显著的区别；支撑「效应量」概念"
+    },
+    {
+      "label": "Wikipedia: Acupuncture",
+      "url": "https://en.wikipedia.org/wiki/Acupuncture",
+      "note": "针灸研究现状的背景性概述；用于教学梳理四类证据，不用于个体诊疗判断"
+    },
+    {
+      "label": "Cochrane",
+      "url": "https://www.cochrane.org/",
+      "note": "系统综述与循证实践的权威机构；指向证据等级顶端的综述来源"
+    }
   ],
   "drill": {
     "id": "c09-drill",
@@ -338,7 +387,12 @@
         "label": "写下要审查的主张",
         "hint": "写具体一点：谁、用什么、针对什么问题、声称什么效果。",
         "fields": [
-          { "key": "claim", "type": "textarea", "rows": 2, "label": "主张原文" }
+          {
+            "key": "claim",
+            "type": "textarea",
+            "rows": 2,
+            "label": "主张原文"
+          }
         ]
       },
       {
@@ -346,7 +400,12 @@
         "label": "第一层：疗效证据",
         "hint": "优先找系统综述与随机对照试验，看有无对照、盲法与结局定义。",
         "fields": [
-          { "key": "efficacy", "type": "textarea", "rows": 3, "label": "有无对照研究，结论是什么" }
+          {
+            "key": "efficacy",
+            "type": "textarea",
+            "rows": 3,
+            "label": "有无对照研究，结论是什么"
+          }
         ]
       },
       {
@@ -354,8 +413,20 @@
         "label": "第二层：效应量",
         "hint": "看绝对差、均数差或标准化效应量，并看置信区间与实际意义。",
         "fields": [
-          { "key": "effect", "type": "textarea", "rows": 2, "label": "效果多大、有无实际意义" },
-          { "key": "confidence", "type": "range", "min": 0, "max": 100, "step": 5, "label": "对疗效证据的信心（%）" }
+          {
+            "key": "effect",
+            "type": "textarea",
+            "rows": 2,
+            "label": "效果多大、有无实际意义"
+          },
+          {
+            "key": "confidence",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "label": "对疗效证据的信心（%）"
+          }
         ]
       },
       {
@@ -363,7 +434,12 @@
         "label": "第三层：机制证据",
         "hint": "检查是否有可检验的中间环节与独立实验支持。",
         "fields": [
-          { "key": "mechanism", "type": "textarea", "rows": 3, "label": "有无可检验的机制与实验支持" }
+          {
+            "key": "mechanism",
+            "type": "textarea",
+            "rows": 3,
+            "label": "有无可检验的机制与实验支持"
+          }
         ]
       },
       {
@@ -371,7 +447,12 @@
         "label": "第四层：传统理论证据",
         "hint": "审查理论前提、可证伪性与独立验证；别用疗效反证理论。",
         "fields": [
-          { "key": "theory", "type": "textarea", "rows": 3, "label": "理论前提、可证伪性与独立验证" }
+          {
+            "key": "theory",
+            "type": "textarea",
+            "rows": 3,
+            "label": "理论前提、可证伪性与独立验证"
+          }
         ]
       },
       {
@@ -379,8 +460,18 @@
         "label": "写下结论与不确定性",
         "hint": "逐层标注证据强度，注明适用人群与未知，避免跨层外推。",
         "fields": [
-          { "key": "verdict", "type": "textarea", "rows": 3, "label": "四层各自的结论" },
-          { "key": "unknown", "type": "textarea", "rows": 2, "label": "仍不确定的地方与需要查的证据" }
+          {
+            "key": "verdict",
+            "type": "textarea",
+            "rows": 3,
+            "label": "四层各自的结论"
+          },
+          {
+            "key": "unknown",
+            "type": "textarea",
+            "rows": 2,
+            "label": "仍不确定的地方与需要查的证据"
+          }
         ]
       },
       {
@@ -388,15 +479,36 @@
         "label": "常见推理错误自查",
         "hint": "勾选你在这条主张里遇到或自己犯过的错误。",
         "fields": [
-          { "key": "checks", "type": "checkboxes", "options": ["机制未知→无效", "有效→理论正确", "显著→效果大", "把个人体验当证据", "把相关当因果", "暂未发现"], "label": "出现的推理错误（可多选）" }
+          {
+            "key": "checks",
+            "type": "checkboxes",
+            "options": [
+              "机制未知→无效",
+              "有效→理论正确",
+              "显著→效果大",
+              "把个人体验当证据",
+              "把相关当因果",
+              "暂未发现"
+            ],
+            "label": "出现的推理错误（可多选）"
+          }
         ]
       }
     ],
     "reminder": "这份拆解可通过归档导出保存。它不是个体诊疗建议，而是证据分层训练。若有实际健康问题，请咨询专业医疗人员。",
     "profileMap": {
-      "oldView": { "step": "claim", "field": "claim" },
-      "newView": { "step": "verdict", "field": "verdict" },
-      "why": { "step": "verdict", "field": "unknown" }
+      "oldView": {
+        "step": "claim",
+        "field": "claim"
+      },
+      "newView": {
+        "step": "verdict",
+        "field": "verdict"
+      },
+      "why": {
+        "step": "verdict",
+        "field": "unknown"
+      }
     }
   }
 }
