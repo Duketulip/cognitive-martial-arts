@@ -392,6 +392,13 @@
       "file": "assets/illustrations/c12-decision-matrix.svg",
       "caption": "备选方案对照矩阵：证据支撑、价值取舍、风险与可逆性。",
       "purpose": "支撑方案生成与决策，让价值与风险显性化"
+    },
+    {
+      "id": "c12-ai-customer-decision-scene",
+      "type": "svg",
+      "file": "assets/illustrations/c12-ai-customer-decision-scene.svg",
+      "caption": "团队把成本、解决率、投诉与人工兜底放在同一张决策桌上，选择可复盘的试点。",
+      "purpose": "把九步综合分析落到真实决策会议，呈现事实、价值、风险与行动如何汇合。"
     }
   ],
   "sources": [
