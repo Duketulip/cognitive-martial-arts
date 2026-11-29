@@ -362,6 +362,11 @@
       "label": "Wikipedia: QWERTY",
       "note": "QWERTY 布局的历史与设计动机争论；本章只用该案例说明机制，不采信单一因果说法。",
       "url": "https://en.wikipedia.org/wiki/QWERTY"
+    },
+    {
+      "label": "Liebowitz & Margolis (1990), The Fable of the Keys",
+      "note": "对 QWERTY 是否属于低效率路径锁定的经典反方检验；提醒读者该案例存在学术争议，不应作为路径依赖的定论",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1069950"
     }
   ],
   "drill": {
