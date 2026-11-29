@@ -351,6 +351,13 @@
       "file": "assets/illustrations/r03-bayes-update-flow.svg",
       "caption": "先验经似然与归一化变成后验；后验又成为下一次更新的先验。",
       "purpose": "展示贝叶斯更新的循环结构，强调证据累积"
+    },
+    {
+      "id": "r03-clinic-scene",
+      "type": "svg",
+      "file": "assets/illustrations/r03-clinic-scene.svg",
+      "caption": "诊室中的阳性结果只是证据的一部分；先看检测前人群的基准率，再计算阳性预测值。",
+      "purpose": "用诊室情境把基准率、检测结果和阳性预测值放在同一画面中，帮助学习者先建立人群视角。"
     }
   ],
   "sources": [
