@@ -1,0 +1,121 @@
+[
+  {
+    "file": "c05-institution-timeline.svg",
+    "type": "timeline",
+    "title": "制度演化时间线：从选择到锁定",
+    "points": [
+      { "label": "早期选择", "sub": "局部可行" },
+      { "label": "协调累积", "sub": "周边围绕它建立" },
+      { "label": "规则固化", "sub": "成为默认起点" },
+      { "label": "环境压力", "sub": "错配与绕行" },
+      { "label": "调整或锁定", "sub": "取决于切换成本" }
+    ],
+    "note": "路径依赖描述倾向：早期选择收窄后续路径，但外部冲击仍可能打开调整窗口"
+  },
+  {
+    "file": "c05-unintended-branches.svg",
+    "type": "tree",
+    "title": "一项规则的分支后果",
+    "root": { "label": "新规则", "sub": "明确目标" },
+    "branches": [
+      { "label": "预期目标", "sub": "规则想解决的问题", "prob": "直接", "good": true },
+      { "label": "行为调整", "sub": "围绕指标重新行动", "prob": "常见", "good": false },
+      { "label": "绕行做法", "sub": "表面达标", "prob": "可能", "good": false },
+      { "label": "反馈回规则", "sub": "副作用改变规则本身", "prob": "延迟", "good": false }
+    ],
+    "note": "非预期后果需要被观察和校正，而不是被当作停止评估的理由"
+  },
+  {
+    "file": "c06-incentive-loop.svg",
+    "type": "loop",
+    "title": "激励回路：指标如何偏离目标",
+    "stages": [
+      { "label": "设定指标", "sub": "可测代理" },
+      { "label": "行为集中", "sub": "投向可测维度" },
+      { "label": "数字改善", "sub": "短期好看" },
+      { "label": "未测维度受损", "sub": "目标被牺牲" },
+      { "label": "复核与修正", "sub": "多指标抽样" }
+    ],
+    "center": "指标 ≠ 目标",
+    "note": "行为向指标集中是倾向；复核与多指标设计用于把副作用尽早暴露"
+  },
+  {
+    "file": "c06-metric-side-effects.svg",
+    "type": "matrix",
+    "title": "指标—副作用对照矩阵",
+    "columns": ["场景", "代理指标", "可预见副作用", "制衡手段"],
+    "rows": ["客服", "销售", "内容创作"],
+    "cells": [
+      ["处理时长", "草率结单", "一次解决率+抽检"],
+      ["签约金额", "折扣换单", "留存+毛利"],
+      ["发布字数", "注水拉长", "完读率+抽检"]
+    ],
+    "note": "教学模拟示例：每个指标旁都要写出达标却偏离目标的做法"
+  },
+  {
+    "file": "c07-feedback-loop.svg",
+    "type": "loop",
+    "title": "动态反馈：增强、调节与延迟",
+    "stages": [
+      { "label": "外部干预", "sub": "小步可逆" },
+      { "label": "行为调整", "sub": "重新选择" },
+      { "label": "状态累积", "sub": "存量变化" },
+      { "label": "反馈返回", "sub": "经过延迟" },
+      { "label": "再调节", "sub": "更新回路图" }
+    ],
+    "center": "增强 + 调节 + 延迟",
+    "note": "短期没反应不等于无效；回路图是假设结构，仍需数据检验"
+  },
+  {
+    "file": "c07-local-global.svg",
+    "type": "network",
+    "title": "局部选择与整体结果",
+    "nodes": [
+      { "id": "choose", "label": "个体选路" },
+      { "id": "road", "label": "局部路况" },
+      { "id": "signal", "label": "信号配时" },
+      { "id": "info", "label": "出行信息" },
+      { "id": "congestion", "label": "整体拥堵", "outcome": true }
+    ],
+    "edges": [
+      { "from": "road", "to": "choose", "label": "影响" },
+      { "from": "info", "to": "choose", "label": "影响" },
+      { "from": "choose", "to": "road", "label": "改变" },
+      { "from": "road", "to": "signal", "label": "输入" },
+      { "from": "signal", "to": "road", "label": "反馈" },
+      { "from": "road", "to": "congestion", "label": "累积" }
+    ],
+    "note": "局部理性叠加可能改变整体结果，别用单一元凶解释拥堵"
+  },
+  {
+    "file": "c08-confounding-network.svg",
+    "type": "network",
+    "title": "共同原因制造的相关",
+    "nodes": [
+      { "id": "season", "label": "季节气温" },
+      { "id": "ice", "label": "冰淇淋销量" },
+      { "id": "swim", "label": "游泳活动" },
+      { "id": "drown", "label": "溺水人数", "outcome": true }
+    ],
+    "edges": [
+      { "from": "season", "to": "ice", "label": "共同原因" },
+      { "from": "season", "to": "swim", "label": "共同原因" },
+      { "from": "swim", "to": "drown", "label": "风险暴露" },
+      { "from": "ice", "to": "drown", "label": "表面相关" }
+    ],
+    "note": "标注「表面相关」的箭头是需要检验的误读，不是已证实的因果"
+  },
+  {
+    "file": "c08-explanation-matrix.svg",
+    "type": "matrix",
+    "title": "同一观察下的多种解释",
+    "columns": ["观察事实", "解释一", "解释二", "区分性证据"],
+    "rows": ["共同变化", "分组差异", "时间顺序"],
+    "cells": [
+      ["两变量同升", "共同原因", "一方导致另一方", "控制共同原因"],
+      ["组内与总体反向", "构成差异", "真实效应相反", "分层比较"],
+      ["先后发生", "因果方向正确", "反向因果", "追踪测量或干预"]
+    ],
+    "note": "数据与多个解释兼容；结论要写清确定度和尚待排除的项"
+  }
+]

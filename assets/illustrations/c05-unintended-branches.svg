@@ -1,0 +1,22 @@
+<svg viewBox="0 0 860 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一项规则的分支后果">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arwg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3BF"/>
+    </marker>
+  </defs>
+  <rect width="860" height="400" fill="#0E1824"/>
+  <text x="430.0" y="34" fill="#C9A227" font-family="system-ui,sans-serif" font-size="17" font-weight="600" text-anchor="middle">一项规则的分支后果</text>
+<rect x="330.0" y="80" width="200" height="60" rx="10" fill="#152234" stroke="#C9A227" stroke-width="1.6"/><text x="430.0" y="104.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">新规则</text><text x="430.0" y="124.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">明确目标</text>
+<line x1="430.0" y1="140" x2="125.0" y2="200" stroke="#22D3EE" stroke-width="2" marker-end="url(#arw)"/><text x="277.5" y="162.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">直接</text>
+<rect x="40" y="200" width="170" height="78" rx="10" fill="#152234" stroke="#C9A227" stroke-width="1.6"/><text x="125.0" y="233.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">预期目标</text><text x="125.0" y="253.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">规则想解决的问题</text>
+<line x1="430.0" y1="140" x2="328.0" y2="200" stroke="#22D3EE" stroke-width="2" marker-end="url(#arw)"/><text x="379.0" y="162.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">常见</text>
+<rect x="243" y="200" width="170" height="78" rx="10" fill="#152234" stroke="#22D3EE" stroke-width="1.6"/><text x="328.0" y="233.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">行为调整</text><text x="328.0" y="253.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">围绕指标重新行动</text>
+<line x1="430.0" y1="140" x2="531.0" y2="200" stroke="#22D3EE" stroke-width="2" marker-end="url(#arw)"/><text x="480.5" y="162.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">可能</text>
+<rect x="446" y="200" width="170" height="78" rx="10" fill="#152234" stroke="#22D3EE" stroke-width="1.6"/><text x="531.0" y="233.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">绕行做法</text><text x="531.0" y="253.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">表面达标</text>
+<line x1="430.0" y1="140" x2="734.0" y2="200" stroke="#22D3EE" stroke-width="2" marker-end="url(#arw)"/><text x="582.0" y="162.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">延迟</text>
+<rect x="649" y="200" width="170" height="78" rx="10" fill="#152234" stroke="#22D3EE" stroke-width="1.6"/><text x="734.0" y="233.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">反馈回规则</text><text x="734.0" y="253.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">副作用改变规则本身</text>
+<text x="430.0" y="360" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">非预期后果需要被观察和校正，而不是被当作停止评估的理由</text>
+</svg>
