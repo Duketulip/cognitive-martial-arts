@@ -1,5 +1,5 @@
 /* 自动生成：由 build.py 从 content/ 目录打包，请勿手动编辑 */
-window.CMA_CONTENT = window.CMA_CONTENT = {
+window.CMA_CONTENT = window.CMA_CONTENT = window.CMA_CONTENT = {
   "version": 1,
   "books": {
     "rationality": {
@@ -2094,6 +2094,13 @@ window.CMA_CONTENT = window.CMA_CONTENT = {
               "file": "assets/illustrations/r04-bias-loop.svg",
               "caption": "动机性推理的自我强化环：想要的结论→选择性找证据→合理化→确信升级。",
               "purpose": "用反馈环展示偏差如何互相加固，对应机制第 4-6 步"
+            },
+            {
+              "id": "r04-bias-filter-scene",
+              "type": "svg",
+              "file": "assets/illustrations/r04-bias-filter-scene.svg",
+              "caption": "创业信息流：只看见成功案例，未必看见全部样本。",
+              "purpose": "把抽象认知偏差放入创业信息筛选场景，帮助学习者观察自己看见了什么、漏掉了什么。"
             }
           ],
           "sources": [
@@ -4080,6 +4087,13 @@ window.CMA_CONTENT = window.CMA_CONTENT = {
               "file": "assets/illustrations/r08-premortem-loop.svg",
               "caption": "预分析四步：假设已失败→写原因→找共性→现在预防。",
               "purpose": "展示预分析如何把未来风险拉回现在处理"
+            },
+            {
+              "id": "r08-premortem-warroom-scene",
+              "type": "svg",
+              "file": "assets/illustrations/r08-premortem-warroom-scene.svg",
+              "caption": "促销上线前的预分析会议：先假设失败，再反推预防措施。",
+              "purpose": "把预分析流程转化为团队协作场景，展示逆向思考如何把未来失败拉回现在处理。"
             }
           ],
           "sources": [
@@ -8658,6 +8672,13 @@ window.CMA_CONTENT = window.CMA_CONTENT = {
               "file": "assets/illustrations/z05-fact-value.svg",
               "caption": "从事实判断到价值判断：能力不能单独决定该做什么。",
               "purpose": "可视化事实与价值的区分与衔接"
+            },
+            {
+              "id": "z05-human-ai-service-scene",
+              "type": "svg",
+              "file": "assets/illustrations/z05-human-ai-service-scene.svg",
+              "caption": "AI 处理标准问题，人工接手复杂情境；效率与体验需要共同设计。",
+              "purpose": "用人机协作客服现场呈现技术效率与人文关怀之间的真实权衡。"
             }
           ],
           "sources": [
@@ -14778,6 +14799,13 @@ window.CMA_CONTENT = window.CMA_CONTENT = {
               "file": "assets/illustrations/c07-scene.svg",
               "caption": "复杂系统中的局部连接、反馈回路与整体涌现。",
               "purpose": "用网络场景帮助学习者直观看到局部互动如何形成整体结果"
+            },
+            {
+              "id": "c07-city-feedback-scene",
+              "type": "svg",
+              "file": "assets/illustrations/c07-city-feedback-scene.svg",
+              "caption": "新地铁改变出行路径，信号配时与通勤行为的延迟反馈共同影响交通结果。",
+              "purpose": "把复杂系统中的反馈、延迟与局部—整体关系放进城市交通情境。"
             }
           ],
           "sources": [
@@ -17414,6 +17442,13 @@ window.CMA_CONTENT = window.CMA_CONTENT = {
               "file": "assets/illustrations/c12-decision-matrix.svg",
               "caption": "备选方案对照矩阵：证据支撑、价值取舍、风险与可逆性。",
               "purpose": "支撑方案生成与决策，让价值与风险显性化"
+            },
+            {
+              "id": "c12-ai-customer-decision-scene",
+              "type": "svg",
+              "file": "assets/illustrations/c12-ai-customer-decision-scene.svg",
+              "caption": "团队把成本、解决率、投诉与人工兜底放在同一张决策桌上，选择可复盘的试点。",
+              "purpose": "把九步综合分析落到真实决策会议，呈现事实、价值、风险与行动如何汇合。"
             }
           ],
           "sources": [
