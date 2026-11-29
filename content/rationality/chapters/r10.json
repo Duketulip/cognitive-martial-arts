@@ -334,6 +334,13 @@
       "file": "assets/illustrations/r10-observe-vs-intervene.svg",
       "caption": "观察数据问「看到 X 时 Y 是否常发生」，干预数据问「改变 X 后 Y 是否变化」。",
       "purpose": "对比观察与干预能回答的不同问题"
+    },
+    {
+      "id": "r10-confounder-scene",
+      "type": "svg",
+      "file": "assets/illustrations/r10-confounder-scene.svg",
+      "caption": "炎热天气同时影响冰淇淋销量与游泳风险；共同原因可以制造相关，不代表两个变量互为因果。",
+      "purpose": "用夏日场景呈现共同原因造成的相关错觉，为后续因果网络图提供现实锚点。"
     }
   ],
   "sources": [
