@@ -1,0 +1,101 @@
+[
+  {
+    "file": "z07-attention-filter.svg",
+    "type": "flow",
+    "title": "注意是一个过滤器",
+    "nodes": [
+      { "label": "环境信号", "sub": "海量" },
+      { "label": "预期引导", "sub": "找什么" },
+      { "label": "注意选择", "sub": "看什么" },
+      { "label": "观察结果", "sub": "看到什么" }
+    ],
+    "note": "你看到的不是全部，而是注意筛选后的——预期决定了筛选标准"
+  },
+  {
+    "file": "z07-observation-check.svg",
+    "type": "compare",
+    "title": "观察练习：细看才有发现",
+    "columns": ["对象", "粗看", "细看"],
+    "rows": [
+      { "label": "一张照片", "values": ["一只狗", "狗的姿势、背景细节、光线方向"] },
+      { "label": "一段对话", "values": ["他同意了", "措辞犹豫、停顿、用词变化"] },
+      { "label": "一个界面", "values": ["挺好看", "按钮位置、信息层级、可点击性"] }
+    ],
+    "note": "专家的观察不是眼睛更尖，而是知道该看什么、能验证看到的是否准确"
+  },
+  {
+    "file": "z08-knowledge-to-action.svg",
+    "type": "flow",
+    "title": "从信息到智慧（非线性）",
+    "nodes": [
+      { "label": "信息", "sub": "零散事实" },
+      { "label": "知识", "sub": "结构化理解" },
+      { "label": "判断", "sub": "情境中应用" },
+      { "label": "行动", "sub": "负责任决策" }
+    ],
+    "note": "这不是固定阶梯，而是相互作用的循环：行动也反过来修正知识"
+  },
+  {
+    "file": "z08-knowledge-failure.svg",
+    "type": "tree",
+    "title": "知识丰富也会判断失误",
+    "root": { "label": "专家判断失误", "sub": "为什么" },
+    "branches": [
+      { "label": "用错模型", "sub": "手锤子找钉子", "prob": "情境", "good": true },
+      { "label": "激励扭曲", "sub": "利益影响", "prob": "激励", "good": false },
+      { "label": "过信心", "sub": "忽略边界", "prob": "自信", "good": false }
+    ],
+    "note": "知识多不等于判断好——需检查模型适用性与激励机制"
+  },
+  {
+    "file": "z09-identity-loop.svg",
+    "type": "loop",
+    "title": "身份与观点的自我强化",
+    "stages": [
+      { "label": "公开表态", "sub": "立场绑定" },
+      { "label": "身份认同", "sub": "这是我的人设" },
+      { "label": "防御反证", "sub": "拒绝改变" },
+      { "label": "更极端表态", "sub": "证明立场" }
+    ],
+    "center": "越公开越难改",
+    "note": "打断：把「我持有观点」与「我是谁」分开（承接 R05）"
+  },
+  {
+    "file": "z09-rewrite-view.svg",
+    "type": "compare",
+    "title": "观点重写练习",
+    "columns": ["维度", "原观点", "钢人化后"],
+    "rows": [
+      { "label": "表述", "values": ["这方案肯定不行", "它可能在X条件下有效，但Y环节有风险"] },
+      { "label": "身份", "values": ["我反对它", "我在评估它"] },
+      { "label": "可更新", "values": ["没必要改", "看到Z证据会调整"] }
+    ],
+    "note": "钢人化不是妥协而是让观点接受真正检验"
+  },
+  {
+    "file": "z10-worldview-questions.svg",
+    "type": "layers",
+    "title": "世界观草案的五问",
+    "layers": [
+      { "label": "我相信什么", "sub": "事实与证据状态" },
+      { "label": "我如何知道", "sub": "来源与方法" },
+      { "label": "我看重什么", "sub": "价值偏好" },
+      { "label": "我如何决策", "sub": "原则与流程" },
+      { "label": "我承认什么未知", "sub": "不确定性" }
+    ],
+    "note": "世界观不是封闭体系，是可修改、带问号的草案"
+  },
+  {
+    "file": "z10-worldview-loop.svg",
+    "type": "loop",
+    "title": "世界观的更新循环",
+    "stages": [
+      { "label": "写下草案", "sub": "显式化" },
+      { "label": "遇到反例", "sub": "现实冲击" },
+      { "label": "修订模型", "sub": "局部更新" },
+      { "label": "保留冲突", "sub": "容许不确定" }
+    ],
+    "center": "可修改 > 自洽",
+    "note": "不强求封闭系统，容许局部冲突与未解决问题"
+  }
+]

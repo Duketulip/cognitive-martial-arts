@@ -86,7 +86,7 @@
         "z03",
         "z06"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "z08",
@@ -97,7 +97,7 @@
       "prerequisites": [
         "z07"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "z09",
@@ -109,7 +109,7 @@
         "z03",
         "z05"
       ],
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "z10",
@@ -121,7 +121,7 @@
         "z08",
         "z09"
       ],
-      "status": "planned"
+      "status": "ready"
     }
   ]
 }
