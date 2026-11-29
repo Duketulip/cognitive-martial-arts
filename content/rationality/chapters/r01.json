@@ -380,6 +380,13 @@
       "caption": "线框地图悬浮于真实山地之上：地图上的直线河流，在地表是蜿蜒的河道。简化是有代价的。",
       "purpose": "用概念插画强化「地图不等于领土」的核心隐喻",
       "generatedBy": "tutorial-visual-router2.0 / mscope"
+    },
+    {
+      "id": "r01-scene",
+      "type": "svg",
+      "file": "assets/illustrations/r01-scene.svg",
+      "caption": "电动三轮车的两套独立控制路径：实体钥匙与遥控器并不控制同一条线路。",
+      "purpose": "用场景插画把「熟悉的控制模型遗漏了第二套系统」具象化"
     }
   ],
   "sources": [
