@@ -1,0 +1,4 @@
+  已提交 task_id=f643ce47-ab58-44b5-ab79-f28b3229d72a，开始轮询（上限 120.0s）
+[ok] t2i 1248x832 14.9s 882KB -> visual\r02-belief-sources.png  task_id=f643ce47-ab58-44b5-ab79-f28b3229d72a
+OUT=visual\r02-belief-sources.png
+TASK_ID=f643ce47-ab58-44b5-ab79-f28b3229d72a

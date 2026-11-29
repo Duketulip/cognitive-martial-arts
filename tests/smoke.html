@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><title>样章冒烟测试</title></head>
+<body>
+<pre id="out">running...</pre>
+<iframe id="frame" src="../index.html#chapter/rationality/r01" style="width:1200px;height:800px"></iframe>
+<script>
+const out = document.getElementById('out');
+const lines = [];
+function log(name, ok, detail) { lines.push((ok ? 'PASS ' : 'FAIL ') + name + (detail ? ' :: ' + detail : '')); }
+function done() { out.textContent = lines.join('\n'); document.title = lines.some(l=>l.startsWith('FAIL')) ? 'TEST FAIL' : 'TEST PASS'; }
+setTimeout(() => {
+  try {
+    const f = document.getElementById('frame').contentDocument;
+    const w = document.getElementById('frame').contentWindow;
+    log('内容加载', !!w.CMA_CONTENT && !!w.CMA_CONTENT.books.rationality, Object.keys(w.CMA_CONTENT?.books || {}).join(','));
+    log('章节正文渲染', !!f.querySelector('#sec-hook') && !!f.querySelector('#sec-quiz'));
+    log('图示引用（含 AI 插画）', f.querySelectorAll('.figure img').length >= 3, f.querySelectorAll('.figure img').length + ' 张');
+
+    // 认知冲击：点击正确选项 B（index 1）
+    const hookBtn = f.querySelector('[data-hook-opt="1"]');
+    hookBtn.click();
+    log('认知冲击反馈', !!f.querySelector('.hook-feedback .feedback.good'));
+    log('认知冲击揭晓', f.querySelector('#sec-hook .reveal').style.display === 'block');
+
+    // 概念卡展开
+    const concept = f.querySelectorAll('.concept')[1];
+    concept.querySelector('.concept-head').click();
+    log('概念卡展开', concept.classList.contains('open'));
+
+    // 互动1：分类，全部按顺序选择正确答案
+    const answers = ['fact','interpretation','hypothesis','fact','interpretation','hypothesis'];
+    const rows = f.querySelectorAll('#r01-i1 .classify-row');
+    answers.forEach((cat, i) => {
+      rows[i].querySelector(`[data-cat="${cat}"]`).click();
+    });
+    const checkBtns = f.querySelectorAll('#r01-i1 button.btn-primary');
+    checkBtns[0].click();
+    const resultText = f.querySelector('#r01-i1 .classify-result').textContent;
+    log('分类互动判分', resultText.includes('6/6'), resultText.slice(0, 40));
+
+    // 互动2：正确的是 index 2
+    f.querySelector('#r01-i2 [data-opt="2"]').click();
+    log('情境互动反馈', !!f.querySelector('#r01-i2 .feedback.good'));
+
+    // 测验：3 基础 + 2 情境 + 1 反例，答案 0,1,1,1,2,1
+    const quizAns = [0,1,1,1,2,1];
+    quizAns.forEach((a, i) => { const b = f.querySelector(`[data-q="${i}"][data-a="${a}"]`); if (b) b.click(); });
+    f.querySelector('#quiz-items > button.btn-primary').click();
+    const score = f.querySelector('#quiz-score-val').textContent;
+    log('测验计分', score === '6/6', score);
+
+    // 存档
+    const prog = w.CMAStore.getProgress();
+    log('进度保存', !!prog.r01 && prog.r01.quiz.score === 6, JSON.stringify(prog.r01));
+
+    // 卡片翻转
+    f.querySelector('[data-card="0"]').click();
+    log('突破卡片翻转', f.querySelector('[data-card="0"]').classList.contains('flipped'));
+
+    // 卡片收藏
+    f.querySelector('[data-fav="0"]').click();
+    log('卡片收藏', w.CMAStore.getFavorites().includes('r01-card-0'));
+
+    // 导出
+    const md = w.CMAStore.exportMarkdown();
+    log('Markdown 导出', md.includes('学习进度') && md.includes('地图不等于领土'), md.length + ' 字符');
+    const js = w.CMAStore.exportJSON();
+    log('JSON 导出', js.includes('cognitive-martial-arts'), js.length + ' 字符');
+
+    // 级联：档案弹层
+    w.CMA.openArchive();
+    log('认知档案弹层', !!f.querySelector('.modal'));
+
+  } catch (e) {
+    lines.push('FAIL 异常 :: ' + e.message + ' @ ' + e.stack.split('\n')[1]);
+  }
+  done();
+}, 2500);
+</script>
+</body>
+</html>

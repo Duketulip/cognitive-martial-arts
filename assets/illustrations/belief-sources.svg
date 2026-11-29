@@ -1,0 +1,49 @@
+<svg viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="信念的四条来源汇入同一个信念">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#111C2E"/></linearGradient>
+    <marker id="arrow3" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#4A6FA5"/></marker>
+  </defs>
+  <rect width="800" height="440" fill="url(#bg3)" rx="12"/>
+  <text x="400" y="38" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="19" font-weight="600" text-anchor="middle">信念的四条来源</text>
+  <text x="400" y="60" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">证据只是其中一条路径的一个输入，不是唯一来源</text>
+
+  <g font-family="system-ui,sans-serif">
+    <!-- 四个来源 -->
+    <g transform="translate(50,110)">
+      <rect width="150" height="72" rx="8" fill="#142238" stroke="#3B82C4"/>
+      <text x="75" y="30" fill="#22D3EE" font-size="15" font-weight="600" text-anchor="middle">个人经验</text>
+      <text x="75" y="52" fill="#8FA3BF" font-size="11" text-anchor="middle">我经历过，所以是这样</text>
+    </g>
+    <g transform="translate(50,230)">
+      <rect width="150" height="72" rx="8" fill="#2A1E2E" stroke="#B0627A"/>
+      <text x="75" y="30" fill="#E8A0B8" font-size="15" font-weight="600" text-anchor="middle">情绪状态</text>
+      <text x="75" y="52" fill="#8FA3BF" font-size="11" text-anchor="middle">我感觉，所以是这样</text>
+    </g>
+    <g transform="translate(600,110)">
+      <rect width="150" height="72" rx="8" fill="#1A2340" stroke="#C9A227"/>
+      <text x="75" y="30" fill="#E8C96A" font-size="15" font-weight="600" text-anchor="middle">权威与群体</text>
+      <text x="75" y="52" fill="#8FA3BF" font-size="11" text-anchor="middle">大家都说，所以是这样</text>
+    </g>
+    <g transform="translate(600,230)">
+      <rect width="150" height="72" rx="8" fill="#142238" stroke="#3B82C4"/>
+      <text x="75" y="30" fill="#22D3EE" font-size="15" font-weight="600" text-anchor="middle">熟悉感</text>
+      <text x="75" y="52" fill="#8FA3BF" font-size="11" text-anchor="middle">听多了，所以是这样</text>
+    </g>
+
+    <!-- 汇聚线 -->
+    <line x1="200" y1="146" x2="360" y2="204" stroke="#4A6FA5" stroke-width="2" marker-end="url(#arrow3)"/>
+    <line x1="200" y1="266" x2="360" y2="228" stroke="#4A6FA5" stroke-width="2" marker-end="url(#arrow3)"/>
+    <line x1="600" y1="146" x2="440" y2="204" stroke="#4A6FA5" stroke-width="2" marker-end="url(#arrow3)"/>
+    <line x1="600" y1="266" x2="440" y2="228" stroke="#4A6FA5" stroke-width="2" marker-end="url(#arrow3)"/>
+
+    <!-- 中心信念 -->
+    <g transform="translate(320,175)">
+      <rect width="160" height="82" rx="10" fill="#0E1B2E" stroke="#E8C96A" stroke-width="2"/>
+      <text x="80" y="34" fill="#E8C96A" font-size="16" font-weight="700" text-anchor="middle">一个信念</text>
+      <text x="80" y="58" fill="#8FA3BF" font-size="11" text-anchor="middle">「我确信这是对的」</text>
+    </g>
+  </g>
+
+  <text x="400" y="370" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">这些路径并非全坏——但它们每一条都可能让你相信一个错误的东西</text>
+  <text x="400" y="398" fill="#E8C96A" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">关键能力：把「信念从哪里来」和「信念是真是假」分开处理</text>
+</svg>

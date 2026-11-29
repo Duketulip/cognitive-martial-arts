@@ -1,0 +1,4 @@
+  已提交 task_id=354e0e8d-1c09-4d07-a4cb-d7a2488d55ad，开始轮询（上限 120.0s）
+[ok] t2i 1248x832 45.8s 1380KB -> visual\r01-map-territory.png  task_id=354e0e8d-1c09-4d07-a4cb-d7a2488d55ad
+OUT=visual\r01-map-territory.png
+TASK_ID=354e0e8d-1c09-4d07-a4cb-d7a2488d55ad

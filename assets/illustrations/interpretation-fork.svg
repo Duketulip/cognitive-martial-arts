@@ -1,0 +1,42 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="同一个沉默事件通向三个不同解释">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#111C2E"/></linearGradient>
+    <marker id="arrow4" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#4A6FA5"/></marker>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg4)" rx="12"/>
+  <text x="400" y="38" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="19" font-weight="600" text-anchor="middle">同一个事件，三个不同的解释</text>
+  <text x="400" y="60" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">走哪条路，取决于你，而不是事件</text>
+
+  <g font-family="system-ui,sans-serif">
+    <!-- 事件 -->
+    <g transform="translate(40,165)">
+      <rect width="180" height="80" rx="10" fill="#0E1B2E" stroke="#22D3EE" stroke-width="2"/>
+      <text x="90" y="32" fill="#22D3EE" font-size="13" font-weight="600" text-anchor="middle">沉默的事实</text>
+      <text x="90" y="54" fill="#E8EDF5" font-size="12" text-anchor="middle">同事一整天</text>
+      <text x="90" y="70" fill="#E8EDF5" font-size="12" text-anchor="middle">没回消息</text>
+    </g>
+
+    <!-- 三条分叉 -->
+    <line x1="220" y1="205" x2="360" y2="110" stroke="#B0627A" stroke-width="2" marker-end="url(#arrow4)"/>
+    <line x1="220" y1="205" x2="360" y2="205" stroke="#3B82C4" stroke-width="2" marker-end="url(#arrow4)"/>
+    <line x1="220" y1="205" x2="360" y2="300" stroke="#C9A227" stroke-width="2" marker-end="url(#arrow4)"/>
+
+    <g transform="translate(360,72)">
+      <rect width="390" height="70" rx="8" fill="#2A1E2E" stroke="#B0627A"/>
+      <text x="16" y="28" fill="#E8A0B8" font-size="14" font-weight="600">A. 他讨厌我，故意不回</text>
+      <text x="16" y="50" fill="#8FA3BF" font-size="11">触发条件：焦虑 + 过往被忽视的经历</text>
+    </g>
+    <g transform="translate(360,170)">
+      <rect width="390" height="70" rx="8" fill="#142238" stroke="#3B82C4"/>
+      <text x="16" y="28" fill="#7EC8F0" font-size="14" font-weight="600">B. 他项目上线忙疯了</text>
+      <text x="16" y="50" fill="#8FA3BF" font-size="11">触发条件：知道他在赶工期 + 情绪平稳</text>
+    </g>
+    <g transform="translate(360,268)">
+      <rect width="390" height="70" rx="8" fill="#1A2340" stroke="#C9A227"/>
+      <text x="16" y="28" fill="#E8C96A" font-size="14" font-weight="600">C. 他根本没看到</text>
+      <text x="16" y="50" fill="#8FA3BF" font-size="11">触发条件：信息太多是常态 + 不针对自己</text>
+    </g>
+  </g>
+
+  <text x="400" y="372" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">三个解释都和证据相容。你选的那个，透露的是你自己。</text>
+</svg>
