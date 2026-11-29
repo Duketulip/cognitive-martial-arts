@@ -1,0 +1,53 @@
+<svg viewBox="0 0 860 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="多模型并列比较">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arwg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3BF"/>
+    </marker>
+  </defs>
+  <rect width="860" height="410" fill="#0E1824"/>
+  <text x="430.0" y="34" fill="#C9A227" font-family="system-ui,sans-serif" font-size="17" font-weight="600" text-anchor="middle">多模型并列比较</text>
+<text x="247.5" y="96" fill="#C9A227" font-size="13" font-weight="600" text-anchor="middle">核心变量</text>
+<text x="422.5" y="96" fill="#C9A227" font-size="13" font-weight="600" text-anchor="middle">关键假设</text>
+<text x="597.5" y="96" fill="#C9A227" font-size="13" font-weight="600" text-anchor="middle">预测</text>
+<text x="772.5" y="96" fill="#C9A227" font-size="13" font-weight="600" text-anchor="middle">解释范围 / 局限</text>
+<text x="146" y="144.0" fill="#8FA3BF" font-size="12" text-anchor="end">经济学模型</text>
+<rect x="160" y="110" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="247.5" y="144.0" fill="#E8EDF5" font-size="11" text-anchor="middle">成本 / 激励</text>
+<rect x="335" y="110" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="422.5" y="144.0" fill="#E8EDF5" font-size="11" text-anchor="middle">理性自利</text>
+<rect x="510" y="110" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="597.5" y="144.0" fill="#E8EDF5" font-size="11" text-anchor="middle">成本降→采用</text>
+<rect x="685" y="110" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="772.5" y="144.0" fill="#E8EDF5" font-size="11" text-anchor="middle">长于效率，短于情绪</text>
+<text x="146" y="204.0" fill="#8FA3BF" font-size="12" text-anchor="end">心理学模型</text>
+<rect x="160" y="170" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="247.5" y="204.0" fill="#E8EDF5" font-size="11" text-anchor="middle">偏差 / 情绪</text>
+<rect x="335" y="170" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="422.5" y="204.0" fill="#E8EDF5" font-size="11" text-anchor="middle">有限理性</text>
+<rect x="510" y="170" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="597.5" y="204.0" fill="#E8EDF5" font-size="11" text-anchor="middle">情绪唤醒→转发</text>
+<rect x="685" y="170" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="772.5" y="204.0" fill="#E8EDF5" font-size="11" text-anchor="middle">长于个体，短于结构</text>
+<text x="146" y="264.0" fill="#8FA3BF" font-size="12" text-anchor="end">系统论模型</text>
+<rect x="160" y="230" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="247.5" y="264.0" fill="#E8EDF5" font-size="11" text-anchor="middle">反馈 / 临界</text>
+<rect x="335" y="230" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="422.5" y="264.0" fill="#E8EDF5" font-size="11" text-anchor="middle">非线性延迟</text>
+<rect x="510" y="230" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="597.5" y="264.0" fill="#E8EDF5" font-size="11" text-anchor="middle">过临界→加速</text>
+<rect x="685" y="230" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="772.5" y="264.0" fill="#E8EDF5" font-size="11" text-anchor="middle">长于动态，短于微观</text>
+<text x="146" y="324.0" fill="#8FA3BF" font-size="12" text-anchor="end">计算机科学模型</text>
+<rect x="160" y="290" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="247.5" y="324.0" fill="#E8EDF5" font-size="11" text-anchor="middle">阈值 / 算法</text>
+<rect x="335" y="290" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="422.5" y="324.0" fill="#E8EDF5" font-size="11" text-anchor="middle">网络可变</text>
+<rect x="510" y="290" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="597.5" y="324.0" fill="#E8EDF5" font-size="11" text-anchor="middle">级联→扩散</text>
+<rect x="685" y="290" width="169" height="54" rx="6" fill="#152234" stroke="#2A3F5A"/>
+<text x="772.5" y="324.0" fill="#E8EDF5" font-size="11" text-anchor="middle">长于路径，假设强</text>
+<text x="430.0" y="390" fill="#8FA3BF" font-size="12" text-anchor="middle">并排比较让差异与可区分预测显性化，而不是靠直觉裁决</text>
+</svg>

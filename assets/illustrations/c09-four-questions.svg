@@ -1,0 +1,20 @@
+<svg viewBox="0 0 860 394" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="疗法主张的四层审查">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arwg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3BF"/>
+    </marker>
+  </defs>
+  <rect width="860" height="394" fill="#0E1824"/>
+  <text x="430.0" y="34" fill="#C9A227" font-family="system-ui,sans-serif" font-size="17" font-weight="600" text-anchor="middle">疗法主张的四层审查</text>
+<rect x="60" y="90" width="150" height="64" rx="10" fill="#152234" stroke="#C9A227" stroke-width="1.6"/><text x="135.0" y="116.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">有没有疗效</text><text x="135.0" y="136.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">对照研究</text>
+<line x1="210" y1="122" x2="306" y2="122" stroke="#22D3EE" stroke-width="2" marker-end="url(#arw)"/>
+<rect x="306" y="90" width="150" height="64" rx="10" fill="#152234" stroke="#22D3EE" stroke-width="1.6"/><text x="381.0" y="116.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">效果有多大</text><text x="381.0" y="136.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">效应量与区间</text>
+<line x1="456" y1="122" x2="552" y2="122" stroke="#22D3EE" stroke-width="2" marker-end="url(#arw)"/>
+<rect x="552" y="90" width="150" height="64" rx="10" fill="#152234" stroke="#22D3EE" stroke-width="1.6"/><text x="627.0" y="116.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">机制是什么</text><text x="627.0" y="136.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">中间环节</text>
+<line x1="702" y1="122" x2="798" y2="122" stroke="#22D3EE" stroke-width="2" marker-end="url(#arw)"/>
+<rect x="798" y="90" width="150" height="64" rx="10" fill="#152234" stroke="#C9A227" stroke-width="1.6"/><text x="873.0" y="116.0" fill="#E8EDF5" font-family="system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">理论成立吗</text><text x="873.0" y="136.0" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">独立验证</text>
+<text x="430.0" y="354" fill="#8FA3BF" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">不同问题需要不同证据，别把一层的结论外推到另一层</text>
+</svg>
